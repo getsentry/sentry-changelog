@@ -10,6 +10,7 @@ platform:
   - apple-macos
 broadcastCategory: sdk_update
 published: true
+date: 2026-11-30
 ---
 
 Starting with Sentry Apple SDK **9.31.0**, MetricKit hang flame graph attachments are available for public testing on iOS 15 and later and macOS 12 and later. See the call paths sampled by Apple's operating system while your app was unresponsive, symbolicated with your app's debug symbols.
