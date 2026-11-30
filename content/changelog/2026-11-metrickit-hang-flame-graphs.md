@@ -43,11 +43,11 @@ Upload matching [debug symbols](https://docs.sentry.io/platforms/apple/dsym/). T
 
 Find reports in Issues with `error.mechanism:mx_hang_diagnostic`. Open an event to inspect its representative stack trace.
 
-![Representative stack trace for a sample-app MetricKit hang event, showing the mx_hang_diagnostic mechanism and product decoding on the main thread.](/img/changelog/metrickit-hang-stack-trace.webp)
+![Representative stack trace for a sample-app MetricKit hang event, showing the mx_hang_diagnostic mechanism and product decoding on the main thread.](/img/changelog/2026-11-metrickit-hang-stack-trace.webp)
 
 Then open the **Flamegraph** section to explore sampled branches outside that stack trace. If it contains multiple call trees, use the tree selector to explore each one.
 
-![Sample-app MetricKit flame graph showing checkout paths through product decoding, price calculations, and receipt encoding, with the flamegraph.json attachment below.](/img/changelog/metrickit-hang-flamegraph.webp)
+![Sample-app MetricKit flame graph showing checkout paths through product decoding, price calculations, and receipt encoding, with the flamegraph.json attachment below.](/img/changelog/2026-11-metrickit-hang-flamegraph.webp)
 
 Start with a wider application frame and inspect the calls beneath it. **Width represents sample count**, including samples in descendants, not exact duration. Horizontal position is not execution order, and some trees aggregate observations across threads. Use these observations to form a debugging hypothesis, then validate it with local performance tooling.
 
