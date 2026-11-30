@@ -13,7 +13,7 @@ published: true
 date: 2026-11-30
 ---
 
-Starting with Sentry Apple SDK **9.31.0**, MetricKit hang flame graph attachments are available for public testing on iOS 15 and later and macOS 12 and later. See the call paths sampled by Apple's operating system while your app was unresponsive, symbolicated with your app's debug symbols.
+MetricKit hang flame graph attachments are now available to everyone using Sentry Apple SDK **[9.31.0](https://github.com/getsentry/sentry-cocoa/releases/tag/9.31.0)** or later on iOS 15 and later and macOS 12 and later. See the call paths sampled by Apple's operating system while your app was unresponsive, symbolicated with your app's debug symbols.
 
 A single stack trace captures only one moment of a hang. A flame graph lets you explore multiple sampled paths, such as decoding a response, calculating totals, and encoding a receipt. The SDK now sends the sampled call tree as a separate `flamegraph.json` attachment, preserving branches that ordinary event stack trace limits could otherwise remove.
 
@@ -33,13 +33,21 @@ SentrySDK.start { options in
 }
 ```
 
-This enables MetricKit's hang, CPU, and disk-write diagnostics. To capture only hang diagnostics in Swift with SDK **9.32.0** or later, replace `options.enableMetricKit = true` with `options.experimental.metrickit.enabledDiagnosticReports = [.hang]`.
+This enables MetricKit's hang, CPU, and disk-write diagnostics. To capture only hang diagnostics in Swift with SDK **[9.32.0](https://github.com/getsentry/sentry-cocoa/releases/tag/9.32.0)** or later, replace `options.enableMetricKit = true` with `options.experimental.metrickit.enabledDiagnosticReports = [.hang]`.
+
+MetricKit diagnostics are independent of [App Hang tracking](https://docs.sentry.io/platforms/apple/configuration/app-hangs/), and `appHangTimeoutInterval` does not change MetricKit's detection threshold.
 
 Upload matching [debug symbols](https://docs.sentry.io/platforms/apple/dsym/). Tracing and profiling do not need to be enabled. Hang events consume error-event quota, and flame graphs consume attachment quota, not profiling quota.
 
 ## Investigate a hang
 
-Find reports in Issues with `error.mechanism:mx_hang_diagnostic`. Open an event to inspect its representative stack trace and **Flamegraph** section. If it contains multiple call trees, use the tree selector to explore each one.
+Find reports in Issues with `error.mechanism:mx_hang_diagnostic`. Open an event to inspect its representative stack trace.
+
+![Representative stack trace for a sample-app MetricKit hang event, showing the mx_hang_diagnostic mechanism and product decoding on the main thread.](/img/changelog/metrickit-hang-stack-trace.webp)
+
+Then open the **Flamegraph** section to explore sampled branches outside that stack trace. If it contains multiple call trees, use the tree selector to explore each one.
+
+![Sample-app MetricKit flame graph showing checkout paths through product decoding, price calculations, and receipt encoding, with the flamegraph.json attachment below.](/img/changelog/metrickit-hang-flamegraph.webp)
 
 Start with a wider application frame and inspect the calls beneath it. **Width represents sample count**, including samples in descendants, not exact duration. Horizontal position is not execution order, and some trees aggregate observations across threads. Use these observations to form a debugging hypothesis, then validate it with local performance tooling.
 
