@@ -1,7 +1,7 @@
 ---
-title: "Apple SDK: MetricKit hang flame graph attachments"
+title: "Apple SDK: Symbolicated flame graphs for MetricKit hangs"
 slug: apple-sdk-metrickit-hang-flame-graphs
-summary: Investigate unresponsive iOS and macOS apps with symbolicated MetricKit hang flame graphs, sent separately from event stack traces.
+summary: Investigate app hangs with symbolicated flame graphs of sampled call paths and a representative stack trace for issue grouping.
 categories:
   - SDK
   - Performance
@@ -12,13 +12,15 @@ broadcastCategory: sdk_update
 published: true
 ---
 
-Starting with Sentry Apple SDK **9.31.0**, MetricKit hang flame graph attachments are available for public testing on iOS 15 and later and macOS 12 and later. Inspect the call paths sampled by Apple's operating system to investigate work that leaves your app unresponsive. The opt-in configuration is experimental and may change in a future release.
+Starting with Sentry Apple SDK **9.31.0**, MetricKit hang flame graph attachments are available for public testing on iOS 15 and later and macOS 12 and later. See the call paths sampled by Apple's operating system while your app was unresponsive, symbolicated with your app's debug symbols.
 
-The SDK sends the sampled call tree as a `flamegraph.json` attachment instead of flattening it into event stack frames. This keeps the graph out of ordinary event stack trace trimming. Sentry symbolicates the attachment using your app's debug symbols and displays it in the event's **Flamegraph** section.
+A single stack trace captures only one moment of a hang. A flame graph lets you explore multiple sampled paths, such as decoding a response, calculating totals, and encoding a receipt. The SDK now sends the sampled call tree as a separate `flamegraph.json` attachment, preserving branches that ordinary event stack trace limits could otherwise remove.
 
-Sentry selects a representative stack trace from the sampled call trees for issue grouping, considering sample counts, stack depth, and in-app frames. Treat this stack as a starting point for investigation, not proof of the hang's cause. Grouping is best-effort, so hangs with the same cause can appear in separate issues. The flame graph includes branches outside the representative stack trace.
+Sentry also selects a representative stack trace for issue grouping, considering sample counts, stack depth, and in-app frames. Start there, then explore the graph for more context. The selection is a best-effort heuristic, not proof of the cause or a guarantee that related hangs will group together.
 
-Add these options to your existing SDK initialization:
+## Try it in your app
+
+The opt-in configuration is experimental and may change in a future release. Add these options to your existing SDK initialization:
 
 ```swift
 import Sentry
@@ -30,14 +32,16 @@ SentrySDK.start { options in
 }
 ```
 
-To capture only hang diagnostics with MetricKit in Swift, replace `options.enableMetricKit = true` with `options.experimental.metrickit.enabledDiagnosticReports = [.hang]`. This requires SDK **9.32.0** or later.
+This enables MetricKit's hang, CPU, and disk-write diagnostics. To capture only hang diagnostics in Swift with SDK **9.32.0** or later, replace `options.enableMetricKit = true` with `options.experimental.metrickit.enabledDiagnosticReports = [.hang]`.
 
-Upload matching [debug symbols](https://docs.sentry.io/platforms/apple/dsym/), then find hang reports in Issues with `error.mechanism:mx_hang_diagnostic`. Open a report and inspect its representative stack trace and **Flamegraph** section. If the diagnostic contains multiple call trees, use the tree selector to inspect them individually.
+Upload matching [debug symbols](https://docs.sentry.io/platforms/apple/dsym/). Tracing and profiling do not need to be enabled. Hang events consume error-event quota, and flame graphs consume attachment quota, not profiling quota.
 
-Frame width represents sample count, including samples in descendants, not exact duration. The graph shows aggregate observations, not execution order. Some trees aggregate samples across threads, so do not assume every tree represents the main thread. Apple controls which hangs are reported, so a missing report does not mean the app had no hangs. MetricKit is separate from App Hang tracking and is not affected by its timeout or pause controls.
+## Investigate a hang
 
-Flame graph attachments count toward your attachment quota, and the associated hang events count toward your error-event quota. Profiling does not need to be enabled, and no profiling quota is consumed. Attachment retention and access permissions apply.
+Find reports in Issues with `error.mechanism:mx_hang_diagnostic`. Open an event to inspect its representative stack trace and **Flamegraph** section. If it contains multiple call trees, use the tree selector to explore each one.
 
-Each attachment is limited to **10 MiB**. If the SDK cannot create it, it falls back to legacy stack trace reporting. Sentry symbolicates at most the first **2,500 frame entries** in an attachment. Additional frames remain in the graph but may be unresolved. Without the opt-in setting, the SDK continues to use legacy reporting.
+Start with a wider application frame and inspect the calls beneath it. **Width represents sample count**, including samples in descendants, not exact duration. Horizontal position is not execution order, and some trees aggregate observations across threads. Use these observations to form a debugging hypothesis, then validate it with local performance tooling.
 
-Read the [MetricKit documentation](https://docs.sentry.io/platforms/apple/configuration/metric-kit/) for configuration and limits, or follow the [cookbook recipe](https://sentry.io/cookbook/debug-ios-hangs-with-metrickit/) for the investigation workflow.
+Each attachment is limited to **10 MiB**, with symbolication of up to the first **2,500 frame entries**. Additional frames stay in the graph but may be unresolved. If the SDK cannot create the attachment, it falls back to legacy stack trace reporting.
+
+Read the [MetricKit documentation](https://docs.sentry.io/platforms/apple/configuration/metric-kit/) for configuration, reporting behavior, and attachment limits, or follow the [cookbook recipe](https://sentry.io/cookbook/debug-ios-hangs-with-metrickit/) for a step-by-step investigation.
