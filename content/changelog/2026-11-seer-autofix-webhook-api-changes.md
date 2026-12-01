@@ -49,7 +49,7 @@ After we remove the deprecated fields, it will be:
 These changes apply to `/api/0/organizations/{organization_id_or_slug}/issues/{issue_id}/autofix/`.
 
 - **Reading a run:** the root cause has `headline`, `cause`, and `relevant_repos`, a list of `owner/name` strings. `one_line_description`, `five_whys`, `reproduction_steps`, and `relevant_repo` are removed, and there's no plan. The `?llmFormat=markdown` export changes the same way.
-- **Starting a run:** if you don't send `stopping_point`, the run writes code changes but doesn't open a PR. Before, it stopped at the root cause. Send `"stopping_point": "root_cause"` to keep the old behavior.
+- **Starting a run:** if you don't send `stopping_point`, the run follows the project's **Open PRs** setting. It can open a PR if the setting is on, or stop at code changes if it's off. Either way, **Enable Code Generation** must be on for Autofix to write code. Before, it stopped at the root cause. Send `"stopping_point": "root_cause"` to keep the old behavior.
 - **Continuing a run:** sending `step` as `root_cause`, `solution`, or `code_changes` with a `run_id` returns `404`. Set `stopping_point` when you start the run instead.
 
 ## Coming later
