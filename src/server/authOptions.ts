@@ -14,7 +14,13 @@ const providers: Provider[] = [
   }),
 ];
 
-if (process.env.NODE_ENV === "development") {
+// Google OAuth does not accept per-branch preview hosts. Vercel SSO already
+// protects previews, so they get the password-free login too.
+export const devLoginEnabled =
+  process.env.NODE_ENV === "development" ||
+  process.env.VERCEL_ENV === "preview";
+
+if (devLoginEnabled) {
   providers.push(
     CredentialsProvider({
       name: "DevProvider",
