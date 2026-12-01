@@ -1,5 +1,16 @@
 import * as Sentry from "@sentry/nextjs";
-import { and, desc, eq, ilike, inArray, or, type SQL, sql } from "drizzle-orm";
+import {
+  and,
+  desc,
+  eq,
+  ilike,
+  inArray,
+  lt,
+  lte,
+  or,
+  type SQL,
+  sql,
+} from "drizzle-orm";
 import { NextResponse } from "next/server";
 import { db } from "@/server/db";
 import { _CategoryToChangelog, Category, Changelog } from "@/server/db/schema";
@@ -54,8 +65,15 @@ export async function GET(request: Request) {
     if (from || to) {
       if (from)
         whereClauses.push(sql`${Changelog.publishedAt} >= ${new Date(from)}`);
-      if (to)
-        whereClauses.push(sql`${Changelog.publishedAt} <= ${new Date(to)}`);
+      if (to) {
+        const cutoff = new Date(to);
+        if (/^\d{4}-\d{2}-\d{2}$/.test(to)) {
+          cutoff.setUTCDate(cutoff.getUTCDate() + 1);
+          whereClauses.push(lt(Changelog.publishedAt, cutoff));
+        } else {
+          whereClauses.push(lte(Changelog.publishedAt, cutoff));
+        }
+      }
     }
 
     if (search) {
