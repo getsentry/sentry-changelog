@@ -4,7 +4,7 @@ import { LockClosedIcon } from "@radix-ui/react-icons";
 import { Avatar, Box, Button, Card, Flex, Link, Text } from "@radix-ui/themes";
 import { signIn, signOut, useSession } from "next-auth/react";
 
-export default function Component({ className = "", devLogin = false }) {
+export default function Component({ className = "" }) {
   const { data: session } = useSession();
   if (session) {
     return (
@@ -34,18 +34,13 @@ export default function Component({ className = "", devLogin = false }) {
         <LockClosedIcon width="16" height="16" /> Sign In
       </Button>
 
-      {devLogin && (
+      {process.env.NODE_ENV === "development" && (
         <Button
           className={className}
-          // Without a redirect, the session cookie stays on the preview host.
-          onClick={() =>
-            signIn("credentials", { redirect: false }).then(() =>
-              window.location.reload(),
-            )
-          }
+          onClick={() => signIn("credentials")}
           size="4"
         >
-          <LockClosedIcon width="16" height="16" /> Dev Mode Sign In
+          <LockClosedIcon width="16" height="16" /> Dev Mode Sign In (Dev Only)
         </Button>
       )}
     </>

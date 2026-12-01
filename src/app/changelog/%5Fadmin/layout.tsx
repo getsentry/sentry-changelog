@@ -4,7 +4,7 @@ import { type ReactNode, Suspense } from "react";
 
 import LoginButton from "@/client/components/loginButton";
 import { NextAuthSessionProvider } from "@/client/components/nextAuthSessionProvider";
-import { authOptions, devLoginEnabled } from "@/server/authOptions";
+import { authOptions } from "@/server/authOptions";
 
 export const metadata: Metadata = {
   robots: "noindex, nofollow",
@@ -18,7 +18,7 @@ export default async function Layout({ children }: { children: ReactNode }) {
       {children}
       <div className="fixed top-3 right-4 z-50">
         <Suspense fallback={null}>
-          <LoginButton devLogin={devLoginEnabled} />
+          <LoginButton />
         </Suspense>
       </div>
     </div>
@@ -26,7 +26,7 @@ export default async function Layout({ children }: { children: ReactNode }) {
   if (!session) {
     content = (
       <div className="relative min-h-[calc(100vh-8rem)] w-full mx-auto bg-gray-200 pt-16 flex items-center justify-center">
-        <LoginButton devLogin={devLoginEnabled} />
+        <LoginButton />
       </div>
     );
   }
