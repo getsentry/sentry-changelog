@@ -24,6 +24,7 @@ Follow conventional commits matching existing history:
 - **Testing:** Vitest
 - **Monitoring:** Sentry (`@sentry/nextjs`)
 - **CMS:** Contentful
+- **Auth:** NextAuth.js v4
 - **Hosting:** Vercel
 
 ## Pre-commit Hooks

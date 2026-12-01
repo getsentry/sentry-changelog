@@ -22,6 +22,7 @@ describe("proxy matcher", () => {
     "/",
     "/changelog/",
     "/changelog/javascript-sdk-v11/",
+    "/changelog/_admin/",
   ])("runs on page %s", (url) => {
     expect(matches(url)).toBe(true);
   });
@@ -151,7 +152,7 @@ describe("proxy Markdown negotiation", () => {
   });
 
   it.each([
-    "/changelog/javascript-sdk-v11/assets/",
+    "/changelog/_admin/",
     "/changelog/?page=2",
   ])("keeps HTML for an AI agent on %s, which has no Markdown", (path) => {
     const response = proxy(viaSentryIo(path, { "user-agent": BOT_UA }));
@@ -217,12 +218,12 @@ describe("proxy Profound reporting", () => {
   });
 
   it("also posts an AI agent's hit on an HTML page", async () => {
-    proxy(viaSentryIo("/changelog/?page=2", { "user-agent": BOT_UA }));
+    proxy(viaSentryIo("/changelog/_admin/", { "user-agent": BOT_UA }));
     await runAfter();
 
     expect(fetchMock).toHaveBeenCalledTimes(1);
     expect(JSON.parse(fetchMock.mock.calls[0][1].body)[0].path).toBe(
-      "/changelog/",
+      "/changelog/_admin/",
     );
   });
 

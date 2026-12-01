@@ -53,7 +53,8 @@ the same serverless Postgres used in production — so there's no Docker to mana
    NEON_DATABASE_URL=postgresql://<user>:<password>@<endpoint>-pooler.<region>.aws.neon.tech/neondb?sslmode=require
    ```
 
-   See `.env.example` for the full list of variables.
+   Non-secret defaults (`NEXTAUTH_URL`, `NEXTAUTH_SECRET`) come from the committed
+   `.env.development`. See `.env.example` for the full list of variables.
 
 4. **Apply the schema and (optionally) seed**
 

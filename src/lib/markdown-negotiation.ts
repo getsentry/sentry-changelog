@@ -13,7 +13,8 @@ export const MARKDOWN_VARY = "Accept, User-Agent";
 //   /changelog/<slug>/ -> /api/changelog/<slug>/markdown/
 // The Markdown index is the unfiltered first page, so a filtered or paginated
 // index (?page=2, ?search=…) has none; other params such as utm_source don't
-// change the page. Deeper paths have none either.
+// change the page. Admin pages (/changelog/_admin/...) and deeper paths have
+// none either.
 export function markdownRouteFor(url: URL): string | null {
   if (url.pathname === "/changelog/") {
     const filtered = Object.keys(feedParsers).some((key) =>

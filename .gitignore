@@ -39,4 +39,5 @@ next-env.d.ts
 # dotenv environment variables file
 .env
 .env*.local
+!.env.development
 .vscode/settings.json
