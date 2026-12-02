@@ -28,8 +28,6 @@ jobs:
           --health-retries 10
     env:
       NEON_DATABASE_URL: postgresql://postgres:changelog_test@localhost:5432/changelog_test
-      NEXTAUTH_SECRET: ci-test-secret
-      NEXTAUTH_URL: http://localhost:3033
 
     steps:
       - name: Checkout code

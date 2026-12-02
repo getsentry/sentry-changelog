@@ -35,10 +35,7 @@ describe("changelog.sentry.dev redirects", () => {
   });
 
   it.each([
-    "https://changelog.sentry.dev/changelog/_admin/",
-    "https://changelog.sentry.dev/changelog/_admin/preview/unpublished-draft/",
     "https://changelog.sentry.dev/api/changelogs/",
-    "https://changelog.sentry.dev/api/auth/session/",
     "https://changelog.sentry.dev/fonts/rubik-latin-regular.woff2",
     "https://changelog.sentry.dev/_next/static/chunks/main.js",
   ])("keeps %s on changelog.sentry.dev", async (url) => {
