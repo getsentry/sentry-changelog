@@ -9,7 +9,7 @@ platform:
   - node
   - react-native
 broadcastCategory: sdk_update
-published: false
+published: true
 date: 2026-07-31
 author: rahulchhabria@sentry.io
 ---

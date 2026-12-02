@@ -9,7 +9,7 @@ platform:
   - javascript
   - node
 broadcastCategory: sdk_update
-published: false
+published: true
 date: 2026-09-29
 author: andrei.borza@sentry.io
 ---
