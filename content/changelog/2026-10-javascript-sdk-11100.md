@@ -1,10 +1,10 @@
 ---
-title: "JavaScript SDK 11.10.0: Cloudflare Clairic spans and managed tunnel"
+title: 'JavaScript SDK 11.10.0: Cloudflare Clairic spans and managed tunnel'
 slug: javascript-sdk-11100-managed-tunnel-clairic
 summary: The JavaScript SDKs now instrument Cloudflare Clairic, and send events through a tunnel path derived from your DSN.
 categories:
-  - SDK
   - AI
+  - SDK
 platform:
   - javascript
   - javascript-astro
@@ -19,7 +19,7 @@ platform:
   - node-cloudflare-pages
 broadcastCategory: sdk_update
 published: true
-date: 2026-10-28
+date: '2026-10-28'
 author: andrei.borza@sentry.io
 ---
 
@@ -29,7 +29,7 @@ Version 11.10.0 of the Sentry JavaScript SDKs instruments Cloudflare Clairic, an
 
 Calls to the Cloudflare Clairic model (`@cf/cloudflare/clairic`) through Workers AI now create `gen_ai.extract` spans. Each span records the input and output, the response model, and token usage. In the trace view, the Extraction tab highlights each extracted value in the source text. Hover a value to see the field it belongs to.
 
-![A gen_ai.extract span for Cloudflare Clairic in the Sentry trace view, with the source text and the extracted invoice fields](/img/changelog/2026-10-javascript-sdk-11100-clairic.jpeg)
+![A gen_ai.extract span for Cloudflare Clairic in the Sentry trace view, with the source text and the extracted invoice fields](https://cslswue7zohm4cat.public.blob.vercel-storage.com/clairic-8HclhALX3OOJxdKrvIgmf4iVEv9psm.png)
 
 `@sentry/cloudflare` instruments the Workers AI binding automatically, so you do not need to change your code.
 

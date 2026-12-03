@@ -10,8 +10,8 @@ platform:
   - bun
   - deno
 broadcastCategory: sdk_update
-published: false
-date: 2026-09-23
+published: true
+date: '2026-09-23'
 author: andrei.borza@sentry.io
 ---
 

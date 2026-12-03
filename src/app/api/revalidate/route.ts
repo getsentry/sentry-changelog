@@ -30,7 +30,7 @@ export async function POST(request: Request) {
         payload.slugs.some(
           (slug: unknown) =>
             typeof slug !== "string" ||
-            !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) ||
+            !/^[A-Za-z0-9-]+$/.test(slug) ||
             slug.length > 255,
         )
       ) {

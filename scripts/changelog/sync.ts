@@ -17,9 +17,15 @@ const schema = {
   _CategoryToChangelog,
 };
 
+// Reports what a sync would change without writing, e.g. to check that the
+// files match production before a risky merge. It runs in a read-only
+// transaction, which also works through Neon's connection pooler.
+const dryRun = process.argv.includes("--dry-run");
+
 const pool = new Pool({
   connectionString: process.env.NEON_DATABASE_URL,
-  options: "-c statement_timeout=60000",
+  // The pooler rejects startup options; a dry run does not need the timeout.
+  ...(dryRun ? {} : { options: "-c statement_timeout=60000" }),
 });
 
 const db = drizzle(pool, { schema });
@@ -45,8 +51,8 @@ type LockedChangelogRow = typeof Changelog.$inferSelect;
 
 /**
  * Upserts every file in content/changelog/ into the Changelog table, keyed by
- * slug. Only slugs that exist as files are touched — posts created solely
- * through the admin UI are never modified or deleted by this script.
+ * slug. Only slugs that exist as files are touched; rows without a file are
+ * never modified or deleted by this script.
  *
  * Receives a Drizzle transaction client (`tx`) so the whole run is atomic: if
  * any entry fails, every upsert in the run is rolled back.
@@ -56,36 +62,27 @@ async function syncEntry(
   entry: ChangelogFileEntry,
 ): Promise<{
   slug: string;
-  skipped?: boolean;
   unchanged?: boolean;
+  changes?: string[];
   published?: boolean;
   deleted?: boolean;
 }> {
   const { slug, frontmatter, content } = entry;
 
-  // Lock the row (if it exists) for the rest of the transaction with SELECT …
-  // FOR UPDATE. This closes the read-then-write race: a concurrent admin save
-  // either committed before this lock (so we read adminManaged=true and skip)
-  // or blocks until this sync commits and then applies on top — so a UI edit
-  // is never silently overwritten.
-  const [existing] = await tx
+  const query = tx
     .select()
     .from(Changelog)
     .where(eq(Changelog.slug, slug))
-    .limit(1)
-    .for("update");
-
-  // Once an entry has been touched in the admin UI it is owned by the UI;
-  // never overwrite it from its file.
-  if (existing?.adminManaged) {
-    return { slug, skipped: true };
-  }
+    .limit(1);
+  // Lock the row so two concurrent syncs cannot interleave their writes.
+  // A dry run reads only, and read-only transactions cannot lock rows.
+  const [existing] = dryRun ? await query : await query.for("update");
 
   const categoryNames = Array.isArray(frontmatter.categories)
     ? frontmatter.categories
     : [];
 
-  if (categoryNames.length > 0) {
+  if (categoryNames.length > 0 && !dryRun) {
     await tx
       .insert(Category)
       .values(categoryNames.map((name: string) => ({ name })))
@@ -171,22 +168,34 @@ async function syncEntry(
       ...common,
       authorId: authorId ?? (clearAuthorOnUpdate ? null : existing.authorId),
     };
-    const unchanged =
-      Object.entries(values).every(
-        ([key, value]) =>
-          JSON.stringify(existing[key as keyof LockedChangelogRow]) ===
-          JSON.stringify(value),
-      ) &&
-      JSON.stringify([...new Set(categoryNames)].sort()) ===
-        JSON.stringify(oldCategories.map(({ name }) => name).sort());
-    if (unchanged) return { slug, published, deleted, unchanged: true };
+    const changes = Object.entries(values)
+      .filter(([key, value]) =>
+        // Files trim the body, so trailing newlines in older rows are not a
+        // change.
+        key === "content"
+          ? existing.content?.trim() !== value
+          : JSON.stringify(existing[key as keyof LockedChangelogRow]) !==
+            JSON.stringify(value),
+      )
+      .map(([key]) => key);
+    if (
+      JSON.stringify([...new Set(categoryNames)].sort()) !==
+      JSON.stringify(oldCategories.map(({ name }) => name).sort())
+    ) {
+      changes.push("categories");
+    }
+    if (changes.length === 0) {
+      return { slug, published, deleted, unchanged: true };
+    }
+    if (dryRun) return { slug, published, deleted, changes };
+  } else if (dryRun) {
+    return { slug, published, deleted, changes: ["new entry"] };
   }
 
   const [changelog] = await tx
     .insert(Changelog)
     .values({
       ...common,
-      adminManaged: false,
       ...(authorId ? { authorId } : {}),
     })
     .onConflictDoUpdate({
@@ -288,26 +297,36 @@ async function main() {
   // All upserts run in one transaction: a failure on any entry rolls back the
   // entire run rather than leaving the database half-updated.
   const typedEntries = entries as ChangelogFileEntry[];
-  const results = await db.transaction(async (tx) => {
-    const out: Array<{
-      slug: string;
-      skipped?: boolean;
-      unchanged?: boolean;
-      published?: boolean;
-      deleted?: boolean;
-    }> = [];
-    for (const entry of typedEntries) {
-      out.push(await syncEntry(tx as NodePgTransaction<any, any>, entry));
+  const results = await db.transaction(
+    async (tx) => {
+      const out: Array<{
+        slug: string;
+        unchanged?: boolean;
+        changes?: string[];
+        published?: boolean;
+        deleted?: boolean;
+      }> = [];
+      for (const entry of typedEntries) {
+        out.push(await syncEntry(tx as NodePgTransaction<any, any>, entry));
+      }
+      return out;
+    },
+    dryRun ? { accessMode: "read only" } : undefined,
+  );
+
+  if (dryRun) {
+    const changed = results.filter((result) => !result.unchanged);
+    for (const result of changed) {
+      console.log(`  ~ ${result.slug}: ${result.changes?.join(", ")}`);
     }
-    return out;
-  });
+    console.log(
+      `Dry run: ${changed.length} of ${results.length} entries would change.`,
+    );
+    return;
+  }
 
   // Only logged after the transaction has committed.
   for (const result of results) {
-    if (result.skipped) {
-      console.log(`  ↷ ${result.slug} (skipped — admin-managed)`);
-      continue;
-    }
     const state = result.deleted
       ? "deleted"
       : result.published
@@ -318,9 +337,7 @@ async function main() {
   console.log("Done.");
 
   await revalidateSite(
-    results
-      .filter((result) => !result.skipped && !result.unchanged)
-      .map(({ slug }) => slug),
+    results.filter((result) => !result.unchanged).map(({ slug }) => slug),
   );
 }
 
