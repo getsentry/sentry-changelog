@@ -11,7 +11,7 @@ platform:
   - deno
 broadcastCategory: sdk_update
 published: true
-date: 2026-09-23
+date: '2026-09-23'
 author: andrei.borza@sentry.io
 ---
 

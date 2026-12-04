@@ -10,7 +10,7 @@ platform:
   - ruby-rack
 broadcastCategory: sdk_update
 published: true
-date: 2026-09-01
+date: '2026-09-01'
 author: neel.shah@sentry.io
 ---
 
