@@ -2,7 +2,6 @@
 title: PHP Laravel SDK 3.8 Release
 slug: 2023-9-5-php-laravel-sdk-3-8-release
 summary: The Sentry SDK team is happy to announce the immediate availability of Sentry Laravel SDK v3.8.0. Features See the full release changelog here .
-published: true
 date: '2023-09-05T12:40:31.000Z'
 ---
 

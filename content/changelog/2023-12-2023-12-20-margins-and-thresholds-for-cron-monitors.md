@@ -4,7 +4,6 @@ slug: 2023-12-20-margins-and-thresholds-for-cron-monitors
 summary: Not every failed job warrants an alert. The new Margins alerting feature tells Sentry when to mark a job as failed or missed, and Failure and Recovery...
 categories:
   - CRONS
-published: true
 date: '2023-12-19T23:46:52.000Z'
 ---
 

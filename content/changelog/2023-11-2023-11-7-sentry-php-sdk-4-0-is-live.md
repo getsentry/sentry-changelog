@@ -5,7 +5,6 @@ summary: 'We are thrilled to announce the release of a new major version of our 
 categories:
   - PHP
   - SDKS
-published: true
 date: '2023-11-07T12:28:55.000Z'
 ---
 

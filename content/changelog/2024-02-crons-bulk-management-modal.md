@@ -5,7 +5,6 @@ summary: Cron monitors can now be managed in bulk.
 categories:
   - CRONS
   - UI/UX UPDATE
-published: true
 date: '2024-02-21T16:16:27.721Z'
 author: dgriesser@sentry.io
 ---

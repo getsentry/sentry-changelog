@@ -8,7 +8,6 @@ categories:
 platform:
   - apple-ios
   - apple-macos
-published: true
 date: '2026-08-12T15:39:34.558Z'
 author: itay.brenner@sentry.io
 ---

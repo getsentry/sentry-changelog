@@ -2,7 +2,6 @@
 title: Analyze Slow Database Performance with Query Insights
 slug: 2023-9-28-analyze-slow-database-performance-with-query-insights
 summary: As of today, Sentry has introduced the new Queries Insights workflow as the latest addition to our Performance product. With Query Insights, you can quickly...
-published: true
 date: '2023-09-28T17:31:19.000Z'
 ---
 

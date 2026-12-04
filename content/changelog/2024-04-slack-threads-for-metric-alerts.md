@@ -4,7 +4,6 @@ slug: slack-threads-for-metric-alerts
 summary: Sentry's metric alerts will use Slack thread to reduce channel noise from Metric Alerts
 categories:
   - INTEGRATIONS
-published: true
 date: '2024-04-02T16:34:20.078Z'
 author: dhrumil.parekh@sentry.io
 ---

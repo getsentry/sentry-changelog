@@ -9,7 +9,6 @@ categories:
   - MOBILE
   - REACT-NATIVE
   - REPLAY
-published: true
 date: '2024-07-18T20:01:37.238Z'
 author: jasmin.kassas@sentry.io
 ---

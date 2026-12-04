@@ -5,7 +5,6 @@ summary: The breadcrumbs section of the issue details page has a new look! You'l
 categories:
   - ISSUES
   - UI/UX UPDATE
-published: true
 date: '2024-08-07T20:21:48.383Z'
 author: leander.rodrigues@sentry.io
 ---

@@ -4,7 +4,6 @@ slug: custom-global-filters-available-for-dashboards-early-adopter
 summary: Global filters can now be added for any of the same properties available when using widget builder.
 categories:
   - DASHBOARDS
-published: true
 date: '2025-10-28T20:24:10.227Z'
 author: benjamin.coe@sentry.io
 ---

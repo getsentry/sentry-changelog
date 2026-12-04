@@ -5,7 +5,6 @@ summary: Issues are getting smarter! Instead of always showing you the latest ev
 categories:
   - ISSUES
   - UI/UX UPDATE
-published: true
 date: '2023-08-17T18:58:42.000Z'
 ---
 

@@ -4,7 +4,6 @@ slug: the-new-trace-view-is-generally-available
 summary: 'The trace view now allows more efficient debugging of performance problems by displaying events as a part of the trace they belong to, at all times. '
 categories:
   - PERFORMANCE
-published: true
 date: '2024-05-02T17:30:14.768Z'
 author: abdullah.khan@sentry.io
 ---

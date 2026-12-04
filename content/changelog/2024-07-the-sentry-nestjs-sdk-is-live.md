@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/3QWgMwY-NestJs%20
 categories:
   - JAVASCRIPT
   - SDKS
-published: true
 date: '2024-07-10T12:53:36.600Z'
 author: nico.hrubec@sentry.io
 ---

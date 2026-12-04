@@ -9,11 +9,10 @@ export async function GET(
   const { slug } = await params;
 
   try {
-    const entry = await getChangelog(slug);
-    if (!entry?.published) {
+    const changelog = await getChangelog(slug);
+    if (!changelog) {
       return NextResponse.json({ error: "Not found" }, { status: 404 });
     }
-    const { published: _published, ...changelog } = entry;
 
     // No explicit Cache-Control: getsentry reads this API for broadcast
     // targeting, so a deploy must change the response at once.

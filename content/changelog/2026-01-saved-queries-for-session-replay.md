@@ -5,7 +5,6 @@ summary: Replay filters (events, tags, URLs, CSS selectors, etc.) can now be sav
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/GxuOgUc-session-replay.jpeg
 categories:
   - REPLAY
-published: true
 date: '2026-01-30T18:47:37.917Z'
 author: allison.rogers@sentry.io
 ---

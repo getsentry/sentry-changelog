@@ -29,7 +29,6 @@ const LEGACY_SLUGS = new Set([
   "session-replay--quality-of-life-updates",
   "Span-Metrics",
   "turso--sentry-trace-slow-queries-and-capture-sqlite-errors",
-  "version-201---the-update-no-one-asked-for",
 ]);
 const FRONTMATTER_RE = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/;
 
@@ -187,18 +186,12 @@ export function validateEntries(entries, legacyIds) {
       }
     }
 
-    if (
-      frontmatter.published !== undefined &&
-      typeof frontmatter.published !== "boolean"
-    ) {
-      errors.push(`${prefix} "published" must be a boolean`);
-    }
-
-    if (
-      frontmatter.deleted !== undefined &&
-      typeof frontmatter.deleted !== "boolean"
-    ) {
-      errors.push(`${prefix} "deleted" must be a boolean`);
+    for (const key of ["published", "deleted"]) {
+      if (frontmatter[key] !== undefined) {
+        errors.push(
+          `${prefix} "${key}" is not supported: every entry on main is live. Keep a draft in an open pull request, and delete the file to remove an entry.`,
+        );
+      }
     }
 
     const dateValue = frontmatter.date ?? frontmatter.publishedAt;
@@ -209,12 +202,8 @@ export function validateEntries(entries, legacyIds) {
       errors.push(
         `${prefix} "date" (${dateValue}) is not a valid date (use YYYY-MM-DD)`,
       );
-    } else if (
-      dateValue === undefined &&
-      frontmatter.published &&
-      !frontmatter.deleted
-    ) {
-      errors.push(`${prefix} "date" is required when "published" is true`);
+    } else if (dateValue === undefined) {
+      errors.push(`${prefix} "date" is required`);
     }
 
     if (
@@ -247,7 +236,7 @@ export function validateEntries(entries, legacyIds) {
       }
     }
 
-    if (!frontmatter.deleted && content.trim() === "") {
+    if (content.trim() === "") {
       errors.push(`${prefix} body content is empty`);
     }
   }

@@ -7,7 +7,6 @@ categories:
   - CI
   - CODE MAPPINGS
   - JAVA
-published: true
 date: '2026-04-09T10:03:51.547Z'
 author: roman.zavarnitsyn@sentry.io
 ---

@@ -4,7 +4,6 @@ slug: turso--sentry-trace-slow-queries-and-capture-sqlite-errors
 summary: "Turso allows developers to ship applicaitons with SQLite solutions to production. Enabling developers to scale and provide proximity to their users.\r\n\r\nTogether with Sentry, it is now even easier to monitor those applications and database interactions."
 categories:
   - INTEGRATIONS
-published: true
 date: '2024-08-09T09:26:27.515Z'
 author: steven.eubank@sentry.io
 ---

@@ -5,7 +5,6 @@ summary: "Uptime Monitoring is now available in early access to help track your 
 categories:
   - EARLY ACCESS
   - UPTIME
-published: true
 date: '2024-08-15T18:46:39.962Z'
 author: gabriel.lopes@sentry.io
 ---

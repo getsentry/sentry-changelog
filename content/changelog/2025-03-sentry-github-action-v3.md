@@ -3,7 +3,6 @@ title: Sentry GitHub Action v3
 slug: sentry-github-action-v3
 summary: 'Sentry''s Release GitHub Action v3 is out with improved source maps support '
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/xQiuogo-Continuous_Profiling.jpg
-published: true
 date: '2025-03-03T11:37:12.792Z'
 author: andrei.borza@sentry.io
 ---

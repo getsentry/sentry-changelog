@@ -8,7 +8,6 @@ categories:
   - ISSUES
   - MOBILE
   - UI/UX UPDATE
-published: true
 date: '2024-02-13T14:13:51.243Z'
 author: steven.eubank@sentry.io
 ---

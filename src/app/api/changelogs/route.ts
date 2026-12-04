@@ -50,11 +50,11 @@ export async function GET(request: Request) {
 
     const changelogs = (await getChangelogs())
       .filter((entry) => {
-        const time = entry.publishedAt?.getTime() ?? null;
-        if (fromTime !== null && (time === null || time < fromTime)) {
+        const time = entry.publishedAt.getTime();
+        if (fromTime !== null && time < fromTime) {
           return false;
         }
-        if (toTime !== null && (time === null || time > toTime)) {
+        if (toTime !== null && time > toTime) {
           return false;
         }
         if (
@@ -68,8 +68,7 @@ export async function GET(request: Request) {
           !category || entry.categories.some(({ name }) => name === category)
         );
       })
-      .slice(offset, offset + limit)
-      .map(({ published: _published, ...entry }) => entry);
+      .slice(offset, offset + limit);
 
     return NextResponse.json(changelogs);
   } catch (error) {

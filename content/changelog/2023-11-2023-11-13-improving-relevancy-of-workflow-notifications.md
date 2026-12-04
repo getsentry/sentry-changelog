@@ -4,7 +4,6 @@ slug: 2023-11-13-improving-relevancy-of-workflow-notifications
 summary: We've streamlined the user experience for workflow notifications. If you or your team were previously assigned to an issue that gets re-assigned to...
 categories:
   - ISSUES
-published: true
 date: '2023-11-13T19:31:18.000Z'
 ---
 

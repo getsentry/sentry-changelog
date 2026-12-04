@@ -4,7 +4,6 @@ slug: markdown-widgets-for-custom-dashboards
 summary: You can now add rich text markdown widgets to your custom dashboard.
 categories:
   - DASHBOARDS
-published: true
 date: '2026-03-30T18:58:37.980Z'
 author: benjamin.coe@sentry.io
 ---

@@ -5,7 +5,6 @@ summary: "The Dev Toolbar, now in open beta, is a floating widget in your web ap
 categories:
   - BETA
   - ISSUES
-published: true
 date: '2024-12-16T18:10:47.641Z'
 author: jasmin.kassas@sentry.io
 ---

@@ -7,7 +7,6 @@ categories:
   - IOS
   - MOBILE
   - PERFORMANCE
-published: true
 date: '2024-03-06T13:58:10.255Z'
 author: steven.eubank@sentry.io
 ---

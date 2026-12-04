@@ -5,7 +5,6 @@ summary: 'Issue sorting just got a new default: ''Recommended.'' It surfaces the
 categories:
   - ISSUES
 broadcastCategory: feature
-published: true
 date: '2026-07-21T16:04:29.705Z'
 author: allison.rogers@sentry.io
 ---

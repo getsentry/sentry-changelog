@@ -16,12 +16,10 @@ export async function GET() {
   ];
 
   for (const entry of changelogs) {
-    const date = entry.publishedAt
-      ? entry.publishedAt.toISOString().split("T")[0]
-      : "";
+    const date = entry.publishedAt.toISOString().split("T")[0];
     const url = `https://sentry.io/changelog/${entry.slug}`;
     lines.push(`## [${entry.title}](${url})`);
-    if (date) lines.push(`Published: ${date}`);
+    lines.push(`Published: ${date}`);
     lines.push("");
     if (entry.summary) lines.push(entry.summary.trim(), "");
     lines.push("---", "");

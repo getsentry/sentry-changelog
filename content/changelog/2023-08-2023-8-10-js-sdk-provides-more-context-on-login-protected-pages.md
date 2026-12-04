@@ -5,7 +5,6 @@ summary: The new ContextLines integration is now available as an optional integr
 categories:
   - ERROR MONITORING
   - SDKS
-published: true
 date: '2023-08-10T12:29:13.000Z'
 ---
 

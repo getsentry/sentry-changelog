@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/JAMWQ_c-js-hero.j
 categories:
   - JAVASCRIPT
   - SDKS
-published: true
 date: '2025-03-26T07:53:25.593Z'
 author: lukas.stracke@sentry.io
 ---

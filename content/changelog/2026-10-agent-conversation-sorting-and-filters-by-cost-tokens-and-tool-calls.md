@@ -6,7 +6,6 @@ categories:
   - AI
   - Agent Monitoring
 broadcastCategory: feature
-published: true
 date: '2026-10-16T18:59:28.974Z'
 author: tanvi.kaur@sentry.io
 ---

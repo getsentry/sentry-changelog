@@ -5,7 +5,6 @@ summary: "Size Analysis is now generally available in Sentry. It helps you monit
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/DT6fr5Q-Hero_Size_Analysis.jpg
 categories:
   - MOBILE
-published: true
 date: '2026-02-10T22:43:23.238Z'
 author: steve.zegalia@sentry.io
 ---

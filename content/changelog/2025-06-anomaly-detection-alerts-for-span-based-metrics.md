@@ -2,7 +2,6 @@
 title: Anomaly Detection Alerts for Span based Metrics
 slug: anomaly-detection-alerts-for-span-based-metrics
 summary: You can now setup anomaly detection alerts for any span based query
-published: true
 date: '2025-06-04T14:23:15.174Z'
 author: dhrumil.parekh@sentry.io
 ---

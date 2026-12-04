@@ -5,7 +5,6 @@ summary: Understanding all of your Crons statuses at a glance is now easier with
 categories:
   - BETA
   - CRONS
-published: true
 date: '2023-06-21T01:25:50.000Z'
 ---
 

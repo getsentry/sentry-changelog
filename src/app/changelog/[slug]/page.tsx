@@ -27,10 +27,6 @@ export async function generateMetadata(
     return { title: (await parent).title };
   }
 
-  if (changelog && !changelog.published) {
-    return { title: (await parent).title };
-  }
-
   return {
     title: changelog?.title,
     description: changelog?.summary,
@@ -49,7 +45,7 @@ export default async function ChangelogEntry(props: {
   const params = await props.params;
   const changelog = await getChangelog(params.slug);
 
-  if (!changelog?.published) {
+  if (!changelog) {
     notFound();
   }
 

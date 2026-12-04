@@ -5,7 +5,6 @@ summary: Application Metrics now support heatmap visualizations
 categories:
   - DASHBOARDS
   - METRICS
-published: true
 date: '2026-07-16T19:06:15.719Z'
 author: benjamin.coe@sentry.io
 ---

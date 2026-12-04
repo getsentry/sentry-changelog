@@ -2,7 +2,6 @@
 title: 'Elixir SDK: What''s new since major release 10.0.0?'
 slug: 2023-12-14-elixir-sdk-what-s-new-since-major-release-10-0-0
 summary: We've been working on a number of ship for our Elixir SDK in recent weeks. See the release notes for a full list of features and fixes, to ensure the Elixir...
-published: true
 date: '2023-12-14T22:16:21.000Z'
 ---
 

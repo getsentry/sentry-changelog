@@ -5,7 +5,6 @@ summary: Create dashboard widgets directly from your Metrics queries
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/Fy5qGu8-Metrics.jpg.webp
 categories:
   - METRICS
-published: true
 date: '2026-01-28T17:45:27.845Z'
 author: dhrumil.parekh@sentry.io
 ---

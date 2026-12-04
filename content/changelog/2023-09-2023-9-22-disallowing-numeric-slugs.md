@@ -2,7 +2,6 @@
 title: Disallowing numeric slugs
 slug: 2023-9-22-disallowing-numeric-slugs
 summary: We will not allow users to create numeric slugs anymore. What that means is you can’t have a ‘007’ team slug or a ‘000’ project slug anymore! Why? We want to...
-published: true
 date: '2023-09-22T20:43:04.000Z'
 ---
 

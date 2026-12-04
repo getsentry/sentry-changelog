@@ -5,7 +5,6 @@ summary: The tree compare tool helps diagnose hydration errors in React by ident
 categories:
   - JAVASCRIPT
   - REPLAY
-published: true
 date: '2024-11-21T22:40:16.207Z'
 author: angela.jiang@sentry.io
 ---

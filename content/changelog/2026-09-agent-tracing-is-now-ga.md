@@ -5,7 +5,6 @@ summary: Sentry's Agent Tracing is now GA — trace every model call, tool execu
 categories:
   - Agent Monitoring
 broadcastCategory: announcement
-published: true
 date: '2026-09-11T08:00:33.528Z'
 author: alexandra.cota@sentry.io
 ---

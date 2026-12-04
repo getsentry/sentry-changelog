@@ -4,7 +4,6 @@ slug: new-nav-issue-views-ga
 summary: 'Sentry''s new redesigned navigation and Issue Views are now generally available for users to opt in to. '
 categories:
   - FRONTEND
-published: true
 date: '2025-06-05T17:40:30.495Z'
 author: michael.sun@sentry.io
 ---

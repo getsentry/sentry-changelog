@@ -8,7 +8,6 @@ categories:
   - BETA
   - Logs
   - Seer
-published: true
 date: '2025-05-27T23:40:03.963Z'
 author: alessandro.segala@sentry.io
 ---

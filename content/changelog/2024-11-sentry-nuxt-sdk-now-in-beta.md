@@ -7,7 +7,6 @@ categories:
   - BETA
   - JAVASCRIPT
   - SDKS
-published: true
 date: '2024-11-07T15:34:28.316Z'
 author: steven.eubank@sentry.io
 ---

@@ -8,7 +8,6 @@ categories:
   - INSIGHTS
   - RELEASES
   - UI/UX UPDATE
-published: true
 date: '2025-04-09T21:07:52.274Z'
 author: ryan.albrecht@sentry.io
 ---

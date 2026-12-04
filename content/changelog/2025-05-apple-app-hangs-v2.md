@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/hy35tiQ-Screensho
 categories:
   - IOS
   - MOBILE
-published: true
 date: '2025-05-22T22:46:07.355Z'
 author: steve.zegalia@sentry.io
 ---

@@ -35,7 +35,6 @@ async function writeEntry(
   // JSON values are valid YAML, including strings that contain Markdown.
   const fields = {
     title: `Branch ${slug}`,
-    published: true,
     date: "2026-10-05",
     ...frontmatter,
   };
@@ -125,7 +124,6 @@ describe("changelog files", () => {
         "title: New MCP tools",
         "slug: new-mcp-tools",
         "summary: New tools from this branch.",
-        "published: true",
         "date: 2026-10-05",
         "categories: [MCP]",
         "---",
@@ -151,17 +149,12 @@ describe("changelog files", () => {
     expect(xml).not.toContain("draft-filename");
   });
 
-  it("hides drafts and deleted entries from public lists", async () => {
+  it("rejects the old published flag, so a draft cannot go live by mistake", async () => {
     await writeEntry("draft", { published: false });
-    await writeEntry("removed", { deleted: true }, "");
 
-    expect(await utils.getChangelogs()).toEqual([]);
-    expect(await utils.getRecentChangelogs()).toEqual([]);
-    expect(await utils.getChangelog("draft")).toMatchObject({
-      published: false,
-      title: "Branch draft",
-    });
-    expect(await utils.getChangelog("removed")).toBeNull();
+    await expect(utils.getChangelogs()).rejects.toThrow(
+      /"published" is not supported/,
+    );
   });
 
   it("returns four recent entries sorted by publication date", async () => {
@@ -210,10 +203,10 @@ describe("changelog files", () => {
     ]);
   });
 
-  it("rejects a published entry without a date, and a renamed legacy slug", async () => {
+  it("rejects an entry without a date, and a renamed legacy slug", async () => {
     await writeFile(
       path.join(contentDirectory, "no-date.md"),
-      "---\ntitle: No date\npublished: true\n---\nBody.\n",
+      "---\ntitle: No date\n---\nBody.\n",
     );
     await expect(utils.getChangelogs()).rejects.toThrow(/"date" is required/);
 
@@ -273,24 +266,6 @@ describe("changelog files", () => {
     );
     expect(detail.status).toBe(200);
     expect(await detail.text()).toContain("Branch **MCP** body.");
-  });
-
-  it.each([
-    { published: false },
-    { deleted: true },
-  ])("keeps private or deleted content out of Markdown responses (%j)", async (frontmatter) => {
-    await writeEntry("hidden-entry", frontmatter);
-
-    const index = await getMarkdownIndex();
-    const detail = await getMarkdownDetail(
-      new Request("https://example.com/api/changelog/hidden-entry/markdown"),
-      {
-        params: Promise.resolve({ slug: "hidden-entry" }),
-      },
-    );
-
-    expect(await index.text()).not.toContain("hidden-entry");
-    expect(detail.status).toBe(404);
   });
 });
 

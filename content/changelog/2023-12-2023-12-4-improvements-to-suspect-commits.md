@@ -4,7 +4,6 @@ slug: 2023-12-4-improvements-to-suspect-commits
 summary: The logic powering suspect commits has been updated to more accurately identify the cause of your issues.
 categories:
   - ISSUES
-published: true
 date: '2023-12-04T18:15:51.000Z'
 ---
 

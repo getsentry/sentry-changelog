@@ -3,7 +3,6 @@ title: Sentry Release GitHub Action Now Available On All Runners
 slug: sentry-release-github-action-now-available-on-all-runners
 summary: Sentry's Release GitHub Action is now available for all GitHub-hosted runners.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/4Qpejmg-Continuous_Profiling.jpg
-published: true
 date: '2025-02-07T09:24:21.870Z'
 author: andrei.borza@sentry.io
 ---

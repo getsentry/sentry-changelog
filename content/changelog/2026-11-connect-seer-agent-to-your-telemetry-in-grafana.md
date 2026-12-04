@@ -5,7 +5,6 @@ summary: You can connect Seer Agent to your Grafana account and let Seer correla
 categories:
   - AI
 broadcastCategory: feature
-published: true
 date: '2026-11-05T21:31:18.319Z'
 author: dhrumil.parekh@sentry.io
 ---

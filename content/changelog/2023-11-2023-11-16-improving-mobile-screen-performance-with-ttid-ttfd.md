@@ -8,7 +8,6 @@ categories:
   - IOS
   - MOBILE
   - PERFORMANCE
-published: true
 date: '2023-11-16T20:34:25.000Z'
 ---
 

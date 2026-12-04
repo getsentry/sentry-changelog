@@ -4,7 +4,6 @@ slug: slack-threads-for-issue-alerts
 summary: Get Slack Thread updates as your team members take action on Sentry Issues
 categories:
   - INTEGRATIONS
-published: true
 date: '2024-05-28T18:07:49.766Z'
 author: dhrumil.parekh@sentry.io
 ---

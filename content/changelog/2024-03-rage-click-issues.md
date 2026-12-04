@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/VWacXdk-replay.jp
 categories:
   - ISSUES
   - REPLAY
-published: true
 date: '2024-03-13T23:42:23.419Z'
 author: jasmin.kassas@sentry.io
 ---

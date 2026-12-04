@@ -5,7 +5,6 @@ summary: Connect code hosted in Origin to Sentry
 categories:
   - INTEGRATIONS
   - SOURCE CONTEXT
-published: true
 date: '2026-10-05T15:20:16.673Z'
 author: peter.mccarron@sentry.io
 ---

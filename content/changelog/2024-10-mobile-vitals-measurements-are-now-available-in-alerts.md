@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/lGnOUfg-Screensho
 categories:
   - Alerts
   - PERFORMANCE
-published: true
 date: '2024-10-30T15:49:17.836Z'
 author: benjamin.coe@sentry.io
 ---

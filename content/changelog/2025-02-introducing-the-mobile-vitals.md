@@ -5,7 +5,6 @@ summary: We've introduced an opinionated Mobile Vitals landing page, summarizing
 categories:
   - MOBILE
   - PERFORMANCE
-published: true
 date: '2025-02-04T20:52:04.588Z'
 author: benjamin.coe@sentry.io
 ---

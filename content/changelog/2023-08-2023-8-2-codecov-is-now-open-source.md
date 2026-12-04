@@ -5,7 +5,6 @@ summary: We published the core repositories that drive Codecov . These repositor
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/codecov-is-now-open-source.png
 categories:
   - CODE COVERAGE
-published: true
 date: '2023-08-02T18:50:19.000Z'
 ---
 

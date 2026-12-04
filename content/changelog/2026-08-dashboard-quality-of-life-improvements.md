@@ -4,7 +4,6 @@ slug: dashboard-quality-of-life-improvements
 summary: Several quality-of-life improvements to make dashboards easier to discover and navigate.
 categories:
   - DASHBOARDS
-published: true
 date: '2026-08-10T15:54:38.903Z'
 author: benjamin.coe@sentry.io
 ---

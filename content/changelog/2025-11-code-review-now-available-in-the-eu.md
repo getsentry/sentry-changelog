@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/rcN_i8o-seer%202_
 categories:
   - Seer
   - code review
-published: true
 date: '2025-11-25T14:32:37.157Z'
 author: sasha.blumenfeld@sentry.io
 ---

@@ -6,7 +6,6 @@ categories:
   - BUSINESS
   - INTEGRATIONS
   - STATS
-published: true
 date: '2026-02-09T20:24:33.192Z'
 author: leander.rodrigues@sentry.io
 ---

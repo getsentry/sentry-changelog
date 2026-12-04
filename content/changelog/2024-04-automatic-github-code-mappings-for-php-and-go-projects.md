@@ -4,7 +4,6 @@ slug: automatic-github-code-mappings-for-php-and-go-projects
 summary: Sentry will automatically set up code mappings for your PHP and Go projects
 categories:
   - INTEGRATIONS
-published: true
 date: '2024-04-10T21:03:10.228Z'
 author: dhrumil.parekh@sentry.io
 ---

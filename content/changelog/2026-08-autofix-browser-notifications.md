@@ -8,7 +8,6 @@ categories:
   - Seer
   - UI/UX UPDATE
 broadcastCategory: feature
-published: true
 date: '2026-08-03T19:54:40.549Z'
 author: ryan.albrecht@sentry.io
 ---

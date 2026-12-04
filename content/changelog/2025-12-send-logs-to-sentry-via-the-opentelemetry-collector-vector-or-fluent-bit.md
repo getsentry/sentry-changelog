@@ -5,7 +5,6 @@ summary: You can now forward logs from the OpenTelemetry Collector, Vector, or F
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/IitwobM-0525-blog-new-logs.jpg
 categories:
   - Logs
-published: true
 date: '2025-12-01T15:10:23.188Z'
 author: aprasad@sentry.io
 ---

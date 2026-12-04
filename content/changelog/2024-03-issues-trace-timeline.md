@@ -6,7 +6,6 @@ categories:
   - ISSUES
   - PERFORMANCE
   - UI/UX UPDATE
-published: true
 date: '2024-03-06T13:54:58.200Z'
 author: steven.eubank@sentry.io
 ---

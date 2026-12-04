@@ -11,8 +11,8 @@ an entry, open a pull request.
 2. Open a pull request. CI validates the frontmatter of every entry and fails
    with a clear message if something is wrong. Open the Vercel preview to review
    the entry before merging: it shows the site exactly as it will be live.
-3. A maintainer reviews and merges to `main`. The deploy publishes the entry if
-   `published: true`.
+3. A maintainer reviews and merges to `main`. The deploy publishes the entry.
+   Every entry on `main` is live, so keep a draft in an open pull request.
 
 Editing an existing entry is the same flow: change the file and open a PR.
 
@@ -27,7 +27,6 @@ slug: improved-traces
 summary: Traces now load 2x faster and show span details inline.
 categories:
   - Performance
-published: true
 date: 2026-06-03
 ---
 
@@ -43,12 +42,10 @@ Body content here…
 | `summary`    | no\*     | Used in listings, search, RSS, and social previews. Recommended.     |
 | `image`      | no       | Hero image URL or path.                                              |
 | `categories` | no       | List of strings. New names need no setup.                            |
-| `published`  | no       | Defaults to `false`. Set `true` to go live.                           |
-| `date`       | if published | `YYYY-MM-DD`. Required when `published: true`. Controls ordering.    |
+| `date`       | yes      | `YYYY-MM-DD`. Controls ordering.                                      |
 | `author`     | no       | Email of the author. Not shown on the site.                           |
 | `platform`   | no       | List of Sentry platform slugs (e.g. `javascript-react`, `python-django`). Scopes getsentry broadcast targeting to matching orgs. Empty = all platforms. Valid slugs are getsentry's platform list (`GETTING_STARTED_DOCS_PLATFORMS`). |
 | `broadcastCategory` | no | Controls the label pill in Sentry's "What's New" panel. One of: `announcement`, `feature`, `sdk_update`. Defaults to `feature` when omitted. |
-| `deleted`    | no       | Set `true` to hide the entry while keeping the file as a record. |
 
 Files starting with `_` (like `_template.md`) or `.` are ignored.
 
@@ -60,7 +57,7 @@ pnpm changelog:validate
 
 ## Ids and "What's New"
 
-getsentry copies each published entry into the "What's New" panel in Sentry
+getsentry copies each entry into the "What's New" panel in Sentry
 once an hour. It matches entries by their `id` in
 [`/api/changelogs`](/README.md#api), so an entry's `id` must never change.
 

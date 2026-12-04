@@ -31,11 +31,8 @@ platform:
 # Defaults to "feature" (New Feature) when omitted or null.
 # broadcastCategory: announcement
 
-# Optional. Defaults to false. Set to true to make the entry live.
-published: false
-
-# Required when published is true. Publish date (YYYY-MM-DD). Controls
-# ordering.
+# Required. Publish date (YYYY-MM-DD). Controls ordering. The entry goes live
+# when its pull request merges.
 date: 2026-06-03
 
 # Optional. Email of the author. Not shown on the site.

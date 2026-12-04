@@ -5,7 +5,6 @@ summary: The Queries view has added support for MongoDB, its first no-SQL databa
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/e8mk2GE-mongo-trace-context.png
 categories:
   - PERFORMANCE
-published: true
 date: '2024-11-06T16:06:10.189Z'
 author: benjamin.coe@sentry.io
 ---

@@ -7,7 +7,6 @@ categories:
   - IOS
   - MOBILE
   - SDKS
-published: true
 date: '2024-03-11T12:05:15.576Z'
 author: karl.struggl@sentry.io
 ---

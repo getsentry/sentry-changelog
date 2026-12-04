@@ -2,7 +2,6 @@
 title: Bring your GitHub Team to Sentry to help fix Issues
 slug: 2023-12-15-bring-your-github-team-to-sentry-to-help-fix-issues
 summary: As your team grows, new developers will write code that can cause issues. You can now easily identify these team members and invite them to your Sentry...
-published: true
 date: '2023-12-14T23:00:11.000Z'
 ---
 

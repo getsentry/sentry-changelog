@@ -5,7 +5,6 @@ summary: Anomaly alerts, available for Early Adopters, automatically sets thresh
 categories:
   - Alerts
   - ISSUES
-published: true
 date: '2025-01-30T07:16:51.336Z'
 author: alessandro.segala@sentry.io
 ---

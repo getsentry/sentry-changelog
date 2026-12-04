@@ -16,7 +16,6 @@ function entry(slug: string, fields: Partial<Changelog> = {}): Changelog {
     summary: `Summary ${slug}`,
     image: null,
     content: "Body",
-    published: true,
     publishedAt: new Date("2024-01-15T00:00:00Z"),
     platform: [],
     broadcastCategory: null,

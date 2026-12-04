@@ -7,7 +7,6 @@ categories:
   - JAVASCRIPT
   - METRICS
   - PYTHON
-published: true
 date: '2025-11-19T17:23:58.549Z'
 author: dhrumil.parekh@sentry.io
 ---

@@ -5,7 +5,6 @@ summary: Sentry’s Application Metrics are now GA. They're high-cardinality and
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/RZL1v2Y-5gKaNTR7ajDYw9EzTmBP.webp
 categories:
   - METRICS
-published: true
 date: '2026-05-05T22:58:51.666Z'
 author: sasha.blumenfeld@sentry.io
 ---

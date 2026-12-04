@@ -2,7 +2,6 @@
 title: Inbound Filters for Logs
 slug: inbound-filters-for-logs
 summary: Business plan customers can specify server side inbound filtering rules to drop logs based on matching releases or logs messages
-published: true
 date: '2025-08-08T20:29:59.304Z'
 author: dhrumil.parekh@sentry.io
 ---

@@ -5,7 +5,6 @@ summary: You can grant a Sentry member an admin role for team A and a contributo
 categories:
   - BUSINESS
   - ENTERPRISE
-published: true
 date: '2023-05-12T18:25:39.000Z'
 ---
 

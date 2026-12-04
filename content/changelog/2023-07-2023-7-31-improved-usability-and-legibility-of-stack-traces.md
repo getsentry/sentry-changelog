@@ -5,7 +5,6 @@ summary: We’ve heard your feedback on making stack traces easier to use. So, w
 categories:
   - ISSUES
   - UI/UX UPDATE
-published: true
 date: '2023-07-31T20:08:55.000Z'
 ---
 

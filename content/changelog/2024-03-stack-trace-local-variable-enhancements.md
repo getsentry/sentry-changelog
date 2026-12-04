@@ -5,7 +5,6 @@ summary: We've revamped the local variables UI in the stack trace view to make d
 categories:
   - ISSUES
   - UI/UX UPDATE
-published: true
 date: '2024-03-13T17:56:55.082Z'
 author: malachi.willey@sentry.io
 ---

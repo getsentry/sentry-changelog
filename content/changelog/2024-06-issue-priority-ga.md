@@ -4,7 +4,6 @@ slug: issue-priority-ga
 summary: We're excited to announce the rollout of issue priority, a new feature that helps development teams streamline their workflow by surfacing critical errors.
 categories:
   - ISSUES
-published: true
 date: '2024-06-04T16:28:50.844Z'
 author: malachi.willey@sentry.io
 ---

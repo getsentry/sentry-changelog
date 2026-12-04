@@ -6,7 +6,6 @@ categories:
   - BACKEND
   - ISSUES
   - PERFORMANCE
-published: true
 date: '2023-12-06T18:57:23.000Z'
 ---
 

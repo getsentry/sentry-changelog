@@ -5,7 +5,6 @@ summary: Uptime Monitoring is officially in open beta. Now you can stay ahead of
 categories:
   - BETA
   - UPTIME
-published: true
 date: '2024-09-25T00:55:25.818Z'
 author: gabriel.lopes@sentry.io
 ---

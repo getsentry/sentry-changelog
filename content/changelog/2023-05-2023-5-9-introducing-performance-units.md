@@ -5,7 +5,6 @@ summary: With the launch of Profiling, Sentry has moved to unit-based pricing fo
 categories:
   - BILLING AND SPEND
   - PROFILING
-published: true
 date: '2023-05-09T21:34:38.000Z'
 ---
 

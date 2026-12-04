@@ -2,7 +2,6 @@
 title: Query your traces using natural language - Available for Early Adopters
 slug: query-your-traces-using-natural-language---available-for-early-adopters
 summary: You can use our AI assistant to query your tracing and spans data with natural language text so you don't need to build a query to find relevant samples or compute your metrics
-published: true
 date: '2025-08-06T21:20:57.721Z'
 author: dhrumil.parekh@sentry.io
 ---

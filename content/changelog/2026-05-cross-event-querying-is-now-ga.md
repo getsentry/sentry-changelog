@@ -4,7 +4,6 @@ slug: cross-event-querying-is-now-ga
 summary: 'Cross-Event Querying is now generally available: join queries across logs, metrics, and spans.'
 categories:
   - Tracing
-published: true
 date: '2026-05-04T19:48:34.221Z'
 author: benjamin.coe@sentry.io
 ---

@@ -7,7 +7,6 @@ categories:
   - INTEGRATIONS
   - Logs
   - Tracing
-published: true
 date: '2025-12-04T19:04:32.390Z'
 author: aprasad@sentry.io
 ---

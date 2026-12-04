@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/BKGlnOQ-0625-blog
 categories:
   - INTEGRATIONS
   - Seer
-published: true
 date: '2026-04-08T18:05:59.214Z'
 author: lindsay.piper@sentry.io
 ---

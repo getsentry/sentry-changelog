@@ -5,7 +5,6 @@ summary: 'We just released version 7.74.0 of the JavaScript SDKs. This is a pret
 categories:
   - JAVASCRIPT
   - SDKS
-published: true
 date: '2023-10-13T13:57:52.000Z'
 ---
 

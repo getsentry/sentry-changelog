@@ -7,30 +7,25 @@ export async function GET(
 ) {
   const { slug } = await params;
 
-  const entry = await getChangelog(slug);
-  const changelog = entry?.published ? entry : null;
+  const changelog = await getChangelog(slug);
 
   if (!changelog) {
     return new NextResponse("Not found", { status: 404 });
   }
 
-  const date = changelog.publishedAt
-    ? changelog.publishedAt.toISOString().split("T")[0]
-    : "";
+  const date = changelog.publishedAt.toISOString().split("T")[0];
 
   const markdown = [
     `# ${changelog.title}`,
     "",
-    date ? `Published: ${date}` : "",
-    date ? "" : null,
+    `Published: ${date}`,
+    "",
     `Source: https://sentry.io/changelog/${slug}`,
     "",
     "---",
     "",
-    changelog.content ?? "",
-  ]
-    .filter((line) => line !== null)
-    .join("\n");
+    changelog.content,
+  ].join("\n");
 
   return new NextResponse(markdown, {
     headers: {
