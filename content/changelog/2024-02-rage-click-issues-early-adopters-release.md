@@ -5,7 +5,6 @@ summary: 'Identify signs of user frustration with rage click issues in Sentry - 
 categories:
   - EARLY ACCESS
   - REPLAY
-published: true
 date: '2024-02-11T21:53:04.137Z'
 author: dgriesser@sentry.io
 ---

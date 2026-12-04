@@ -7,7 +7,6 @@ categories:
   - JAVASCRIPT
   - PYTHON
   - UI/UX UPDATE
-published: true
 date: '2025-04-09T20:46:17.908Z'
 author: ryan.albrecht@sentry.io
 ---

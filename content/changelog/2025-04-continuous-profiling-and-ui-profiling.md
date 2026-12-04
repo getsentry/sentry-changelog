@@ -3,7 +3,6 @@ title: Continuous Profiling and UI Profiling
 slug: continuous-profiling-and-ui-profiling
 summary: 'Continuous Profiling and UI Profiling are now generally available. These products replace our previous Profiling offering, and offer focused support for two key use cases: optimizing backend performance and infrastructure cost using Continuous Profiling, and improving the quality of frontend user experience on browser and mobile using UI Profiling. '
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/JxEL3Fs-CleanShot%202025-04-18%20at%2011.18.08%402x.png
-published: true
 date: '2025-04-18T18:21:19.674Z'
 author: indragie.karunaratne@sentry.io
 ---

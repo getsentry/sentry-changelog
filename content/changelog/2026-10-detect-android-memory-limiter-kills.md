@@ -11,7 +11,6 @@ categories:
 platform:
   - android
 broadcastCategory: feature
-published: true
 date: '2026-10-07T09:57:06.244Z'
 author: adam.brown@sentry.io
 ---

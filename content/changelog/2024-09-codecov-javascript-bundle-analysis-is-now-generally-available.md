@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/-tTjeZ4-bundle-si
 categories:
   - CODE COVERAGE
   - JAVASCRIPT
-published: true
 date: '2024-09-13T23:42:26.191Z'
 author: lindsay.piper@sentry.io
 ---

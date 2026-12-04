@@ -4,7 +4,6 @@ slug: export-logs-as-jsonl-or-csv
 summary: You may now export logs in JSONL and CSV format.
 categories:
   - Logs
-published: true
 date: '2026-06-23T18:49:05.825Z'
 author: benjamin.coe@sentry.io
 ---

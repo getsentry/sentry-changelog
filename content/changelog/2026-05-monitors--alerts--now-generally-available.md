@@ -5,7 +5,6 @@ summary: 'We’ve updated how you build alerts - separated now into Monitors and
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/rpr_V5o-Everything_Nothing_Blog.jpeg
 categories:
   - METRICS
-published: true
 date: '2026-05-07T20:47:55.963Z'
 author: sasha.blumenfeld@sentry.io
 ---

@@ -6,7 +6,6 @@ categories:
   - PERFORMANCE
 platform:
   - android
-published: true
 date: '2026-08-13T14:38:20.587Z'
 author: adam.brown@sentry.io
 ---

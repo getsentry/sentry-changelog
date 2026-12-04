@@ -5,7 +5,6 @@ summary: Fingerprint rules let you override how Sentry groups errors into issues
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/image%20%2814%29-zNVPJ9aJOTix7esml5P4GctjDwIer9.png
 categories:
   - ISSUES
-published: true
 date: '2026-11-12T01:02:20.400Z'
 author: steve.zegalia@sentry.io
 ---

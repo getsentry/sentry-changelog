@@ -5,7 +5,6 @@ summary: We've refined the issue stream to enhance navigation, readability, and 
 categories:
   - ISSUES
   - UI/UX UPDATE
-published: true
 date: '2025-03-24T20:21:05.266Z'
 author: malachi.willey@sentry.io
 ---

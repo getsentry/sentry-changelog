@@ -5,7 +5,6 @@ summary: We're moving to Let's Encrypt and Google Trust Services in February 202
 categories:
   - Security
 broadcastCategory: announcement
-published: true
 date: '2026-08-26T14:40:12.935Z'
 author: bojan.oro@sentry.io
 ---

@@ -5,7 +5,6 @@ summary: "We've updated Sentry Docs to better reflect the Event fields we apply 
 categories:
   - REPLAY
   - SECURITY ADVISORY
-published: true
 date: '2025-04-30T14:24:55.628Z'
 author: geoff.goldsmith@sentry.io
 ---

@@ -5,7 +5,6 @@ summary: Save filters for projects, environments, and time ranges in Issue Views
 categories:
   - EARLY ACCESS
   - ISSUES
-published: true
 date: '2025-02-13T17:00:41.065Z'
 author: michael.sun@sentry.io
 ---

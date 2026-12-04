@@ -5,7 +5,6 @@ summary: See the differences between client-rendered and server-rendered HTML wh
 categories:
   - JAVASCRIPT
   - REPLAY
-published: true
 date: '2024-09-18T22:28:36.531Z'
 author: angela.jiang@sentry.io
 ---

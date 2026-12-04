@@ -5,7 +5,6 @@ summary: The new Codecov Slack app gives you actionable test coverage data to he
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/codecov-slack-app.jpeg
 categories:
   - CODE COVERAGE
-published: true
 date: '2023-07-21T02:53:14.000Z'
 ---
 

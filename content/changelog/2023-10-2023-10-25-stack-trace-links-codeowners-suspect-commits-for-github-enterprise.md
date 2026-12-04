@@ -5,7 +5,6 @@ summary: 'You can enable the following features for Sentry''s GitHub Enterprise 
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/stack-trace-links-codeowners-suspect-commits-for-github-enterprise.jpg
 categories:
   - INTEGRATIONS
-published: true
 date: '2023-10-25T16:40:20.000Z'
 ---
 

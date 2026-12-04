@@ -4,7 +4,6 @@ slug: codecov-in-sentry-has-been-removed
 summary: 'You will no longer see Codecov data in Sentry. '
 categories:
   - CODE COVERAGE
-published: true
 date: '2026-05-29T18:29:33.226Z'
 author: shannon.anahata@sentry.io
 ---

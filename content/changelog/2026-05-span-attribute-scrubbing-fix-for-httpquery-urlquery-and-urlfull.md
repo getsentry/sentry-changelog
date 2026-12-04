@@ -5,7 +5,6 @@ summary: A regression in data scrubbing prevented specific attributes from being
 categories:
   - REPLAY
   - SECURITY ADVISORY
-published: true
 date: '2026-05-20T14:42:24.751Z'
 author: geoff.goldsmith@sentry.io
 ---

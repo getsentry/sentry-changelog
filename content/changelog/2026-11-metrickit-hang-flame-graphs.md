@@ -9,7 +9,6 @@ platform:
   - apple-ios
   - apple-macos
 broadcastCategory: sdk_update
-published: true
 date: 2026-11-30
 ---
 

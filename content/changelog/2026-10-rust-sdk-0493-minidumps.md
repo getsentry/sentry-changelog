@@ -7,7 +7,6 @@ categories:
 platform:
   - rust
 broadcastCategory: sdk_update
-published: true
 date: 2026-10-12
 author: daniel.szoke@sentry.io
 ---

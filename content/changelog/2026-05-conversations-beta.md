@@ -5,7 +5,6 @@ summary: Conversations is now in open beta for all Sentry users. It gives you a 
 categories:
   - AI/ML
   - Agent Monitoring
-published: true
 date: '2026-05-21T17:30:29.745Z'
 author: sasha.blumenfeld@sentry.io
 ---

@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/gH6qZh8-DTSD-855_
 categories:
   - JAVASCRIPT
   - REPLAY
-published: true
 date: '2024-05-09T19:11:52.139Z'
 author: jasmin.kassas@sentry.io
 ---

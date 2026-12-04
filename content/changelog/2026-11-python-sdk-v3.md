@@ -7,7 +7,6 @@ categories:
 platform:
   - python
 broadcastCategory: sdk_update
-published: true
 date: 2026-11-23
 author: ivana.kellyer@sentry.io
 ---

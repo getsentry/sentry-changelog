@@ -11,7 +11,6 @@ categories:
 platform:
   - javascript
   - node
-published: true
 date: '2026-06-15T14:19:21.347Z'
 author: abdelrahman.awad@sentry.io
 ---

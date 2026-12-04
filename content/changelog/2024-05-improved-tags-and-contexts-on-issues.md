@@ -5,7 +5,6 @@ summary: We've updated the issue details page to be more space efficient, and se
 categories:
   - ISSUES
   - UI/UX UPDATE
-published: true
 date: '2024-05-16T21:09:12.277Z'
 author: leander.rodrigues@sentry.io
 ---

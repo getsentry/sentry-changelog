@@ -4,7 +4,6 @@ slug: resolve-sentry-issues-in-current-or-next-release-when-you-close-the-linked
 summary: You can resolve a Sentry Issue in the current or next release when you close the linked Jira ticket
 categories:
   - INTEGRATIONS
-published: true
 date: '2024-04-15T17:30:18.490Z'
 author: dhrumil.parekh@sentry.io
 ---

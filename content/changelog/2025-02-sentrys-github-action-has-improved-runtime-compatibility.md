@@ -3,7 +3,6 @@ title: Sentry's GitHub Action has Improved Runtime Compatibility
 slug: sentrys-github-action-has-improved-runtime-compatibility
 summary: Sentry's GitHub Action has improved runtime and compatibility for Linux based GitHub action runners while still supporting Mac OS and Windows runners.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/9FAJ4Yg-Continuous_Profiling.jpg
-published: true
 date: '2025-02-28T15:10:19.794Z'
 author: andrei.borza@sentry.io
 ---

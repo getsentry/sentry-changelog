@@ -7,7 +7,6 @@ categories:
   - JAVASCRIPT
   - RELEASES
   - SDKS
-published: true
 date: '2026-06-03T08:49:33.792Z'
 author: sigrid.huemer@sentry.io
 ---

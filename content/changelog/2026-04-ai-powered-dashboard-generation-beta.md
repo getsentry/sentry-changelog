@@ -4,7 +4,6 @@ slug: ai-powered-dashboard-generation-beta
 summary: Generate custom dashboards with an LLM agent.
 categories:
   - DASHBOARDS
-published: true
 date: '2026-04-01T21:00:09.082Z'
 author: benjamin.coe@sentry.io
 ---

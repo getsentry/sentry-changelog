@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/OnwbhoA-Metrics_C
 categories:
   - BETA
   - METRICS
-published: true
 date: '2026-02-12T20:44:00.263Z'
 author: stefan.poelz@sentry.io
 ---

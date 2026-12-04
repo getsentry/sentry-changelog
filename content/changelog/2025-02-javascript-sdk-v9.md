@@ -7,7 +7,6 @@ categories:
   - JAVASCRIPT
   - NODE.JS
   - SDKS
-published: true
 date: '2025-02-12T07:54:23.731Z'
 author: luca.forstner@sentry.io
 ---

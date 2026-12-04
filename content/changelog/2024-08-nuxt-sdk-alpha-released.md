@@ -5,7 +5,6 @@ summary: "Developers looking to work with an official Sentry SDK for their Nuxt 
 categories:
   - JAVASCRIPT
   - SDKS
-published: true
 date: '2024-08-09T13:53:24.181Z'
 author: steven.eubank@sentry.io
 ---

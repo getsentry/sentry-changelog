@@ -5,7 +5,6 @@ summary: Updates to the AI Query Assistant now makes it easier to track query ge
 categories:
   - Explore
   - Seer
-published: true
 date: '2026-08-12T17:46:02.608Z'
 author: nicholas.deschenes@sentry.io
 ---

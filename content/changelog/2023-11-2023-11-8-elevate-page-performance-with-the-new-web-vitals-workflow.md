@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/elevate-page-perf
 categories:
   - FRONTEND
   - PERFORMANCE
-published: true
 date: '2023-11-08T16:36:09.000Z'
 ---
 

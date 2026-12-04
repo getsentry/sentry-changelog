@@ -4,7 +4,6 @@ slug: trace-waterfall-time-compression-pinned-attributes-and-web-vitals
 summary: The trace waterfall now includes time compression, pinned attributes, and clickable Web Vital pills to help you focus on the parts of a trace you want to investigate.
 categories:
   - Tracing
-published: true
 date: '2026-10-21T13:38:37.791Z'
 author: nicholas.deschenes@sentry.io
 ---

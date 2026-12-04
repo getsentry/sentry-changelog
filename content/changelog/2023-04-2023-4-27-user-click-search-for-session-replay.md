@@ -4,7 +4,6 @@ slug: 2023-4-27-user-click-search-for-session-replay
 summary: User click search allows you to search for replays by DOM element, or in other words, where users have clicked to interact with specific parts of your web...
 categories:
   - REPLAY
-published: true
 date: '2023-04-27T18:31:37.000Z'
 ---
 

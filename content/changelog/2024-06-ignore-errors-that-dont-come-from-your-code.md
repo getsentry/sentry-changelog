@@ -6,7 +6,6 @@ categories:
   - FRONTEND
   - ISSUES
   - JAVASCRIPT
-published: true
 date: '2024-06-25T11:16:40.274Z'
 author: steven.eubank@sentry.io
 ---

@@ -5,7 +5,6 @@ summary: We’ve rolled out an early adopter upgrade for table widgets in dashbo
 categories:
   - DASHBOARDS
   - EARLY ACCESS
-published: true
 date: '2025-07-25T17:17:56.746Z'
 author: lucy.zhao@sentry.io
 ---

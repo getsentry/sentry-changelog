@@ -10,7 +10,6 @@ platform:
   - node
   - node-awslambda
 broadcastCategory: sdk_update
-published: true
 date: 2026-11-20
 author: alexander.webb@sentry.io
 ---

@@ -5,7 +5,6 @@ summary: Performance and Insights are merging and in the process focusing on the
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/JN2hRxs-frontend-insights.png
 categories:
   - PERFORMANCE
-published: true
 date: '2024-11-14T19:45:51.451Z'
 author: benjamin.coe@sentry.io
 ---

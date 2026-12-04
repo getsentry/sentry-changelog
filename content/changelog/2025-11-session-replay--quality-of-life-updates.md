@@ -4,7 +4,6 @@ slug: session-replay--quality-of-life-updates
 summary: We’ve made a few changes to make replays easier to use and share.
 categories:
   - REPLAY
-published: true
 date: '2025-11-17T19:43:49.329Z'
 author: sasha.blumenfeld@sentry.io
 ---

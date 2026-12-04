@@ -5,7 +5,6 @@ summary: Replays have always been a crucial part of the debugging workflow, but 
 categories:
   - ISSUES
   - REPLAY
-published: true
 date: '2024-03-06T13:47:27.780Z'
 author: steven.eubank@sentry.io
 ---

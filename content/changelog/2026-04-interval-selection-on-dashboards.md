@@ -4,7 +4,6 @@ slug: interval-selection-on-dashboards
 summary: You can now change the intervals used for how time series data is bucketed on dashboards.
 categories:
   - DASHBOARDS
-published: true
 date: '2026-04-15T19:14:05.036Z'
 author: benjamin.coe@sentry.io
 ---

@@ -5,7 +5,6 @@ summary: We revamped the layout of the Replay Details page for a better viewing 
 categories:
   - REPLAY
   - UI/UX UPDATE
-published: true
 date: '2023-11-14T23:54:43.000Z'
 ---
 

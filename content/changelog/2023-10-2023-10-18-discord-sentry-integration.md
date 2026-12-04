@@ -3,7 +3,6 @@ title: Discord + Sentry Integration
 slug: 2023-10-18-discord-sentry-integration
 summary: Our new integration with Discord enables you to receive relevant issue and metric alert notifications directly in your Discord channels. With this...
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/discord-sentry-integration.png
-published: true
 date: '2023-10-18T00:57:36.000Z'
 ---
 

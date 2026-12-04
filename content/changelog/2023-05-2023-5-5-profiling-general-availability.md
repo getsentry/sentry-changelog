@@ -5,7 +5,6 @@ summary: Sentry Profiling allows for precise code-level visibility into your app
 categories:
   - PERFORMANCE
   - PROFILING
-published: true
 date: '2023-05-05T21:01:18.000Z'
 ---
 

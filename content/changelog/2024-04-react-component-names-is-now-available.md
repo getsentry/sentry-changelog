@@ -7,7 +7,6 @@ categories:
   - PERFORMANCE
   - REPLAY
   - SDKS
-published: true
 date: '2024-04-19T20:33:08.058Z'
 author: catherine.lee@sentry.io
 ---

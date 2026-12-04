@@ -5,7 +5,6 @@ summary: 'Your issue activity feed and external links now give you real-time sta
 categories:
   - ISSUES
 broadcastCategory: feature
-published: true
 date: '2026-07-28T22:50:54.632Z'
 author: allison.rogers@sentry.io
 ---

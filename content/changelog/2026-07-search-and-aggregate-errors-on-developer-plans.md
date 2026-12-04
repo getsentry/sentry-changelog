@@ -5,7 +5,6 @@ summary: "Explore → Errors is now available on Developer plans, making error s
 categories:
   - ERROR MONITORING
   - Explore
-published: true
 date: '2026-07-28T15:35:44.876Z'
 author: benjamin.coe@sentry.io
 ---

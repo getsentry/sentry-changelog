@@ -5,7 +5,6 @@ summary: If you’re using Next.js with Sentry’s Session Replay, we’ve launc
 categories:
   - JAVASCRIPT
   - REPLAY
-published: true
 date: '2024-01-05T22:17:13.000Z'
 ---
 

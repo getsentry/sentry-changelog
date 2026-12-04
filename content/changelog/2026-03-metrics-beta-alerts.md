@@ -5,7 +5,6 @@ summary: Metrics, currently in open beta, now support creating alerts.
 categories:
   - Alerts
   - METRICS
-published: true
 date: '2026-03-16T21:16:02.141Z'
 author: benjamin.coe@sentry.io
 ---

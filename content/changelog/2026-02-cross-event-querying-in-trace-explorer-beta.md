@@ -4,7 +4,6 @@ slug: cross-event-querying-in-trace-explorer-beta
 summary: Cross-Event querying allows you to refine your search for spans based on their relationship to other events in a distributed trace.
 categories:
   - Tracing
-published: true
 date: '2026-02-05T14:40:11.522Z'
 author: benjamin.coe@sentry.io
 ---

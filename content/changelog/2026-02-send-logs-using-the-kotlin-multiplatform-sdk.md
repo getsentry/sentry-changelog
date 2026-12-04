@@ -5,7 +5,6 @@ summary: Send logs using the Kotlin Multiplatform SDK
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/tnlzDaE-Log_Skateboard_FullSize.jpeg
 categories:
   - Logs
-published: true
 date: '2026-02-11T14:16:57.223Z'
 author: giancarlo.buenaflor@sentry.io
 ---

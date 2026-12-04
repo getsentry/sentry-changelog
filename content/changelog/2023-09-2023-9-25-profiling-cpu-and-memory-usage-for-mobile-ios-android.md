@@ -8,7 +8,6 @@ categories:
   - MOBILE
   - PERFORMANCE
   - PROFILING
-published: true
 date: '2023-09-25T16:23:02.000Z'
 ---
 

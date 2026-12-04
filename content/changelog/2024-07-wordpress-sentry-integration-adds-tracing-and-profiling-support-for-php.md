@@ -6,7 +6,6 @@ categories:
   - PERFORMANCE
   - PHP
   - PROFILING
-published: true
 date: '2024-07-04T09:47:55.212Z'
 author: steven.eubank@sentry.io
 ---

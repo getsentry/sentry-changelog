@@ -5,7 +5,6 @@ summary: Now you can easily find actionable replays at the top of the Session Re
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/top-selectors-with-rage-and-dead-clicks-in-session-replay.png
 categories:
   - REPLAY
-published: true
 date: '2023-10-24T22:42:48.000Z'
 ---
 

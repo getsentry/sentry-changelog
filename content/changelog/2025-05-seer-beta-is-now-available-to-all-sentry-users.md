@@ -9,7 +9,6 @@ categories:
   - EARLY ACCESS
   - Seer
   - TEAM
-published: true
 date: '2025-05-20T17:34:34.148Z'
 author: alessandro.segala@sentry.io
 ---

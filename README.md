@@ -6,69 +6,18 @@ A Next.js application for managing and displaying Sentry's product changelog.
 
 ### Prerequisites
 
-- [Volta](https://volta.sh/) — pins the Node.js and pnpm versions automatically
-- A [Neon](https://neon.tech/) account with access to this project's database
+- [Volta](https://volta.sh/) pins the Node.js and pnpm versions.
 
-There is **no local database**. Local development runs against a Neon dev branch —
-the same serverless Postgres used in production — so there's no Docker to manage.
+There is no database. The entries are the Markdown files in
+[`content/changelog/`](content/changelog/README.md), and a merge to `main`
+deploys them.
 
 ### Development
 
-1. **Install dependencies**
-
-   ```bash
-   pnpm install
-   ```
-
-2. **Create your own Neon dev branch**
-
-   Each developer works against an isolated branch of the production database,
-   created with the [Neon CLI](https://neon.tech/docs/reference/neon-cli). Branches
-   are instant copy-on-write forks, so your local work never touches production
-   data.
-
-   ```bash
-   npx neonctl auth                        # first time only — opens the browser to log in
-   export NEON_DEV_BRANCH="dev/$(whoami)"   # or pick any name you like
-   npx neonctl branches create --project-id tiny-hill-05698860 --name "$NEON_DEV_BRANCH"
-   ```
-
-   (Prefer clicking? Create the branch in the [Neon console](https://console.neon.tech/)
-   → **Branches** instead.)
-
-3. **Point local dev at your branch**
-
-   Write your branch's **pooled** connection string into `.env.development.local`
-   (gitignored):
-
-   ```bash
-   echo "NEON_DATABASE_URL=$(npx neonctl connection-string "$NEON_DEV_BRANCH" \
-     --project-id tiny-hill-05698860 --pooled)" >> .env.development.local
-   ```
-
-   Or set it by hand:
-
-   ```bash
-   # .env.development.local
-   NEON_DATABASE_URL=postgresql://<user>:<password>@<endpoint>-pooler.<region>.aws.neon.tech/neondb?sslmode=require
-   ```
-
-   See `.env.example` for the full list of variables.
-
-4. **Apply the schema and (optionally) seed**
-
-   These commands auto-load `.env.development.local`:
-
-   ```bash
-   pnpm db:push     # apply the Drizzle schema to your dev branch
-   pnpm db:seed     # optional: insert sample changelog data
-   ```
-
-5. **Start the development server**
-
-   ```bash
-   pnpm dev
-   ```
+```bash
+pnpm install
+pnpm dev
+```
 
 The application will be available at [http://localhost:3000](http://localhost:3000).
 
@@ -144,9 +93,7 @@ pnpm test:run
 
 ## Contributing
 
-- Database management is powered by Drizzle and Neon-backed Postgres
 - Run `pnpm lint` to check code style with Biome
 - Run `pnpm format` to format code
 - Pre-commit hooks automatically format and lint staged files
-- Database migrations are managed with Drizzle (`db:generate`, `db:migrate`, `db:push`)
 - Sentry integration is configured for error monitoring

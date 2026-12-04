@@ -18,7 +18,6 @@ platform:
   - node-cloudflare-workers
   - node-cloudflare-pages
 broadcastCategory: sdk_update
-published: true
 date: '2026-10-28'
 author: andrei.borza@sentry.io
 ---

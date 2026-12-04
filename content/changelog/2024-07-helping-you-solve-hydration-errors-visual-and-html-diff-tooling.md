@@ -6,7 +6,6 @@ categories:
   - EARLY ACCESS
   - JAVASCRIPT
   - REPLAY
-published: true
 date: '2024-07-18T22:58:33.599Z'
 author: jasmin.kassas@sentry.io
 ---

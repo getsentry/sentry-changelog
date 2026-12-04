@@ -8,7 +8,6 @@ categories:
 platform:
   - react-native
 broadcastCategory: sdk_update
-published: true
 date: 2026-10-15
 author: aleksandr.pantiukhov@sentry.io
 ---

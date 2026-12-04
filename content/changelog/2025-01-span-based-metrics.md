@@ -2,7 +2,6 @@
 title: Trace Explorer with span based metrics available for Early Adopters
 slug: span-based-metrics
 summary: Aggregate any span based attribute to track metrics without cardinality constraints
-published: true
 date: '2025-01-31T22:09:00.187Z'
 author: dhrumil.parekh@sentry.io
 ---

@@ -4,7 +4,6 @@ slug: codecov-test-analytics-now-in-open-beta
 summary: Find flaky tests and see which lines failed which tests, right in the PR.
 categories:
   - CODE COVERAGE
-published: true
 date: '2024-09-03T17:53:30.436Z'
 author: lindsay.piper@sentry.io
 ---

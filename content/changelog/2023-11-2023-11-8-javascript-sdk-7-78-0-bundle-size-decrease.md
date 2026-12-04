@@ -3,7 +3,6 @@ title: JavaScript SDK 7.78.0 Bundle Size Decrease
 slug: 2023-11-8-javascript-sdk-7-78-0-bundle-size-decrease
 summary: As always we are very sensitive to bundle size conerns of our users. The latest SDK version 7.78.0 caps off a series of bundle size improvements we made to...
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/javascript-sdk-7-78-0-bundle-size-decrease.jpg
-published: true
 date: '2023-11-08T17:35:35.000Z'
 ---
 

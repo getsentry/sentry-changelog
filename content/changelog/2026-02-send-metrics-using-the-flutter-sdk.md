@@ -5,7 +5,6 @@ summary: Send Metrics using the Flutter SDK
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/iCZmkyA-Metrics.jpg.webp
 categories:
   - METRICS
-published: true
 date: '2026-02-03T23:11:22.524Z'
 author: dhrumil.parekh@sentry.io
 ---

@@ -7,7 +7,6 @@ categories:
   - ERROR MONITORING
   - ISSUES
   - TEAM
-published: true
 date: '2024-02-20T12:25:47.173Z'
 author: dgriesser@sentry.io
 ---

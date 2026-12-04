@@ -2,7 +2,6 @@
 title: Automatic Java Code Mappings and In-App Detection via GitHub
 slug: automatic-java-code-mappings-and-in-app-detection-via-github
 summary: "Java projects will automatically have their stack traces analyzed to connect their frames to GitHub repositories and mark them as in-app frames.\r\n"
-published: true
 date: '2025-05-01T19:59:28.233Z'
 author: sasha.blumenfeld@sentry.io
 ---

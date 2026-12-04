@@ -3,7 +3,6 @@ title: Logs are Generally Available
 slug: logs-are-generally-available
 summary: "Logs in Sentry are now GA—with live tailing, alerts, dashboards, and full trace context built in.\r\n"
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/iwWiqfc-LogsHeroImage.webp
-published: true
 date: '2025-09-03T15:08:31.199Z'
 author: dhrumil.parekh@sentry.io
 ---

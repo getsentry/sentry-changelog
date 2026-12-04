@@ -4,7 +4,6 @@ slug: improved-chart-legends
 summary: We've overhauled how custom dashboards render chart legends.
 categories:
   - DASHBOARDS
-published: true
 date: '2026-03-13T21:27:08.228Z'
 author: benjamin.coe@sentry.io
 ---

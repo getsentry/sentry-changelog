@@ -5,7 +5,6 @@ summary: 'The Sentry Flutter SDK 9.0 comes with support for Session Replay for m
 image: https://storage.googleapis.com/sentry-docs-changelog/KfBKOCQ-1124_DTSD-1341-mobile-hero%20(2).jpg
 categories:
   - SDKS
-published: true
 date: '2025-06-24T18:27:36.240Z'
 author: steve.zegalia@sentry.io
 ---

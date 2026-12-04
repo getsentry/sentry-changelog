@@ -3,7 +3,6 @@ title: Weekly Report Revamp
 slug: weekly-report-revamp
 summary: "We revamped our Weekly Report to give you a clearer weekly snapshot of your projects, so you can spot what's trending up, what needs fixing, and where to focus first. \r\n"
 broadcastCategory: announcement
-published: true
 date: '2026-08-02T14:28:47.255Z'
 author: allison.rogers@sentry.io
 ---

@@ -6,7 +6,7 @@ Use **pnpm** (v10.27.0, Node 22.x via Volta)
 | Command | Purpose |
 |---------|---------|
 | `pnpm dev` | Start dev server |
-| `pnpm build` | Generate Prisma client + build |
+| `pnpm build` | Build |
 | `pnpm test:run` | Run tests (vitest) |
 | `pnpm lint` | Lint with Biome |
 | `pnpm lint:fix` | Autofix lint issues |
@@ -18,7 +18,6 @@ Follow conventional commits matching existing history:
 
 ## Stack
 - **Framework:** Next.js 16 (App Router)
-- **Database:** Prisma (PostgreSQL)
 - **Styling:** Tailwind CSS + Sass + Radix UI Themes
 - **Linting:** Biome (not ESLint/Prettier)
 - **Testing:** Vitest

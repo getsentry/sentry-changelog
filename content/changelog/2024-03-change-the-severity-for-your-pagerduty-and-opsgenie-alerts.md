@@ -5,7 +5,6 @@ summary: Choose the severity or priority with which you alerts should be sent to
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/FmCBx6s-alertImprove-hero.jpg
 categories:
   - INTEGRATIONS
-published: true
 date: '2024-03-20T21:02:47.592Z'
 author: dhrumil.parekh@sentry.io
 ---

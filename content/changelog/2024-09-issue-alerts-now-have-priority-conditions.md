@@ -5,7 +5,6 @@ summary: 'Default Sentry alerts now account for priority, resulting in fewer ale
 categories:
   - Alerts
   - ISSUES
-published: true
 date: '2024-09-16T23:12:42.776Z'
 author: snigdha.sharma@sentry.io
 ---

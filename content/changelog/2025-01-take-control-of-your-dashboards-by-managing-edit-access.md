@@ -4,7 +4,6 @@ slug: take-control-of-your-dashboards-by-managing-edit-access
 summary: You can now control who can edit or delete your dashboards by restricting permissions to owners or specific teams.
 categories:
   - DASHBOARDS
-published: true
 date: '2025-01-15T17:48:36.009Z'
 author: sasha.blumenfeld@sentry.io
 ---

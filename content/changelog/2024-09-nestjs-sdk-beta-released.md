@@ -6,7 +6,6 @@ image: https://storage.googleapis.com/sentry-docs-changelog/i6GLE0Q-NestJs%20Sen
 categories:
   - JAVASCRIPT
   - SDKS
-published: true
 date: '2024-09-03T13:36:59.038Z'
 author: nico.hrubec@sentry.io
 ---

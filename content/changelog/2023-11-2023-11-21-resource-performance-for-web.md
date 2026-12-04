@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/resource-performa
 categories:
   - FRONTEND
   - PERFORMANCE
-published: true
 date: '2023-11-21T22:12:10.000Z'
 ---
 

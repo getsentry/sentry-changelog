@@ -4,7 +4,6 @@ slug: 2023-8-1-sentry-laravel-sdk-v3-7-0
 summary: The Sentry SDK team is happy to announce the immediate availability of Sentry Laravel SDK v3.7.0. To read more about these changes and others, see our full...
 categories:
   - SDKS
-published: true
 date: '2023-08-01T09:02:08.000Z'
 ---
 
