@@ -2,10 +2,8 @@ import type { Metadata, ResolvingMetadata } from "next";
 import { cacheTag } from "next/cache";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getServerSession } from "next-auth/next";
 import { ChangelogImage } from "@/client/components/changelogImage";
 import { DateComponent } from "@/client/components/date";
-import { authOptions } from "@/server/authOptions";
 import type { ChangelogModel as Changelog } from "@/server/db/schema";
 import {
   getChangelog,
@@ -38,11 +36,7 @@ export async function generateMetadata(
     return { title: (await parent).title };
   }
 
-  if (
-    changelog &&
-    !changelog.published &&
-    !(await getServerSession(authOptions))
-  ) {
+  if (changelog && !changelog.published) {
     return { title: (await parent).title };
   }
 
@@ -64,15 +58,8 @@ export default async function ChangelogEntry(props: {
   const params = await props.params;
   const changelog = await getChangelog(params.slug);
 
-  if (!changelog) {
+  if (!changelog?.published) {
     notFound();
-  }
-
-  if (!changelog.published) {
-    const session = await getServerSession(authOptions);
-    if (!session) {
-      notFound();
-    }
   }
 
   return (

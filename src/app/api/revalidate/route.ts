@@ -7,8 +7,8 @@ const FEED_TAGS = ["changelogs", "changelog-recent"];
 /**
  * Out-of-band cache revalidation hook. The changelog sync job (a GitHub
  * Action) writes directly to the database, so it cannot call revalidateTag
- * the way the in-process admin server actions do. After syncing it POSTs
- * here with the shared secret to bust the same cache tags.
+ * in-process. After syncing it POSTs here with the shared secret to bust the
+ * cache tags.
  */
 export async function POST(request: Request) {
   const secret = process.env.REVALIDATE_SECRET;

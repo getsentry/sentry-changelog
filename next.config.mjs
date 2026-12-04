@@ -32,9 +32,9 @@ const nextConfig = {
     return [
       // sentry.io/changelog/ is the canonical URL, so send pages on
       // changelog.sentry.dev there. sentry.io proxies to this app through
-      // sentry-changelog.sentry.dev, which keeps serving pages. The API, admin,
-      // auth and static files stay on changelog.sentry.dev: getsentry,
-      // NextAuth and sentry.io pages load them from there.
+      // sentry-changelog.sentry.dev, which keeps serving pages. The API and
+      // static files stay on changelog.sentry.dev: getsentry and sentry.io
+      // pages load them from there.
       {
         source: "/",
         has: [{ type: "host", value: "changelog.sentry.dev" }],
@@ -42,7 +42,7 @@ const nextConfig = {
         permanent: true,
       },
       {
-        source: "/changelog/:path((?!_admin).*)",
+        source: "/changelog/:path(.*)",
         has: [{ type: "host", value: "changelog.sentry.dev" }],
         destination: "https://sentry.io/changelog/:path",
         permanent: true,
