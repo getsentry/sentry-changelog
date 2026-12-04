@@ -1,6 +1,7 @@
 ---
 title: Adding Popular Filters to Search
 slug: 2023-8-2-adding-popular-filters-to-search
+id: clsa4qipc00ci1tnv48nnmlz1
 summary: We’ve launched Popular Filters in Issues Search
 published: true
 date: '2023-08-02T00:38:40.000Z'

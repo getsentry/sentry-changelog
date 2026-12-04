@@ -1,6 +1,7 @@
 ---
 title: Custom Global Filters Available for Dashboards (Early Adopter)
 slug: custom-global-filters-available-for-dashboards-early-adopter
+id: cmhax7hee0001h89gm1odafpd
 summary: Global filters can now be added for any of the same properties available when using widget builder.
 categories:
   - DASHBOARDS

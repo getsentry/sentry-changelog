@@ -1,6 +1,7 @@
 ---
 title: MongoDB is now Supported by Queries
 slug: mongodb-is-now-supported-by-queries
+id: cm34xfb8v0001prtvt7bk4tub
 summary: The Queries view has added support for MongoDB, its first no-SQL database system.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/e8mk2GE-mongo-trace-context.png
 categories:

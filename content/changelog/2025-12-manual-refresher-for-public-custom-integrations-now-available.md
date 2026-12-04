@@ -1,6 +1,7 @@
 ---
 title: Manual Refresher for Public Custom Integrations Now Available!
 slug: manual-refresher-for-public-custom-integrations-now-available
+id: cmixgr06700012qnpbxbcffyw
 summary: Creators of public integrations have a new repeatable method of refreshing their tokens.
 categories:
   - INTEGRATIONS

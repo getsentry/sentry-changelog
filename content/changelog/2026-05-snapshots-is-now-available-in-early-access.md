@@ -1,6 +1,7 @@
 ---
 title: Snapshots is now available in Early Access
 slug: snapshots-is-now-available-in-early-access
+id: cmorgxruq0001n7q56bnn0mpe
 summary: Snapshots, now in Early Access, handles image storage, diffing, and CI checks to help you catch unintended visual regressions in CI.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/IPa499k-CleanShot%202026-05-04%20at%2011.11.59%402x.png
 categories:

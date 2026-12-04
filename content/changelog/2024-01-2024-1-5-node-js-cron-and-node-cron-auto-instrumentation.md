@@ -1,6 +1,7 @@
 ---
 title: Node.js cron and node-cron auto-instrumentation
 slug: 2024-1-5-node-js-cron-and-node-cron-auto-instrumentation
+id: clsa4r0qq00g01tnv0xfpw5qg
 summary: Sentry’s JavaScript SDK now auto-instruments cron monitors for the cron and node-cron libraries. Sentry Crons allows you to monitor the uptime and...
 categories:
   - CRONS

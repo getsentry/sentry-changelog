@@ -1,6 +1,7 @@
 ---
 title: Find Trending Problems Faster with Escalating Issues
 slug: 2023-9-21-find-trending-problems-faster-with-escalating-issues
+id: clsa4qpq300ds1tnvth9vgivu
 summary: As of today, we've rolled out the new issues experience to all Sentry customers. These changes were made with the goal of surfacing high-priority issues to...
 categories:
   - ERROR MONITORING

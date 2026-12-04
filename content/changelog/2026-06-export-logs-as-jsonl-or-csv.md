@@ -1,6 +1,7 @@
 ---
 title: Export Logs as JSONL or CSV
 slug: export-logs-as-jsonl-or-csv
+id: ucn3ejohk6iravnkxv2srxdd
 summary: You may now export logs in JSONL and CSV format.
 categories:
   - Logs

@@ -1,6 +1,7 @@
 ---
 title: AI Conversations Now in Open Beta
 slug: conversations-beta
+id: cmpfm9gdg0001qbwl6k39y7ja
 summary: Conversations is now in open beta for all Sentry users. It gives you a readable view into past sessions with your agent, showing the full exchange of messages and tool calls so you can understand exactly what happened during each session.
 categories:
   - AI/ML

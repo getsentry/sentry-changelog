@@ -1,6 +1,7 @@
 ---
 title: Seer can now trigger Claude to fix bugs.
 slug: seer-can-now-trigger-claude-to-fix-bugs
+id: cmnqczj7n0001bzfxabrxum7o
 summary: Seer brings the root cause – Claude codes the fix.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/BKGlnOQ-0625-blog-ai-prevent-hero.jpg
 categories:

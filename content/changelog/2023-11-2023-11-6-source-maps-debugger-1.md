@@ -1,6 +1,7 @@
 ---
 title: Source Maps Debugger
 slug: 2023-11-6-source-maps-debugger-1
+id: clsa4p3s000321tnvnv8w8id1
 summary: Uploading source maps gives you the full Sentry Errors experience. To help ensure we guide you on the right path to uploading source maps to Sentry we've...
 categories:
   - ERROR MONITORING

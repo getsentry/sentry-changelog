@@ -1,6 +1,7 @@
 ---
 title: Issue Priority - Early Adopters Release
 slug: issue-priority---early-adopters-release
+id: cltxkbgw40001w4wv6988ajj4
 summary: We're excited to announce the rollout of issue priority, a new feature that helps development teams streamline their workflow by intelligently surfacing critical errors.
 categories:
   - ISSUES

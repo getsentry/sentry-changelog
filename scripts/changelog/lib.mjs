@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { load } from "js-yaml";
@@ -30,6 +31,8 @@ const LEGACY_SLUGS = new Set([
   "turso--sentry-trace-slow-queries-and-capture-sqlite-errors",
   "version-201---the-update-no-one-asked-for",
 ]);
+// Sentry stores the id as Broadcast.upstream_id, a VarChar(32).
+const ID_RE = /^[A-Za-z0-9_-]{1,32}$/;
 const FRONTMATTER_RE = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/;
 
 /**
@@ -91,11 +94,29 @@ export async function loadChangelogFiles(dir = CONTENT_DIR) {
 }
 
 /**
+ * The entry's public id. getsentry matches "What's New" broadcasts by this id,
+ * so it must not change once the entry is live. Entries from the old database
+ * keep its id in frontmatter. Newer entries derive it from the slug.
+ */
+export function entryId(slug, frontmatter) {
+  return (
+    frontmatter.id ??
+    createHash("sha256").update(slug).digest("hex").slice(0, 24)
+  );
+}
+
+/** Category name to id. Names without an id use the name as id. */
+export async function loadCategoryIds(dir = CONTENT_DIR) {
+  return JSON.parse(await readFile(path.join(dir, "categories.json"), "utf8"));
+}
+
+/**
  * Validate parsed entries. Returns an array of error strings (empty == valid).
  */
 export function validateEntries(entries) {
   const errors = [];
   const seenSlugs = new Map();
+  const seenIds = new Map();
 
   for (const entry of entries) {
     const { filename, slug, frontmatter, content } = entry;
@@ -113,10 +134,6 @@ export function validateEntries(entries) {
       errors.push(
         `${prefix} "title" is required and must be a non-empty string`,
       );
-    } else if (frontmatter.title.length > 255) {
-      // Mirrors the VarChar(255) column limit so overflows fail validation
-      // rather than blowing up mid-sync.
-      errors.push(`${prefix} "title" must be 255 characters or fewer`);
     }
 
     // Guard the type first: YAML can parse `slug: 123` as a number, which
@@ -128,8 +145,6 @@ export function validateEntries(entries) {
         errors.push(
           `${prefix} slug "${slug}" must be kebab-case (lowercase letters, digits, hyphens)`,
         );
-      } else if (slug.length > 255) {
-        errors.push(`${prefix} slug "${slug}" must be 255 characters or fewer`);
       }
       if (seenSlugs.has(slug)) {
         errors.push(
@@ -137,6 +152,19 @@ export function validateEntries(entries) {
         );
       } else {
         seenSlugs.set(slug, filename);
+      }
+    }
+
+    if (frontmatter.id !== undefined && !ID_RE.test(String(frontmatter.id))) {
+      errors.push(`${prefix} "id" must be 1 to 32 letters, digits, "-" or "_"`);
+    } else if (typeof slug === "string") {
+      const id = entryId(slug, frontmatter);
+      if (seenIds.has(id)) {
+        errors.push(
+          `${prefix} duplicate id "${id}" (also used in ${seenIds.get(id)})`,
+        );
+      } else {
+        seenIds.set(id, filename);
       }
     }
 
@@ -160,10 +188,6 @@ export function validateEntries(entries) {
         frontmatter.categories.some((c) => typeof c !== "string")
       ) {
         errors.push(`${prefix} "categories" must be a list of strings`);
-      } else if (frontmatter.categories.some((c) => c.length > 255)) {
-        // Mirrors the Category.name VarChar(255) limit so an overflow fails
-        // validation rather than rolling back the whole sync transaction.
-        errors.push(`${prefix} each category must be 255 characters or fewer`);
       }
     }
 
@@ -189,6 +213,12 @@ export function validateEntries(entries) {
       errors.push(
         `${prefix} "date" (${dateValue}) is not a valid date (use YYYY-MM-DD)`,
       );
+    } else if (
+      dateValue === undefined &&
+      frontmatter.published &&
+      !frontmatter.deleted
+    ) {
+      errors.push(`${prefix} "date" is required when "published" is true`);
     }
 
     if (
@@ -217,10 +247,6 @@ export function validateEntries(entries) {
       ) {
         errors.push(
           `${prefix} "platform" must be a list of platform slug strings`,
-        );
-      } else if (frontmatter.platform.some((p) => p.length > 255)) {
-        errors.push(
-          `${prefix} each platform slug must be 255 characters or fewer`,
         );
       }
     }

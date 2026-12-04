@@ -1,6 +1,7 @@
 ---
 title: Improved Tags And Contexts on Issues
 slug: improved-tags-and-contexts-on-issues
+id: clw8a2lew0002147duvyev3ss
 summary: We've updated the issue details page to be more space efficient, and searchable! You'll also start seeing the new Event Highlights feature to help you promote important tags/context for your project.
 categories:
   - ISSUES

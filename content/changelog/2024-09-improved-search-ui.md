@@ -1,6 +1,7 @@
 ---
 title: Improved Search UI
 slug: improved-search-ui
+id: cm1cfg9rc0001d8y50v8nsitt
 summary: Sentry's search experience has been redesigned for improved usability. The new search bar is more intuitive, making it easier to find relevant information without needing to learn complex syntax.
 categories:
   - UI/UX UPDATE

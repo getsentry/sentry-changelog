@@ -1,6 +1,7 @@
 ---
 title: Seer can now trigger Cursor Agents to fix your bugs
 slug: seer-can-now-trigger-cursor-agents-to-fix-your-bugs
+id: cmi9g5maw00029of1uowg04cr
 summary: We just launched our Cursor Cloud Agent integration. Now when Seer finds a bug, it can hand it off to Cursor—replete with all the context Sentry has about the issue—to write the fix and create a PR for you.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/0S7ZVww-seer%202_hero.jpg
 categories:

@@ -1,6 +1,7 @@
 ---
 title: Canvas Support for Session Replay is Now Available
 slug: 2024-2-1-canvas-support-for-session-replay-is-now-available
+id: clsa4r22p00g81tnv8fqlgj9o
 summary: We're excited to announce canvas support is now available in beta for Session Replay videos. For all websites/apps that leverage HTML canvas elements, you...
 categories:
   - BETA

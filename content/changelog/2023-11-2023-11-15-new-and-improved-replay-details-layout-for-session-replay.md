@@ -1,6 +1,7 @@
 ---
 title: New and Improved Replay Details Layout for Session Replay
 slug: 2023-11-15-new-and-improved-replay-details-layout-for-session-replay
+id: clsa4ozli002a1tnvah5vfium
 summary: We revamped the layout of the Replay Details page for a better viewing experience, especially when viewing replays from mobile devices. Here are some...
 categories:
   - REPLAY

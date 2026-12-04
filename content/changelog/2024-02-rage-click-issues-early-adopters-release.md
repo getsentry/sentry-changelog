@@ -1,6 +1,7 @@
 ---
 title: Rage Click Issues - Early Adopters Release
 slug: rage-click-issues-early-adopters-release
+id: clsi1jyrg0008f7i403kaz13w
 summary: 'Identify signs of user frustration with rage click issues in Sentry - a series of rapid clicks on an the same unresponsive element. '
 categories:
   - EARLY ACCESS

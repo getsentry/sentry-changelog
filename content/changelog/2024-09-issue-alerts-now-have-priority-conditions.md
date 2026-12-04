@@ -1,6 +1,7 @@
 ---
 title: Issue alerts now have priority conditions
 slug: issue-alerts-now-have-priority-conditions
+id: cm11afmnb0002hf1j4tkyqz2r
 summary: 'Default Sentry alerts now account for priority, resulting in fewer alerts from trivial and less actionable problems. '
 categories:
   - Alerts

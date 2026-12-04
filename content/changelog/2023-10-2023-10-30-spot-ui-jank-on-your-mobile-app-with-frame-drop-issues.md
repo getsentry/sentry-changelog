@@ -1,6 +1,7 @@
 ---
 title: Spot UI Jank on your Mobile App with Frame Drop Issues
 slug: 2023-10-30-spot-ui-jank-on-your-mobile-app-with-frame-drop-issues
+id: clsa4otr2001e1tnvu034qu0d
 summary: With our recently release Frame Drop Performance Issue, Sentry will identify the precise code in your Mobile App that may be causing dropped frames and thus...
 categories:
   - ANDROID

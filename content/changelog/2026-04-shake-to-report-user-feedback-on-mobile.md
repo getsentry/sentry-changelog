@@ -1,6 +1,7 @@
 ---
 title: Shake to Report User Feedback on Mobile
 slug: shake-to-report-user-feedback-on-mobile
+id: cmnzywph500049rg3ps7opyil
 summary: Mobile SDKs now support a shake gesture to open the User Feedback form. When enabled, shaking the device triggers the feedback form using the platform's built-in accelerometer without additional permissions being required.
 published: true
 date: '2026-04-16T10:41:41.399Z'

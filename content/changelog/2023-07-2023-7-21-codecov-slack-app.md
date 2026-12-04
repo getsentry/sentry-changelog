@@ -1,6 +1,7 @@
 ---
 title: Codecov Slack App
 slug: 2023-7-21-codecov-slack-app
+id: clsa4qa8200ay1tnv2llauq6g
 summary: The new Codecov Slack app gives you actionable test coverage data to help you address gaps in coverage all without leaving Slack. Check out the blog for more...
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/codecov-slack-app.jpeg
 categories:

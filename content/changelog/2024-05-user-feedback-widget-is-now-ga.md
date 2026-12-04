@@ -1,6 +1,7 @@
 ---
 title: User Feedback Widget is Now GA
 slug: user-feedback-widget-is-now-ga
+id: clvzm44pj0002cid0a51jgwbc
 summary: 'End-users can submit bug reports anytime with the new widget, and Sentry will then link that to available rich debugging context, including replays, errors, and tags such as URL, so you can get to the root of the problem faster.  '
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/gH6qZh8-DTSD-855_User-Feedback-always-on.jpg
 categories:

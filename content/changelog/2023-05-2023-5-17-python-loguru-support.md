@@ -1,6 +1,7 @@
 ---
 title: Python Loguru Support
 slug: 2023-5-17-python-loguru-support
+id: clsa4pr6u007e1tnvx4p09xkz
 summary: 'In Sentry Python SDK version 1.23.0 we introduced support for Loguru . Example usage (see the documentation to learn more): What will happen:'
 categories:
   - ERROR MONITORING

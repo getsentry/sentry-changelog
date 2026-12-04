@@ -1,6 +1,7 @@
 ---
 title: Codecov Test Analytics now in Open Beta
 slug: codecov-test-analytics-now-in-open-beta
+id: cm0mq6qwq0001lv734ukijoma
 summary: Find flaky tests and see which lines failed which tests, right in the PR.
 categories:
   - CODE COVERAGE

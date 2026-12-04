@@ -1,6 +1,7 @@
 ---
 title: Sentry JavaScript SDK 9.9.0
 slug: sentry-javascript-sdk-990
+id: cm8nai0mq0001ymqxvar4360x
 summary: Sentry's JavaScript SDK version 9.9.0 includes new features for NextJS, support for upcoming Sentry features as well as performance improvements.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/JAMWQ_c-js-hero.jpg
 categories:

@@ -1,6 +1,7 @@
 ---
 title: 'New Issue Type: Low-Value Spans (Beta)'
 slug: new-issue-type-low-value-spans-beta
+id: xk94h24ad404ct1akn0mw50x
 summary: Sentry now automatically detects high-volume, low-signal spans to help you reduce noise, lower your span bill, and keep your traces useful.
 categories:
   - ERROR MONITORING

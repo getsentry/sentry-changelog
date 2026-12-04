@@ -1,6 +1,7 @@
 ---
 title: Session Replay SDK Takes Mutations into Account to Minimize Performance Overhead
 slug: 2023-6-16-session-replay-sdk-takes-mutations-into-account-to-minimize-performance-overhead
+id: clsa4pz6l00901tnvgvd8baic
 summary: At Sentry, we employ several measures to avoid Session Replay negatively impacting the end-user performance of your web application. A new measure we...
 categories:
   - REPLAY

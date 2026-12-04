@@ -1,6 +1,7 @@
 ---
 title: Wordpress - Sentry Integration adds Tracing and Profiling support for PHP
 slug: wordpress-sentry-integration-adds-tracing-and-profiling-support-for-php
+id: cly72tsmj0003w1pwi1t41tp0
 summary: "PHP developers working with wordpress have been able to integrate Sentry into their application for error monitoring using a community maintained integration. With the latest release it now supports tracing and profiling as well.\r\n\r\nCheck out the latest release [v7.17.0](https://github.com/stayallive/wp-sentry/releases/tag/v7.17.0)  to try it out, "
 categories:
   - PERFORMANCE

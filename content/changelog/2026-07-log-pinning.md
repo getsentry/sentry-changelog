@@ -1,6 +1,7 @@
 ---
 title: Log Pinning
 slug: log-pinning
+id: k8pmrygmp0vgfijr8tq33k86
 summary: You can now pin important log lines while debugging.
 categories:
   - Logs

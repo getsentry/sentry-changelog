@@ -1,6 +1,7 @@
 ---
 title: Bulk Code Mappings Upload via Sentry CLI
 slug: bulk-code-mappings-upload-via-sentry-cli
+id: cmnq6os4f0001123q6trdaxzf
 summary: "  Code mappings connect your stack traces to source code, enabling features like source context, suspect commits, and stack trace linking. Previously, you had to configure them one-by-one\r\n  through the Sentry UI — tedious for monorepos with dozens of modules. You can now upload code mappings in bulk using sentry-cli."
 categories:
   - ANDROID

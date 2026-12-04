@@ -1,6 +1,7 @@
 ---
 title: Send Metrics using the Go SDK
 slug: send-metrics-using-the-go-sdk
+id: cmkyddmh5000157c06d3burl1
 summary: Send Metrics using the Go SDK
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/2a6MWrY-Metrics.jpg.webp
 categories:

@@ -1,6 +1,7 @@
 ---
 title: New Issue Details UI Now Available
 slug: new-issue-details-ui-now-available
+id: cm6sj1ijr0001djei5x1wpesc
 summary: The revamped issue details page is now available to all users, with an improved UI which streamlines triage workflows and addresses usability concerns.
 published: true
 date: '2025-02-06T17:50:30.054Z'

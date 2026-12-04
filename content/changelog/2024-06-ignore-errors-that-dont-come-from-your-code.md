@@ -1,6 +1,7 @@
 ---
 title: Ignore errors that don't come from your code
 slug: ignore-errors-that-dont-come-from-your-code
+id: clxub138y0003g68cmt3q6m4g
 summary: "A lot of noisy errors come from JavaScript that wasn't written by yourself. Browser extensions, code-injecting browsers, or widgets from third-party services all may throw errors that you cannot address.\r\n\r\nThere are two possibilities to filter out these kinds of errors:\r\n1. Using the `allowUrls` and `denyUrls` options\r\n2. Using the `thirdPartyErrorFilterIntegration` (recommended)"
 categories:
   - FRONTEND

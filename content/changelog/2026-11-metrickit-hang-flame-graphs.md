@@ -1,6 +1,7 @@
 ---
 title: "Apple SDK: Symbolicated flame graphs for MetricKit hangs"
 slug: apple-sdk-metrickit-hang-flame-graphs
+id: k1w3m268s8v3jfp861xlbloc
 summary: Investigate app hangs with symbolicated flame graphs of sampled call paths and a representative stack trace for issue grouping.
 categories:
   - SDK

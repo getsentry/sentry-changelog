@@ -1,6 +1,7 @@
 ---
 title: AI-Powered Dashboard Generation (Beta)
 slug: ai-powered-dashboard-generation-beta
+id: cmngj3s410001m3xyztcumoew
 summary: Generate custom dashboards with an LLM agent.
 categories:
   - DASHBOARDS

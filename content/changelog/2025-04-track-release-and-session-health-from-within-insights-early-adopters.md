@@ -1,6 +1,7 @@
 ---
 title: Track Release and Session Health from within Insights (Early Adopters)
 slug: track-release-and-session-health-from-within-insights-early-adopters
+id: cm9aerose0004f7igx8da382r
 summary: "Starting today Early Adopters can view Session Health data for their frontend and mobile applications inside Insights. This data is correlated with Releases to make it easier to investigate a metrics anomaly.\r\n"
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/xgAHpwQ-SCR-20250409-jsif.png
 categories:

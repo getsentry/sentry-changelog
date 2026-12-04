@@ -1,6 +1,7 @@
 ---
 title: Android/Java SDK v8.0.0
 slug: androidjava-sdk-v800
+id: cm6jh99w10001s90zg107nyfj
 summary: The latest release of the Sentry Java SDK is live with version 8.0.0. It includes improvements to automatically capture more data from popular libraries and frameworks.
 image: https://storage.googleapis.com/sentry-docs-changelog/zivofPs-otel-observatory-hero%20(1).jpg
 categories:

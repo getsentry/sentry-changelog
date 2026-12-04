@@ -1,6 +1,7 @@
 ---
 title: Send Metrics using Ruby and Java SDKs
 slug: send-metrics-using-ruby-and-java-sdks
+id: cmkmw3xvc000126jd6qk23zyj
 summary: Send Metrics using our Ruby, Rails, Java, Spring and Spring Boot SDKs
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/ismnkFw-Metrics.jpg.webp
 categories:

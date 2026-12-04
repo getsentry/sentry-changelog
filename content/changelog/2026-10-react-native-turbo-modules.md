@@ -1,6 +1,7 @@
 ---
 title: "React Native SDK: Turbo Module insights"
 slug: react-native-sdk-turbo-module-insights
+id: j89t84kvqv73zb8jro5hezdb
 summary: The React Native SDK now records the calls, duration, and errors of native modules, and adds the active call to crash reports.
 categories:
   - SDK

@@ -1,6 +1,7 @@
 ---
 title: Find the slowest or most regressed functions in your code with Profiling
 slug: 2023-8-17-find-the-slowest-or-most-regressed-functions-in-your-code-with-profiling
+id: clsa4qgqd00c41tnvzbugwn1c
 summary: The two new widgets on Sentry’s Profiling page provide quick insights on what code to target to optimize for performance improvement
 categories:
   - PERFORMANCE

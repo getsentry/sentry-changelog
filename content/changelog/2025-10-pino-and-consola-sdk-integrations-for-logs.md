@@ -1,6 +1,7 @@
 ---
 title: Pino and Consola SDK Integrations for Logs
 slug: pino-and-consola-sdk-integrations-for-logs
+id: cmgjjvt2500012o18sy5menkx
 summary: You can send your existing Pino and Consola logger based logging to Sentry automatically
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/3ep6Iik-LogsHeroImage.webp
 categories:

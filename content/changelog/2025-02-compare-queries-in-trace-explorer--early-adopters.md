@@ -1,6 +1,7 @@
 ---
 title: Compare Queries in Trace Explorer  (Early Adopters)
 slug: compare-queries-in-trace-explorer--early-adopters
+id: cm7nyi2r7000112mf3z8t0ytb
 summary: 'Compare several queries simultaneously to find correlations between span metrics '
 published: true
 date: '2025-02-27T23:11:52.281Z'

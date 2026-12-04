@@ -1,6 +1,7 @@
 ---
 title: Slack Threads for Issue Alerts
 slug: slack-threads-for-issue-alerts
+id: clwgw6bdj00011007fihf3at0
 summary: Get Slack Thread updates as your team members take action on Sentry Issues
 categories:
   - INTEGRATIONS

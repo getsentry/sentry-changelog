@@ -1,6 +1,7 @@
 ---
 title: Sentry AI now available for early adopters
 slug: sentry-ai-now-available-for-early-adopters
+id: cm3hpesmz0003ju42wqgrfvpd
 summary: Sentry AI helps you understand and fix errors faster. Issue Summary quickly orients you to what's going wrong. Autofix works together with you to find the root cause and fix it with a pull request.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/vJq9rZA-DTSD-1069_InsightsBlog-Art.jpg
 categories:

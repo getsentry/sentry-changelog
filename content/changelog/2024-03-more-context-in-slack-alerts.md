@@ -1,6 +1,7 @@
 ---
 title: More Context in Slack Alerts
 slug: more-context-in-slack-alerts
+id: cluaqi22b00017re0ttc8n7s4
 summary: "We've improved the context and formatting of Slack alerts to help developers get necessary context without leaving their messaging channels\r\n\r\n"
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/Rpnz7LM-Screenshot%202024-03-28%20at%209.40.02%20AM.png
 categories:

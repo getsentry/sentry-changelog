@@ -1,6 +1,7 @@
 ---
 title: Issue Stream UI Enhancements
 slug: issue-stream-ui-enhancements
+id: cm8nev1m50002ruvxur5ejyhg
 summary: We've refined the issue stream to enhance navigation, readability, and visual clarity.
 categories:
   - ISSUES

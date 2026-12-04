@@ -1,6 +1,7 @@
 ---
 title: Sentry's Python SDK Supports Typer
 slug: sentrys-python-sdk-supports-typer
+id: cm5z7ecxp00026589ds2m1rss
 summary: Typer is a library for building user friendly CLI applications in Python. Now, with the 2.20.0 release of Sentry's Python SDK there is an official integration to support error tracking.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/NoUNS4M-0824_DTSD-961-tracing-crime-board-hero.jpg
 published: true

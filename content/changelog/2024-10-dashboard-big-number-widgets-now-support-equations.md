@@ -1,6 +1,7 @@
 ---
 title: Dashboard Big Number widgets now support Equations
 slug: dashboard-big-number-widgets-now-support-equations
+id: cm21xcg610001gxn2cyebqhq8
 summary: 'The Big Number visualization in Dashboards now supports displaying an equation of functions instead of just a single function. '
 published: true
 date: '2024-10-17T23:16:01.598Z'

@@ -1,6 +1,7 @@
 ---
 title: Uptime Monitoring Early Adopters Release
 slug: uptime-monitoring-early-adopters-release
+id: clzvl39pg0002d04vdaskxq2n
 summary: "Uptime Monitoring is now available in early access to help track your website's availability. It automatically detects and monitors your most critical URL, triggering alerts based on its status. Make sure to enable early adopter access to use this feature.\r\n"
 categories:
   - EARLY ACCESS

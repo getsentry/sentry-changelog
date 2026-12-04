@@ -1,6 +1,7 @@
 ---
 title: Go SDK Now Supports Crons
 slug: 2023-8-2-go-sdk-now-supports-crons
+id: clsa4qkpo00cu1tnv9tfu750m
 summary: You can now monitor your recurring jobs in less than five minutes with our Go SDK. Update your SDK to v0.23.0, or read our setup guide to get started.
 categories:
   - BETA

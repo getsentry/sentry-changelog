@@ -1,6 +1,7 @@
 ---
 title: Seer now iterates on the pull requests it opens
 slug: seer-pr-iteration
+id: pa90428xqv2sogbph1jpr9wy
 summary: Seer can push follow-up commits to a pull request it opened — fixing failing CI checks on its own and acting on feedback from you, your reviewers, and review bots.
 categories:
   - AI

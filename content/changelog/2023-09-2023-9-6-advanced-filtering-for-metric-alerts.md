@@ -1,6 +1,7 @@
 ---
 title: Advanced filtering for metric alerts
 slug: 2023-9-6-advanced-filtering-for-metric-alerts
+id: clsa4qw1k00f41tnvuv55s2fk
 summary: You can now create more granular conditions in metric alerts to match your specific needs.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/advanced-filtering-for-metric-alerts.png
 categories:

@@ -1,6 +1,7 @@
 ---
 title: 'Autofix (Beta): end of March updates'
 slug: autofix-beta-end-of-march-2025-updates
+id: cm8xhw33b00037y7tctdgcpw4
 summary: Support for all major programming languages, trace context for debugging distributed systems, more thorough root cause analysis, and other improvements and fixes.
 categories:
   - AI/ML

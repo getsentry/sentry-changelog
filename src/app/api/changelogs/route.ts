@@ -1,8 +1,6 @@
 import * as Sentry from "@sentry/nextjs";
-import { and, desc, eq, ilike, inArray, or, type SQL, sql } from "drizzle-orm";
 import { NextResponse } from "next/server";
-import { db } from "@/server/db";
-import { _CategoryToChangelog, Category, Changelog } from "@/server/db/schema";
+import { getChangelogs } from "@/server/utils";
 
 const MAX_SEARCH_LENGTH = 100;
 const MAX_CATEGORY_LENGTH = 100;
@@ -46,98 +44,32 @@ export async function GET(request: Request) {
       );
     }
 
-    const whereClauses: SQL<unknown>[] = [
-      eq(Changelog.published, true),
-      eq(Changelog.deleted, false),
-    ];
+    const fromTime = from ? new Date(from).getTime() : null;
+    const toTime = to ? new Date(to).getTime() : null;
+    const term = search?.replace(/\s+/g, " ").toLowerCase();
 
-    if (from || to) {
-      if (from)
-        whereClauses.push(sql`${Changelog.publishedAt} >= ${new Date(from)}`);
-      if (to)
-        whereClauses.push(sql`${Changelog.publishedAt} <= ${new Date(to)}`);
-    }
-
-    if (search) {
-      const safeSearch = `%${search.replace(/[\\%_]/g, "\\$&").replace(/\s+/g, " ")}%`;
-      const searchFilter = or(
-        ilike(Changelog.title, safeSearch),
-        ilike(Changelog.summary, safeSearch),
-      );
-      if (searchFilter) {
-        whereClauses.push(searchFilter);
-      }
-    }
-
-    if (category) {
-      const matchedCategoryChangelogIds = await db
-        .selectDistinct({ id: _CategoryToChangelog.B })
-        .from(_CategoryToChangelog)
-        .innerJoin(Category, eq(Category.id, _CategoryToChangelog.A))
-        .where(eq(Category.name, category));
-
-      if (matchedCategoryChangelogIds.length === 0) {
-        return NextResponse.json([]);
-      }
-
-      const categoryFilter = inArray(
-        Changelog.id,
-        matchedCategoryChangelogIds.map((row) => row.id),
-      );
-      if (categoryFilter) {
-        whereClauses.push(categoryFilter);
-      }
-    }
-
-    const rows = await db
-      .select({
-        id: Changelog.id,
-        title: Changelog.title,
-        slug: Changelog.slug,
-        summary: Changelog.summary,
-        image: Changelog.image,
-        content: Changelog.content,
-        publishedAt: Changelog.publishedAt,
-        platform: Changelog.platform,
-        broadcastCategory: Changelog.broadcastCategory,
+    const changelogs = (await getChangelogs())
+      .filter((entry) => {
+        const time = entry.publishedAt?.getTime() ?? null;
+        if (fromTime !== null && (time === null || time < fromTime)) {
+          return false;
+        }
+        if (toTime !== null && (time === null || time > toTime)) {
+          return false;
+        }
+        if (
+          term &&
+          !entry.title.toLowerCase().includes(term) &&
+          !entry.summary?.toLowerCase().includes(term)
+        ) {
+          return false;
+        }
+        return (
+          !category || entry.categories.some(({ name }) => name === category)
+        );
       })
-      .from(Changelog)
-      .where(and(...whereClauses))
-      .orderBy(desc(Changelog.publishedAt))
-      .limit(limit)
-      .offset(offset);
-
-    const categoriesRows = rows.length
-      ? await db
-          .select({
-            changelogId: _CategoryToChangelog.B,
-            category: Category,
-          })
-          .from(_CategoryToChangelog)
-          .innerJoin(Category, eq(_CategoryToChangelog.A, Category.id))
-          .where(
-            inArray(
-              _CategoryToChangelog.B,
-              rows.map((row) => row.id),
-            ) as SQL<unknown>,
-          )
-      : [];
-
-    const categoriesByChangelog = new Map<
-      string,
-      (typeof Category.$inferSelect)[]
-    >();
-
-    for (const row of categoriesRows) {
-      const list = categoriesByChangelog.get(row.changelogId) ?? [];
-      list.push(row.category);
-      categoriesByChangelog.set(row.changelogId, list);
-    }
-
-    const changelogs = rows.map((row) => ({
-      ...row,
-      categories: categoriesByChangelog.get(row.id) || [],
-    }));
+      .slice(offset, offset + limit)
+      .map(({ published: _published, ...entry }) => entry);
 
     return NextResponse.json(changelogs);
   } catch (error) {

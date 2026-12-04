@@ -1,6 +1,7 @@
 ---
 title: Automatically create issues in Jira Server and GitHub
 slug: 2023-11-6-automatically-create-issues-for-jira-server-and-github
+id: clsa4p2sj002w1tnvt29pn80c
 summary: You can now use Jira Server and GitHub integrations to automatically create issues for your Sentry Alerts. You can simply add an action to your alert rules...
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/automatically-create-issues-for-jira-server-and-github.jpg
 categories:

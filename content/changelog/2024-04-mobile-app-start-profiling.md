@@ -1,6 +1,7 @@
 ---
 title: Mobile App Start Profiling
 slug: mobile-app-start-profiling
+id: clulo8j9b0003dd7sqyavdqyb
 summary: You can now configure the Sentry SDK to automatically profile pre-main execution of a mobile app after launch.
 categories:
   - ANDROID

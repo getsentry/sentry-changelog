@@ -1,6 +1,7 @@
 ---
 title: React 19 Support
 slug: react-19-support
+id: clxf5vvpf0002xnn89m2m6tuz
 summary: 8.6.0 of the Sentry React and Next.js SDKs add support for React 19 and  its new error handling hooks. This means that Sentry will automatically attach your component stack to every new error, making it easy to know where to look in your component tree for debugging.
 categories:
   - ERROR MONITORING

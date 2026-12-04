@@ -1,6 +1,7 @@
 ---
 title: Seer now debugs in every stage of development
 slug: seer-now-debugs-in-every-stage-of-development
+id: cmkx0e8jy0001mno7rg0son6s
 summary: Seer AI debugger now catches issues in PRs, explains what broke in prod, and fixes what you missed.
 categories:
   - Seer

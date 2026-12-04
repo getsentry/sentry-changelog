@@ -1,6 +1,7 @@
 ---
 title: Stack trace links, Code Owners & Suspect Commits for GitHub Enterprise
 slug: 2023-10-25-stack-trace-links-codeowners-suspect-commits-for-github-enterprise
+id: clsa4os2x00141tnv1tznqsxk
 summary: 'You can enable the following features for Sentry''s GitHub Enterprise integration: You must ensure that you have code mappings set up for your projects in...'
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/stack-trace-links-codeowners-suspect-commits-for-github-enterprise.jpg
 categories:

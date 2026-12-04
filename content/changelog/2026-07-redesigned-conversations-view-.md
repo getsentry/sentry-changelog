@@ -1,6 +1,7 @@
 ---
 title: 'Redesigned Conversations view '
 slug: redesigned-conversations-view-
+id: bu64ib5y5zgp12jxvtzrdk95
 summary: "We've redesigned the Conversations detail page under Explore > Conversations, so you can follow every message, tool call, and model response in a conversation.\r\n"
 categories:
   - AI

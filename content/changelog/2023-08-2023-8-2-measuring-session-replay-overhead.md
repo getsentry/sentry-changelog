@@ -1,6 +1,7 @@
 ---
 title: Measuring Session Replay Overhead
 slug: 2023-8-2-measuring-session-replay-overhead
+id: clsa4qltp00d21tnvujcx50kr
 summary: If you’re wondering how Session Replay impacts the overhead of your application, you can now measure it yourself. We've built a web benchmark package to...
 categories:
   - REPLAY

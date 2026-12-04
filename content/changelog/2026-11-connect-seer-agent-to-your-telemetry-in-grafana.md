@@ -1,6 +1,7 @@
 ---
 title: Connect Seer Agent to your telemetry in Grafana
 slug: connect-seer-agent-to-your-telemetry-in-grafana
+id: dsf964mnclgf2vzvc3egvgw1
 summary: You can connect Seer Agent to your Grafana account and let Seer correlate your errors,traces,logs etc in Sentry to the relevant telemetry in Grafana
 categories:
   - AI

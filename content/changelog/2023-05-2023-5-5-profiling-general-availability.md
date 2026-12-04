@@ -1,6 +1,7 @@
 ---
 title: Profiling General Availability
 slug: 2023-5-5-profiling-general-availability
+id: clsa4pxbk008o1tnvi70ytmxl
 summary: Sentry Profiling allows for precise code-level visibility into your application performance when running in a production environment. You can use Profiling...
 categories:
   - PERFORMANCE

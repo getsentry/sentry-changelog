@@ -1,6 +1,7 @@
 ---
 title: Seer now supports GitLab
 slug: seer-supports-gitlab
+id: eba0oozfw00dhyinfjutx11x
 summary: Seer can now use your GitLab code files in Root Cause Analysis and open Merge Requests with a proposed fix — now generally available.
 categories:
   - AI

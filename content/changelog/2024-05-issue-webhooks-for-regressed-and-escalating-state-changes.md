@@ -1,6 +1,7 @@
 ---
 title: Issue Webhooks for Regressed and Escalating State changes
 slug: issue-webhooks-for-regressed-and-escalating-state-changes
+id: clvvqgzy90001pkundj1z6avq
 summary: Issue webhooks will now send information for unresolved state changes for both regressed and escalating states. A Sentry Issue becomes unresolved when it regresses and changes from resolved->unresolved
 categories:
   - INTEGRATIONS

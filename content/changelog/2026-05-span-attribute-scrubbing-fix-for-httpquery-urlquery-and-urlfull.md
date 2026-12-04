@@ -1,6 +1,7 @@
 ---
 title: Span Attribute Scrubbing Fix for `http.query`, `url.query`, and `url.full`
 slug: span-attribute-scrubbing-fix-for-httpquery-urlquery-and-urlfull
+id: cmp70atgl000210ubpakckxme
 summary: A regression in data scrubbing prevented specific attributes from being scrubbed
 categories:
   - REPLAY

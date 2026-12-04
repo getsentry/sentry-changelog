@@ -1,6 +1,7 @@
 ---
 title: 'JavaScript SDK 11.10.0: Cloudflare Clairic spans and managed tunnel'
 slug: javascript-sdk-11100-managed-tunnel-clairic
+id: ejr95z5aqj7kau0ephqk71jh
 summary: The JavaScript SDKs now instrument Cloudflare Clairic, and send events through a tunnel path derived from your DSN.
 categories:
   - AI

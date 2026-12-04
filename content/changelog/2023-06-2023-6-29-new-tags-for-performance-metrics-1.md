@@ -1,6 +1,7 @@
 ---
 title: New tags for performance metrics
 slug: 2023-6-29-new-tags-for-performance-metrics-1
+id: clsa4q2s9009o1tnvic5uxcil
 summary: We’ve introduced 4 new tags to our out-of-the-box performance metrics and namely OS name, http status code, browser name and country code. You can now...
 categories:
   - DASHBOARDS

@@ -1,6 +1,7 @@
 ---
 title: Environment Muting for Cron Monitors
 slug: 2023-12-22-environment-muting-for-cron-monitors
+id: clsa4palk004e1tnvvm1f58mm
 summary: Don't care about your testing environments for your Cron Monitors? Now, you can mute specific environments for your monitors. Muted monitor environments will...
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/environment-muting-for-cron-monitors.png
 categories:

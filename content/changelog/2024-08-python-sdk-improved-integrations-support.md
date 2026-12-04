@@ -1,6 +1,7 @@
 ---
 title: Python SDK Improved Integrations Support
 slug: python-sdk-improved-integrations-support
+id: clztlxh2u0002a3ou65gzwb4m
 summary: "We have recently added a few new integrations to our Python SDK, and made it easier for users to configure which integrations they want activated as well.\r\n\r\nWorking with open source projects has the benefit of allowing engineers at Sentry to work with other developers who are excited to contribute to our code base. We have such contributors to thank for adding Dramatiq, Litestar and Ray integrations. All of which are now available with the [2.13.0 release]( https://github.com/getsentry/sentry-python/releases/tag/2.13.0) of the Python SDK."
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/GlebmBo-1223-DTSD-439-debugging-hub-python.png
 categories:

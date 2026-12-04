@@ -1,6 +1,7 @@
 ---
 title: Sentry Flutter SDK 9.0
 slug: flutter-v9
+id: cmcauq03j000113u1w2vo7tjm
 summary: 'The Sentry Flutter SDK 9.0 comes with support for Session Replay for mobile (general availability), feature flags, Logs (open beta), Native JS errors and Release Health for Flutter Web, and improved linking between Traces and Errors. '
 image: https://storage.googleapis.com/sentry-docs-changelog/KfBKOCQ-1124_DTSD-1341-mobile-hero%20(2).jpg
 categories:

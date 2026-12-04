@@ -1,6 +1,7 @@
 ---
 title: Simplified alert configuration with anomaly detection (Early Adopter)
 slug: anomaly-alerts-early-adopter
+id: cm6ik5cxr0002a6woave8d9pe
 summary: Anomaly alerts, available for Early Adopters, automatically sets thresholds for metric alerts based on historical data, simplifying the configuration of new alerts
 categories:
   - Alerts

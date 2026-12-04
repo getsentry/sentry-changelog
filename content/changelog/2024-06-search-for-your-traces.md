@@ -1,6 +1,7 @@
 ---
 title: Search for your Traces
 slug: search-for-your-traces
+id: clxkri4ij0001f41rjseag9jt
 summary: Directly search for relevant traces to help debug problems
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/N4QOwbE-TraceHero.jpeg
 categories:

@@ -1,6 +1,7 @@
 ---
 title: Anomaly Detection Alerts for Span based Metrics
 slug: anomaly-detection-alerts-for-span-based-metrics
+id: cmbfecect00024z7psfcj8556
 summary: You can now setup anomaly detection alerts for any span based query
 published: true
 date: '2025-06-04T14:23:15.174Z'

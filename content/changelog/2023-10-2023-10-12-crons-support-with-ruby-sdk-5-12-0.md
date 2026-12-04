@@ -1,6 +1,7 @@
 ---
 title: Crons Support with Ruby SDK 5.12.0
 slug: 2023-10-12-crons-support-with-ruby-sdk-5-12-0
+id: clsa4oiva00001tnve210eqyr
 summary: We are excited to announce Sentry has extended support for Crons for Ruby devs! Standard job frameworks such as ActiveJob and Sidekiq with a perform method-
 categories:
   - CRONS

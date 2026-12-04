@@ -1,6 +1,7 @@
 ---
 title: Connect Sentry to Origin
 slug: connect-sentry-to-origin
+id: fqxlj6kxwy08ywesslqdijh2
 summary: Connect code hosted in Origin to Sentry
 categories:
   - INTEGRATIONS

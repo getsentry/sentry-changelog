@@ -1,6 +1,7 @@
 ---
 title: Understand the User Impact of Poor Web Vitals with Session Replay
 slug: understand-the-user-impact-of-poor-web-vitals-with-session-replay
+id: cm0ya7t6y00013iedou6dsuio
 summary: Replay now has Web Vital breadcrumbs, which show the Web Vital score as well as the elements contributing to that score.
 categories:
   - JAVASCRIPT

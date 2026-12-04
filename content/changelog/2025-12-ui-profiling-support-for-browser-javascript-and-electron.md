@@ -1,6 +1,7 @@
 ---
 title: UI Profiling support for Browser JavaScript and Electron
 slug: ui-profiling-support-for-browser-javascript-and-electron
+id: cminf0l470001w8mh4e7c6e42
 summary: UI Profiling is now supported in the Sentry Browser JavaScript and Electron SDKs
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/hdbEGyI-github_sdk_js.webp
 categories:

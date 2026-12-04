@@ -1,6 +1,7 @@
 ---
 title: Link Stack Traces to Source Code in Java
 slug: 2023-6-19-link-stack-traces-to-source-code-in-java
+id: clsa4q02w00961tnv6bvskmkp
 summary: For years JavaScript and other devs have been able to link their source code to stack traces from their application errors. Helping them to get the root of...
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/link-stack-traces-to-source-code-in-java.jpg
 categories:

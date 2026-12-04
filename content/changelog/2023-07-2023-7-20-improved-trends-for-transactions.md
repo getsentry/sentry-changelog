@@ -1,6 +1,7 @@
 ---
 title: Improved Trends for Transactions
 slug: 2023-7-20-improved-trends-for-transactions
+id: clsa4q9an00au1tnvbnznfozn
 summary: See the results of the old trends (left) and new trends (right). You can now us trends to see inflection points in the time window you're interested in to...
 categories:
   - PERFORMANCE

@@ -1,6 +1,7 @@
 ---
 title: Permissions Update for Seer
 slug: permissions-update-for-seer
+id: cm9x0ohr30004h0dh8x5u9tyu
 summary: As part of our rollout of Seer, which powers Autofix, we’re making an update to how you grant permissions to enable generative AI features like Seer. Starting today, any member of your organization can enable Seer — no Owner role required.
 categories:
   - AI/ML

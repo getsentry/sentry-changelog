@@ -1,6 +1,7 @@
 ---
 title: AI-powered Issue Grouping now Generally Available
 slug: ai-powered-issue-grouping-now-generally-available
+id: cm6h3f99d00031tt7s3levca4
 summary: We have updated the Sentry issue grouping algorithm to improve duplicate detection and reduce noise, resulting in 40% less issues and alerts.
 categories:
   - AI/ML

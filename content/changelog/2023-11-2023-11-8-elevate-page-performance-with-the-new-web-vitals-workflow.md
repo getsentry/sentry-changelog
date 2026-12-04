@@ -1,6 +1,7 @@
 ---
 title: Elevate page performance with the new Web Vitals workflow
 slug: 2023-11-8-elevate-page-performance-with-the-new-web-vitals-workflow
+id: clsa4p62m003i1tnv4txslgv0
 summary: 'Now you can optimize page load performance faster with the new Web Vitals workflow. What''s new: To use Web Vitals, you will need to set up our Performance...'
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/elevate-page-performance-with-the-new-web-vitals-workflow.png
 categories:

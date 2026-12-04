@@ -1,6 +1,7 @@
 ---
 title: Notify Suggested Assignees
 slug: 2023-5-2-notify-suggested-assignees
+id: clsa4ptma007w1tnvhyrujw1h
 summary: You can increase the signal value of your alerts by notifying Suggested Assignees directly via your Issue Alert rules by adding the notification action Send...
 categories:
   - INTEGRATIONS

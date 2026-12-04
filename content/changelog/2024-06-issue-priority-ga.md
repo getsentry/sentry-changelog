@@ -1,6 +1,7 @@
 ---
 title: Issue Priority is Generally Available
 slug: issue-priority-ga
+id: clwzcslzw0001616idvsupr83
 summary: We're excited to announce the rollout of issue priority, a new feature that helps development teams streamline their workflow by surfacing critical errors.
 categories:
   - ISSUES

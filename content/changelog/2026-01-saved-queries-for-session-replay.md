@@ -1,6 +1,7 @@
 ---
 title: Saved Queries for Session Replay
 slug: saved-queries-for-session-replay
+id: cml18ip5y0001hfq48wkc3x9m
 summary: Replay filters (events, tags, URLs, CSS selectors, etc.) can now be saved and reused later.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/GxuOgUc-session-replay.jpeg
 categories:

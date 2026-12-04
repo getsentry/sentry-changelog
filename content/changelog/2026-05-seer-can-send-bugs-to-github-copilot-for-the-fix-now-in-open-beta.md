@@ -1,6 +1,7 @@
 ---
 title: Seer can send bugs to GitHub Copilot for the fix. Now in open beta.
 slug: seer-can-send-bugs-to-github-copilot-for-the-fix-now-in-open-beta
+id: cmp5pqtkd000310wvbl62flga
 summary: Send Seer’s root cause to Copilot for the fix.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/SleURo8-Seer_Helps_FullSize.jpeg
 published: true

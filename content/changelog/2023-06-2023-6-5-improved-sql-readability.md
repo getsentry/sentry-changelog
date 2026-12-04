@@ -1,6 +1,7 @@
 ---
 title: Improved SQL readability
 slug: 2023-6-5-improved-sql-readability
+id: clsa4q4n100a01tnv8jgds41b
 summary: SQL is shown throughout Sentry.io in issue breadcrumbs, performance issues, and transaction spans. Previously this SQL was not formatted, making it difficult...
 categories:
   - ERROR MONITORING

@@ -1,6 +1,7 @@
 ---
 title: Issue stream sorting just got smarter
 slug: issue-stream-sorting-just-got-smarter
+id: gj9p0zd6lqf0qrj2kqxg08cc
 summary: 'Issue sorting just got a new default: ''Recommended.'' It surfaces the issues that actually need your attention, personalized to you.'
 categories:
   - ISSUES

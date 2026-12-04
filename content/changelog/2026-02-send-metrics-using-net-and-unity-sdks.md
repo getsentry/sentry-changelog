@@ -1,6 +1,7 @@
 ---
 title: Send Metrics using .NET and Unity SDKs
 slug: send-metrics-using-net-and-unity-sdks
+id: cmljdezjm0001igqk21tx4ope
 summary: Send Metrics using our .NET and Unity SDKs
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/OnwbhoA-Metrics_Change_Log.jpeg
 categories:

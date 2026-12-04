@@ -1,6 +1,7 @@
 ---
 title: Spike Protection
 slug: 2023-3-10-spike-protection-2-0-beta
+id: clsa4pk5w00641tnvaw0ftwrk
 summary: Spike Protection now uses an improved spike detection algorithm to better protect you from any sudden quota-depleting spikes. The improved feature will work...
 categories:
   - BILLING AND SPEND

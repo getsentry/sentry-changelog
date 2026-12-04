@@ -1,6 +1,7 @@
 ---
 title: 'One alert to rule them all. And every project you add later. '
 slug: one-alert-to-rule-them-all-and-every-project-you-add-later-
+id: fh2quqnrwwg8wlzdxfgn2tll
 summary: "A single alert can now be triggered by an issue in any one of your projects, including all new and future projects. \r\n"
 categories:
   - Alerts

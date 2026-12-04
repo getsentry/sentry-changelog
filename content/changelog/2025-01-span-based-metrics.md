@@ -1,6 +1,7 @@
 ---
 title: Trace Explorer with span based metrics available for Early Adopters
 slug: span-based-metrics
+id: cm6l6bzgv0001a4zpi5k58lev
 summary: Aggregate any span based attribute to track metrics without cardinality constraints
 published: true
 date: '2025-01-31T22:09:00.187Z'

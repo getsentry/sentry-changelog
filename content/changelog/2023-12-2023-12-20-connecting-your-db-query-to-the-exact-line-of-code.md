@@ -1,6 +1,7 @@
 ---
 title: Connecting your DB Query to the exact line of code
 slug: 2023-12-20-connecting-your-db-query-to-the-exact-line-of-code
+id: clsa4p8v000441tnv4pjjjs23
 summary: Today we are excited to launch an update to the Queries tool that will lead developers from the SQL query directly to the source code. Many modern...
 categories:
   - BACKEND

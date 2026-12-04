@@ -1,6 +1,7 @@
 ---
 title: Adjust Thresholds for Performance Issues by Projects
 slug: 2023-8-2-adjust-thresholds-for-performance-issues-by-projects
+id: clsa4qje700cm1tnvw01f73ud
 summary: You can now adjust how sensitive our performance issues are by a project basis in your Project Settings -> Performance . See what thresholds are available by...
 categories:
   - PERFORMANCE

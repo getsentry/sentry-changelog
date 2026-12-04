@@ -1,6 +1,7 @@
 ---
 title: Python SDK 3.0
 slug: python-sdk-v3
+id: xyhm44qwufmoxkjecojm9a7g
 summary: Version 3 of the Sentry Python SDK is out, bringing streamlined tracing API and granular data collection.
 categories:
   - SDK

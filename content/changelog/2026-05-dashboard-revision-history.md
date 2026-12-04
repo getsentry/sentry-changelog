@@ -1,6 +1,7 @@
 ---
 title: Dashboard Revision History
 slug: dashboard-revision-history
+id: cmp4ai1pu0001lfymsje9v2ts
 summary: Dashboards now maintain a revision history of your most recent changes.
 categories:
   - DASHBOARDS

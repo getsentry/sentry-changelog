@@ -1,6 +1,7 @@
 ---
 title: Improved chart legends
 slug: improved-chart-legends
+id: cmmpemyqw0001jqaz5i3zjzea
 summary: We've overhauled how custom dashboards render chart legends.
 categories:
   - DASHBOARDS

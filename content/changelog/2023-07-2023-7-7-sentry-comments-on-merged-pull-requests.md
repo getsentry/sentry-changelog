@@ -1,6 +1,7 @@
 ---
 title: Sentry Comments on Merged Pull Requests
 slug: 2023-7-7-sentry-comments-on-merged-pull-requests
+id: clsa4qcz400bg1tnvxh5cftx4
 summary: Sentry will comment on recent pull requests suspected of causing issues. This will help developers track the impact of their code changes. You need to have...
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/sentry-comments-on-merged-pull-requests.jpg
 categories:

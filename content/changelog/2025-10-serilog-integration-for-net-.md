@@ -1,6 +1,7 @@
 ---
 title: 'Serilog Integration for .NET '
 slug: serilog-integration-for-net-
+id: cmgjmvet70001s2vvdk7zrvu5
 summary: Send your existing logs instrumented with Serilog to Sentry automatically
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/SGiFisc-LogsHeroImage.webp
 categories:

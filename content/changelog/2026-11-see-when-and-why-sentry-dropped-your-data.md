@@ -1,6 +1,7 @@
 ---
 title: See when and why Sentry dropped your data
 slug: see-when-and-why-sentry-dropped-your-data
+id: v555tpg2omfb7k8brjmcme0a
 summary: Quickly see when and why Sentry dropped error events, spans, logs, and metrics data, right in your Explore charts.
 categories:
   - Explore

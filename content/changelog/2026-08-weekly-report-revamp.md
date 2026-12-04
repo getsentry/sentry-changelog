@@ -1,6 +1,7 @@
 ---
 title: Weekly Report Revamp
 slug: weekly-report-revamp
+id: d9rvna9tr6u0977zk60skz5k
 summary: "We revamped our Weekly Report to give you a clearer weekly snapshot of your projects, so you can spot what's trending up, what needs fixing, and where to focus first. \r\n"
 broadcastCategory: announcement
 published: true

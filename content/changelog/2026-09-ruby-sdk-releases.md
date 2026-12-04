@@ -1,6 +1,7 @@
 ---
 title: Ruby SDK Releases — September 2026
 slug: 2026-09-ruby-sdk-releases
+id: cmbz10qt8n5ugbk80gsdut3e
 summary: Ruby 7.0.0 enables logs and metrics by default, defaults OTLP setup off, and replaces send_default_pii with granular data_collection.
 categories:
   - SDK

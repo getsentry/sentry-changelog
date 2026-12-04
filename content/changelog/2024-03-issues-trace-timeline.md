@@ -1,6 +1,7 @@
 ---
 title: Issues Trace Timeline
 slug: issues-trace-timeline
+id: cltfuzher0003wtao6gqrs0v8
 summary: Navigating between issues within a single trace is easier than ever with the new trace timeline. The trace timeline displays up to 100 other issues within the current event’s trace flattened into a timeline of events. You can navigate to all related errors and spans in the trace by clicking “View Full Trace."
 categories:
   - ISSUES

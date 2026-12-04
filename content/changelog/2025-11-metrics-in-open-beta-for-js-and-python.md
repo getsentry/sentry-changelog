@@ -1,6 +1,7 @@
 ---
 title: Metrics in Open Beta for JS and Python
 slug: metrics-in-open-beta-for-js-and-python
+id: cmhs5lxsg0001pyqoax203iz9
 summary: Send counters, gauges, and distributions from your code to track things like email.sent, checkout.failed, queue.depth etc — and pivot directly into the related traces, logs, and errors when something looks off.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/M4DMDLk-Metrics.jpg.webp
 categories:

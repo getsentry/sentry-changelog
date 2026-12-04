@@ -1,6 +1,7 @@
 ---
 title: Take control of your dashboards by managing edit access
 slug: take-control-of-your-dashboards-by-managing-edit-access
+id: cm5m29d88000110d4igt5k8n2
 summary: You can now control who can edit or delete your dashboards by restricting permissions to owners or specific teams.
 categories:
   - DASHBOARDS

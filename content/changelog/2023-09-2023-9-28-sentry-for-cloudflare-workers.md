@@ -1,6 +1,7 @@
 ---
 title: Sentry for Cloudflare Workers
 slug: 2023-9-28-sentry-for-cloudflare-workers
+id: clsa4qtag00ek1tnvu3vwxq82
 summary: The new Cloudflare Worker-Sentry integration automatically sends errors, exceptions and console.log() messages from your Cloudflare Worker to Sentry with no...
 categories:
   - INTEGRATIONS

@@ -1,6 +1,7 @@
 ---
 title: Sentry issue alerts now support `IN` and `NOT IN` conditions for tags and attributes
 slug: sentry-issue-alerts-now-support-in-and-not-in-conditions-for-tags-and-attributes
+id: clyxlhva900031zfq6wy992bq
 summary: Sentry issue alerts now support `IN` and `NOT IN` conditions for tags and attributes
 categories:
   - Alerts

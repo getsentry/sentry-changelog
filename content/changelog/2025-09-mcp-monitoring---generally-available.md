@@ -1,6 +1,7 @@
 ---
 title: MCP Monitoring - Generally Available
 slug: mcp-monitoring---generally-available
+id: cmfvlk5op00026drjlgkvt0yr
 summary: 'Sentry''s MCP server monitoring gives you visibility into protocol usage, client activity, traffic, tool calls, and performance. Now available for all Sentry plans. '
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/e-ZCmZE-0825-ai-agent-hero.jpg
 published: true

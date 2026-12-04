@@ -1,6 +1,7 @@
 ---
 title: Continuous Profiling — available for early adopters
 slug: continuous-profiling-available-for-early-adopters
+id: cm0otjraw0004ul72twvjfq00
 summary: 'Continuous Profiling is now in early access. Capture longer-running profiles, ideal for monitoring things with unpredictable runtimes like ML training jobs and lengthy API calls. Get constant code-level visibility to find and fix issues as they happen. '
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/EhDrl_Y-profiling-page-hero.jpg
 categories:

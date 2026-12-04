@@ -1,6 +1,7 @@
 ---
 title: Improving Mobile Screen Performance with TTID / TTFD
 slug: 2023-11-16-improving-mobile-screen-performance-with-ttid-ttfd
+id: clsa4p0kq002g1tnvlkewcslg
 summary: We’ve released a new troubleshooting workflow focused on mobile-centric metrics - specifically TTID (Time to Initial Display) and TTFD (Time to Full Display)...
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/improving-mobile-screen-performance-with-ttid-ttfd.png
 categories:

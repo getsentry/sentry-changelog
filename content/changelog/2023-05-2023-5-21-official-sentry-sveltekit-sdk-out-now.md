@@ -1,6 +1,7 @@
 ---
 title: The Sentry SvelteKit SDK is live
 slug: 2023-5-21-official-sentry-sveltekit-sdk-out-now
+id: clsa4pvs6008c1tnvottog44e
 summary: Official support for SvelteKit is now live. The SDK is also supported via our wizard to install our SDK with one line npx @sentry/wizard@latest -i sveltekit...
 categories:
   - BETA

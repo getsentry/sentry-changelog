@@ -1,6 +1,7 @@
 ---
 title: The Sentry NestJS SDK is live
 slug: the-sentry-nestjs-sdk-is-live
+id: clyfu5f8z0002vkcs7fu4ps9w
 summary: We are happy to announce that the Sentry NestJS SDK is now live.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/3QWgMwY-NestJs%20Sentry%20Meta.png
 categories:

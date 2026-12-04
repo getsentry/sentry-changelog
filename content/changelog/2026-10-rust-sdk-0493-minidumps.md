@@ -1,6 +1,7 @@
 ---
 title: "Rust SDK 0.49.3: Native crash reporting"
 slug: rust-sdk-0493-native-crash-reporting-minidumps
+id: kvzlw6cd4klnji6xrm8med6h
 summary: The Rust SDK can now report native crashes, such as segfaults in unsafe code, to Sentry.
 categories:
   - SDK

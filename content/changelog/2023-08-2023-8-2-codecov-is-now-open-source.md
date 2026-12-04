@@ -1,6 +1,7 @@
 ---
 title: Codecov is now open source
 slug: 2023-8-2-codecov-is-now-open-source
+id: clsa4qk2300cq1tnv31x706a0
 summary: We published the core repositories that drive Codecov . These repositories are available under the same BUSL license as Sentry’s core repos. The code is...
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/codecov-is-now-open-source.png
 categories:

@@ -1,6 +1,7 @@
 ---
 title: Heatmaps for Application Metrics
 slug: heatmaps-for-application-metrics
+id: kn1dxbhz5ifnviukjsffdgqt
 summary: Application Metrics now support heatmap visualizations
 categories:
   - DASHBOARDS

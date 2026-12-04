@@ -1,6 +1,7 @@
 ---
 title: 'JavaScript SDK 10.51.0: Nitro SDK now in beta'
 slug: javascript-sdk-10510
+id: cmol84sx30002b3fqqt1e5n1k
 summary: Sentry's JavaScript SDK 10.51.0 introduces a new `@sentry/nitro` SDK in beta and adds trace propagation across Cloudflare Workers RPC calls. Plus middleware spans for nested Hono route groups, LangGraph instrumentation and customizable Feedback errors.
 categories:
   - JAVASCRIPT

@@ -1,6 +1,7 @@
 ---
 title: AI-Detected Issues Now Generally Available
 slug: ai-detected-issues-now-generally-available
+id: cmpo9aenb00011472l75aa02m
 summary: "Sentry can use AI to analyze your traces and logs to detect issues that traditional pattern-matching would miss, like database inefficiencies, blocking operations, and security concerns.\r\n"
 categories:
   - ISSUES

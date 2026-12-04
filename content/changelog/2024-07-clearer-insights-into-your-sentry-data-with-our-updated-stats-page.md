@@ -1,6 +1,7 @@
 ---
 title: Clearer Insights into Your Sentry Data with Our Updated Stats Page
 slug: clearer-insights-into-your-sentry-data-with-our-updated-stats-page
+id: clyydfb4u0008qff8jen7had1
 summary: 'We enriched the available information on the Stats page, so you can easily understand the reason events are being filtered or dropped. '
 categories:
   - BILLING AND SPEND

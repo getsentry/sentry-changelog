@@ -1,6 +1,7 @@
 ---
 title: Favorite Dashboards for Easier Access
 slug: favorite-dashboards-for-easier-access
+id: cm6fjudal0001xrhypuits3v1
 summary: ' You can now favorite your most-used dashboards to keep them at the top of your dashboard list.'
 published: true
 date: '2025-01-29T17:09:36.578Z'

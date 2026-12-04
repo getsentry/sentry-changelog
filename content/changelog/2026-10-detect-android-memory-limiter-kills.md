@@ -1,6 +1,7 @@
 ---
 title: Detect Android Memory Limiter kills
 slug: detect-android-memory-limiter-kills
+id: cd8vww4bkpn771gygwln3bud
 summary: "The Android SDK can now report process deaths caused by Android 17's Memory Limiter as fatal Sentry events.\r\n"
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/memory-limiter-y0WAb9EmxX7epXJIVLO876qB8Nxamw.jpg
 categories:

@@ -1,6 +1,7 @@
 ---
 title: Long Animation Frames in JavaScript SDK
 slug: long-animation-frames-in-javascript-sdk
+id: clzu87wis0002ukje0c7uxygn
 summary: The JavaScript SDK now supports the Long Animation Frames API for performance tracing.
 categories:
   - JAVASCRIPT
