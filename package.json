@@ -23,7 +23,6 @@
     "db:studio": "drizzle-kit studio",
     "changelog:validate": "node scripts/changelog/validate.mjs",
     "changelog:sync": "tsx scripts/changelog/sync.ts",
-    "changelog:mirror": "tsx scripts/changelog/mirror.ts",
     "spotlight": "spotlight",
     "prepare": "simple-git-hooks"
   },
