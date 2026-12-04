@@ -5,6 +5,31 @@ import { load } from "js-yaml";
 export const CONTENT_DIR = path.join(process.cwd(), "content", "changelog");
 
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+// Live entries created in the old admin UI before the kebab-case rule. Their
+// slugs are public URLs, so they keep them. Do not add new slugs here.
+const LEGACY_SLUGS = new Set([
+  "-surface-sentry-context-while-debugging-your-own-site-with-the-dev-toolbar",
+  "ai-agent-monitoring--open-beta",
+  "build-dashboard-widgets-for-your-metrics---open-beta",
+  "compare-queries-in-trace-explorer--early-adopters",
+  "debug-hydration-errors-with-our-diff-tool---now-generally-available",
+  "debug-issues-better-with-feature-flag-context---now-in-beta",
+  "gh-copilot-agent-GA",
+  "issue-priority---early-adopters-release",
+  "logs-in-sentry---open-beta",
+  "mcp-monitoring---generally-available",
+  "monitors--alerts--now-generally-available",
+  "monitors--alerts-are-in-early-access",
+  "one-alert-to-rule-them-all-and-every-project-you-add-later-",
+  "query-your-traces-using-natural-language---available-for-early-adopters",
+  "redesigned-conversations-view-",
+  "replay-ai-summaries--now-available-for-early-adopters",
+  "serilog-integration-for-net-",
+  "session-replay--quality-of-life-updates",
+  "Span-Metrics",
+  "turso--sentry-trace-slow-queries-and-capture-sqlite-errors",
+  "version-201---the-update-no-one-asked-for",
+]);
 const FRONTMATTER_RE = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/;
 
 /**
@@ -99,7 +124,7 @@ export function validateEntries(entries) {
     if (typeof slug !== "string") {
       errors.push(`${prefix} "slug" must be a string`);
     } else {
-      if (!SLUG_RE.test(slug)) {
+      if (!SLUG_RE.test(slug) && !LEGACY_SLUGS.has(slug)) {
         errors.push(
           `${prefix} slug "${slug}" must be kebab-case (lowercase letters, digits, hyphens)`,
         );

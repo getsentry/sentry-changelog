@@ -24,7 +24,7 @@ type ChangelogFileEntry = {
   content: string;
 };
 
-/** Overlay branch files without writing to the database, following sync ownership rules. */
+/** Overlay branch files without writing to the database, as the sync would. */
 export async function loadPreviewChangelogs(
   databaseEntries: ChangelogWithCategories[],
 ): Promise<ChangelogWithCategories[]> {
@@ -43,8 +43,6 @@ export async function loadPreviewChangelogs(
 
   for (const { slug, frontmatter, content } of files as ChangelogFileEntry[]) {
     const existing = entries.get(slug);
-    // Include unpublished/deleted DB rows so files cannot resurrect admin-owned entries.
-    if (existing?.adminManaged) continue;
 
     const deleted = frontmatter.deleted === true;
     const published = frontmatter.published === true && !deleted;

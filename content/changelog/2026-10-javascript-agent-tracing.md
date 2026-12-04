@@ -2,7 +2,7 @@
 title: Agent Tracing improvements for JavaScript SDKs
 slug: javascript-agent-tracing-improvements
 summary: The JavaScript SDKs now trace more AI frameworks, providers, and classifiers across Node.js, Bun, Cloudflare, and Deno, with more consistent data in traces.
-image: /img/changelog/2026-10-agent-tracing-javascript.jpeg
+image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/261002_agent-tracing-hero-fR1098URH292aitJrn8zoEiFwsP5SY.jpeg
 categories:
   - AI
   - SDK
@@ -14,7 +14,7 @@ platform:
   - node-cloudflare-pages
 broadcastCategory: sdk_update
 published: true
-date: 2026-10-09
+date: '2026-10-09'
 author: andrei.borza@sentry.io
 ---
 
@@ -24,7 +24,7 @@ This includes Anthropic, OpenAI, Google GenAI, Vercel AI, LangChain, and LangGra
 
 ## New frameworks and providers support
 
-- [**eve**](https://docs.sentry.io/platforms/javascript/guides/eve/): Dedicated instrumentation for eve apps, including `eveConversationHook()` to connect eve sessions to Sentry conversations (since [11.0.0](https://github.com/getsentry/sentry-javascript/releases/tag/11.0.0)).
+- [**eve**](https://docs.sentry.io/platforms/javascript/guides/eve/): Dedicated instrumentation for eve apps via `eveInstrumentation` that automatically connects eve sessions to Sentry conversations (since [11.0.0](https://github.com/getsentry/sentry-javascript/releases/tag/11.0.0)).
 
 - [**Mastra**](https://docs.sentry.io/platforms/javascript/guides/mastra/): First-party instrumentation, including new classifier evaluations (since [11.6.0](https://github.com/getsentry/sentry-javascript/releases/tag/11.6.0)).
 

@@ -255,18 +255,13 @@ describe("branch changelog previews", () => {
     expect(xml).not.toContain("draft-filename");
   });
 
-  it("keeps admin-managed edits and does not resurrect admin-managed drafts or deletions", async () => {
-    databaseEntries = [
-      databaseEntry("admin-edit", { adminManaged: true }),
-      databaseEntry("admin-draft", { adminManaged: true, published: false }),
-      databaseEntry("admin-deletion", { adminManaged: true, deleted: true }),
-    ];
-    for (const entry of databaseEntries) await writeEntry(entry.slug);
+  it("lets files override entries edited in the old admin UI", async () => {
+    databaseEntries = [databaseEntry("admin-edit", { adminManaged: true })];
+    await writeEntry("admin-edit");
 
-    expect(await utils.getChangelogs()).toEqual([databaseEntries[0]]);
-    expect(await utils.getChangelog("admin-edit")).toEqual(databaseEntries[0]);
-    expect(await utils.getChangelog("admin-draft")).toEqual(databaseEntries[1]);
-    expect(await utils.getChangelog("admin-deletion")).toBeNull();
+    expect(await utils.getChangelog("admin-edit")).toMatchObject({
+      title: "Branch admin-edit",
+    });
   });
 
   it("hides file drafts and tombstones from public lists while preserving draft detail for the auth gate", async () => {
