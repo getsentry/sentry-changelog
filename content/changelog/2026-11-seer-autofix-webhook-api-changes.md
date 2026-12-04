@@ -10,7 +10,7 @@ broadcastCategory: announcement
 published: true
 ---
 
-We're moving organizations to a new Autofix flow. Instead of separate root cause, plan, and code steps, one run finds the root cause. If **Enable Code Generation** is on, the same run writes the fix and can open a PR. When Autofix isn't confident, it stops early and says why.
+We're moving organizations to a new Autofix flow. You no longer need to tell Autofix to move on after each step. It finds the root cause and, if **Enable Code Generation** is on, goes on to write the fix and can open a PR. When Autofix isn't confident, it stops early and says why.
 
 If you use Autofix only in Sentry, you don't need to do anything. If you use Seer webhooks or the Autofix API, here's what changes once your organization moves.
 
@@ -32,6 +32,18 @@ Today, the `root_cause` object in `seer.root_cause_completed` looks like this:
   "five_whys": ["...", "..."],
   "reproduction_steps": ["...", "..."],
   "relevant_repo": "acme/web"
+}
+```
+
+After your organization moves, the deprecated fields are still sent:
+
+```json
+"root_cause": {
+  "headline": "Checkout crashes when the cart is empty",
+  "cause": "cart.total is read in render() before loadCart() resolves, so ...",
+  "one_line_description": "Checkout crashes when the cart is empty",
+  "five_whys": [],
+  "reproduction_steps": []
 }
 ```
 
