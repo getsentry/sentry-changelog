@@ -1,7 +1,6 @@
 ---
 title: Stack Trace Local Variable Enhancements
 slug: stack-trace-local-variable-enhancements
-id: cltq3h98a00022tnyic3f1ih3
 summary: We've revamped the local variables UI in the stack trace view to make debugging a breeze!
 categories:
   - ISSUES

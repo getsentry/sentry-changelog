@@ -1,7 +1,6 @@
 ---
 title: AI Query Assistant UX Improvements
 slug: ai-query-assistant-ux-improvements
-id: ozlkb43dposm52ornou646if
 summary: Updates to the AI Query Assistant now makes it easier to track query generation, recover from errors, and regenerate suggestions in Explore.
 categories:
   - Explore

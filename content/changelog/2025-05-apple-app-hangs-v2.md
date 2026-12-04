@@ -1,7 +1,6 @@
 ---
 title: Improved Visibility Into App Hangs In Sentry Cocoa 8.50.0
 slug: apple-app-hangs-v2
-id: cmayhkv8l000211wd1umoel53
 summary: We’ve overhauled app hang tracking in the Sentry Cocoa SDK to provide deeper visibility into the kinds of hangs impacting users.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/hy35tiQ-Screenshot%202025-05-21%20at%203.04.14%E2%80%AFPM.png
 categories:

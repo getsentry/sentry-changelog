@@ -1,7 +1,6 @@
 ---
 title: Application Metrics are now GA
 slug: application-metrics-are-now-ga
-id: cmot34cm600011tjdcz7jhmho
 summary: Sentry’s Application Metrics are now GA. They're high-cardinality and trace-connected. Tag a metric with user ID, region, plan type, or any attribute you care about, and slice by any of them at query time so you can ask questions about your application or users. When something spikes, you get the connected trace, log, or error to find out why
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/RZL1v2Y-5gKaNTR7ajDYw9EzTmBP.webp
 categories:

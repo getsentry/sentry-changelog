@@ -1,7 +1,6 @@
 ---
 title: Build dashboard widgets for your Metrics - Open Beta
 slug: build-dashboard-widgets-for-your-metrics---open-beta
-id: cmkybe5sj0001qvjum23g9mw8
 summary: Create dashboard widgets directly from your Metrics queries
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/Fy5qGu8-Metrics.jpg.webp
 categories:

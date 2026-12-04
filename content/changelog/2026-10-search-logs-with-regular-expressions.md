@@ -1,7 +1,6 @@
 ---
 title: Search logs with regular expressions
 slug: search-logs-with-regular-expressions
-id: gg3475jjqqhr372x75zazn14
 summary: "Sentry Logs search now supports regular expressions (regex), so that you can search log lines that match a pattern, not just by the exact text. \r\n"
 categories:
   - Logs

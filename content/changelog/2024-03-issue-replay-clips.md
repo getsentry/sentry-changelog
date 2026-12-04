@@ -1,7 +1,6 @@
 ---
 title: Issue Replay Clips
 slug: issue-replay-clips
-id: cltfus61c000211mxsep4cz8f
 summary: Replays have always been a crucial part of the debugging workflow, but required leaving the issue in order to do so. Now embedded directly within the issue details page, Replay clips offer a way to save you precious time and context switching.
 categories:
   - ISSUES

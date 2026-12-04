@@ -1,7 +1,6 @@
 ---
 title: Introducing Performance Units
 slug: 2023-5-9-introducing-performance-units
-id: clsa4py7l008u1tnv3z8icfi8
 summary: With the launch of Profiling, Sentry has moved to unit-based pricing for Performance Monitoring. Customers will be charged based on a volume of total...
 categories:
   - BILLING AND SPEND

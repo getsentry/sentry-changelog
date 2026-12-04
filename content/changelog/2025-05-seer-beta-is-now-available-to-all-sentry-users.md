@@ -1,7 +1,6 @@
 ---
 title: Seer (beta) is now available to all Sentry users
 slug: seer-beta-is-now-available-to-all-sentry-users
-id: cmawsdz8p001jejgmcaz25g7w
 summary: We have made Seer, our AI debugger, available to all Sentry users for free, including those on a Developer plan
 categories:
   - AI/ML

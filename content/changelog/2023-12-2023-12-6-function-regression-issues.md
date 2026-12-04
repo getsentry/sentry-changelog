@@ -1,7 +1,6 @@
 ---
 title: Function Regression Issues
 slug: 2023-12-6-function-regression-issues
-id: clsa4pe9q00521tnvlro05650
 summary: Sentry monitors the p95 of your most common functions in your project and creates issues for sustained regressions. You must be sending profiles to see this...
 categories:
   - ISSUES

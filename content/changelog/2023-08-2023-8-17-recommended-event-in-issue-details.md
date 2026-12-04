@@ -1,7 +1,6 @@
 ---
 title: Recommended Event in Issue Details
 slug: 2023-8-17-recommended-event-in-issue-details
-id: clsa4qhto00cc1tnvrwr1os2a
 summary: Issues are getting smarter! Instead of always showing you the latest event, Sentry curates an event with the most context to give you the best shot at debugging your problem.
 categories:
   - ISSUES

@@ -1,7 +1,6 @@
 ---
 title: AI Agent Monitoring — Open Beta
 slug: ai-agent-monitoring--open-beta
-id: cmcczn79f0001unxa5ufvii5s
 summary: We've just given AI agent monitoring a major upgrade — bringing tracing, tool visibility, model performance, and deep context into one place so you can quickly see what broke, where, and why.
 categories:
   - AI/ML

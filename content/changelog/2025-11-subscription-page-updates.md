@@ -1,7 +1,6 @@
 ---
 title: Subscription Page Updates
 slug: subscription-page-updates
-id: cmhjgo3qg000194zr4luj7z3x
 summary: "We’ve refreshed the Subscription experience to make it easier to understand your usage, see upcoming billing cycles, and manage your plan. \r\n"
 categories:
   - BILLING AND SPEND

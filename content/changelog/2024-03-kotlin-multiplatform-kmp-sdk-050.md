@@ -1,7 +1,6 @@
 ---
 title: Kotlin Multiplatform (KMP) SDK 0.5.0
 slug: kotlin-multiplatform-kmp-sdk-050
-id: cltsnjb1500041ptubuk6r5v5
 summary: A new version of the Kotlin Multiplatform SDK v0.5.0 is now available, which adds support for the first stable Kotlin release, version 1.9.20.
 categories:
   - ANDROID

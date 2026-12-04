@@ -1,7 +1,6 @@
 ---
 title: Query your traces using natural language with AI
 slug: query-your-traces-using-natural-language-with-ai
-id: cmi3gh0m00001c60r1ttmw80h
 summary: You can use an AI assistant to query tracing data with natural language text so you don't need to build a query to find relevant samples or compute aggregations
 categories:
   - Tracing

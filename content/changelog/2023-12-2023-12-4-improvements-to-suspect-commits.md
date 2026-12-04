@@ -1,7 +1,6 @@
 ---
 title: Improvements to Suspect Commits
 slug: 2023-12-4-improvements-to-suspect-commits
-id: clsa4pcjb004q1tnv2syc1hnr
 summary: The logic powering suspect commits has been updated to more accurately identify the cause of your issues.
 categories:
   - ISSUES

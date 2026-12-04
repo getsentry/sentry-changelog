@@ -1,7 +1,6 @@
 ---
 title: JavaScript SDK v9
 slug: javascript-sdk-v9
-id: cm70d07zn0003mkcpilcw1e4t
 summary: The Sentry JavaScript SDK just had the most boring major release ever.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/iQG9jno-1223-DTSD-439-debug-hub-javascript-hero.jpg
 categories:

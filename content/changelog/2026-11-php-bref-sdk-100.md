@@ -1,7 +1,6 @@
 ---
 title: "Bref SDK 1.0.0: PHP on AWS Lambda"
 slug: php-bref-sdk-100-aws-lambda
-id: kc8uzz07groh6mlzk7peq5x7
 summary: The new Sentry integration for Bref reports AWS Lambda timeouts, event handler failures, cold starts, and AWS SDK calls in PHP applications.
 categories:
   - SDK

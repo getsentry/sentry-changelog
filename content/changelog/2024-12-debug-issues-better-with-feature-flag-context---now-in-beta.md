@@ -1,7 +1,6 @@
 ---
 title: Debug Issues Better with Feature Flag Context - Now in Beta
 slug: debug-issues-better-with-feature-flag-context---now-in-beta
-id: cm4ioa0290004he5p9b393e8j
 summary: "We've added feature flag context to issue details, providing deeper insight into the state of your application prior to an error. It can help you understand if a feature flag change is correlated with a new issue, as well as help you reproduce your users' application state at the time of an error. \r\n\r\n\r\nFeature flag insights on your error events can help you understand if a feature flag change is correlated with a new issue as well as help you reproduce your users' application state at the time of an error. \r\n\r\n"
 published: true
 date: '2024-12-12T21:42:56.348Z'

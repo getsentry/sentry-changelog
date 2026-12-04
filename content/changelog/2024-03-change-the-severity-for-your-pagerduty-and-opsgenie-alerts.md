@@ -1,7 +1,6 @@
 ---
 title: Change the severity for your Pagerduty and Opsgenie alerts
 slug: change-the-severity-for-your-pagerduty-and-opsgenie-alerts
-id: clu055ve90001f8ztgihxfp9n
 summary: Choose the severity or priority with which you alerts should be sent to Pagerduty or Opsgenie
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/FmCBx6s-alertImprove-hero.jpg
 categories:

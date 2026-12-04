@@ -1,7 +1,6 @@
 ---
 title: User Feedback Widget Screenshots
 slug: user-feedback-widget-screenshots
-id: clx1esn0j000212isd9x9wsxc
 summary: 'End-users can send screenshots as part of their feedback to provide more context, so you can get to the root of the problem faster. '
 categories:
   - JAVASCRIPT

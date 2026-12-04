@@ -1,7 +1,6 @@
 ---
 title: Sentry's new Navigation and Issue Views — Generally Available
 slug: new-nav-issue-views-ga
-id: cmbfj57r70001xr6itupw85gt
 summary: 'Sentry''s new redesigned navigation and Issue Views are now generally available for users to opt in to. '
 categories:
   - FRONTEND

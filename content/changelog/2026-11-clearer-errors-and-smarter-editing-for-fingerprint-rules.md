@@ -1,7 +1,6 @@
 ---
 title: Clearer Errors and Smarter Editing for Fingerprint Rules
 slug: clearer-errors-and-smarter-editing-for-fingerprint-rules
-id: e2l3myryiocnusbauls1d1gq
 summary: Fingerprint rules let you override how Sentry groups errors into issues.  We shipped a few fixes that make rules easier to write and debug, whether you write them yourself or ask Seer Agent to.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/image%20%2814%29-zNVPJ9aJOTix7esml5P4GctjDwIer9.png
 categories:

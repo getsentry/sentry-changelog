@@ -1,7 +1,6 @@
 ---
 title: Metrics is now in beta
 slug: metrics-is-now-in-beta
-id: cltwzi37w000dusgcfsgjuh8m
 summary: Create custom metrics to track and visualize the data points you care about over time, like processing time, checkout conversion rate, or user signups, and pinpoint and solve issues faster by using correlated traces.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/_FFj0sM-illustration-metrics.png
 categories:

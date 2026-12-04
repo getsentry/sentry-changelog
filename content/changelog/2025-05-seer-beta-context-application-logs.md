@@ -1,7 +1,6 @@
 ---
 title: Seer (beta) context now includes application logs
 slug: seer-beta-context-application-logs
-id: cmb7233u20004zfugedpfqfjy
 summary: Seer, Sentry's AI debugger, now references application logs too in its context, helping it find root causes more accurately
 categories:
   - AI/ML

@@ -1,7 +1,6 @@
 ---
 title: Improved Remix SDK Support
 slug: improved-remix-sdk-support
-id: clxlu0e390002jwpf1x0l6y4b
 summary: "With the 8.10.0 release of our Remix SDK includes improvements to our tracing experience, and resolved a number of old issues.\r\n\r\nYou can now simplify your remix instrumentation by opting-in like this:\r\n\r\n```\r\nconst Sentry = require('@sentry/remix');\r\n\r\nSentry.init({\r\n  dsn: YOUR_DSN\r\n  // opt-in to new auto instrumentation\r\n  autoInstrumentRemix: true,\r\n});\r\n```\r\n\r\nWith this setup, you do not need to add e.g. ```wrapExpressCreateRequestHandler``` anymore. Additionally, the quality of the\r\ncaptured data improves. The old way to use ```@sentry/remix``` continues to work, but it is encouraged to use the new setup.\r\n"
 categories:
   - JAVASCRIPT

@@ -1,7 +1,6 @@
 ---
 title: Top Selectors with Rage and Dead Clicks in Session Replay
 slug: 2023-10-25-top-selectors-with-rage-and-dead-clicks-in-session-replay
-id: clsa4osqn00181tnvwcqd7ymt
 summary: Now you can easily find actionable replays at the top of the Session Replay page. At first glance, you can see which selectors are most problematic and...
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/top-selectors-with-rage-and-dead-clicks-in-session-replay.png
 categories:

@@ -1,7 +1,6 @@
 ---
 title: Send Logs using the Kotlin Multiplatform SDK
 slug: send-logs-using-the-kotlin-multiplatform-sdk
-id: cmlh4zjij00035owbl77b2s6f
 summary: Send logs using the Kotlin Multiplatform SDK
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/tnlzDaE-Log_Skateboard_FullSize.jpeg
 categories:

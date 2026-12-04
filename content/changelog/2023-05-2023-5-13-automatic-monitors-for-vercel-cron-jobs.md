@@ -1,7 +1,6 @@
 ---
 title: Automatic monitors for Vercel Cron Jobs
 slug: 2023-5-13-automatic-monitors-for-vercel-cron-jobs
-id: clsa4pnuq006q1tnvccqm97li
 summary: Vercel released support for Cron Jobs , and since we also have support for Cron Job Monitoring (Beta) for Node.js, we wanted to make the set up process even...
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/automatic-monitors-for-vercel-cron-jobs.jpg
 categories:

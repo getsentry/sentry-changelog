@@ -1,7 +1,6 @@
 ---
 title: View Distributions of Feature Flag evaluations inside Issue Details
 slug: view-distributions-of-feature-flag-evaluations-inside-issue-details
-id: cm9a8zszn00041442mc80zvh2
 summary: We've created a view to show the distribution of Feature Flag values within an Issue. This feature is accessible from the tag drawer in the new issue details UI ("View all tags and feature flags" button).
 categories:
   - ISSUES

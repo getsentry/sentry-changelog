@@ -1,7 +1,6 @@
 ---
 title: Send Vercel Logs and Traces Automatically to Sentry
 slug: send-vercel-logs-and-traces-automatically-to-sentry
-id: cmirqlooj0002ulhw34mz55qp
 summary: You can now forward logs/traces from Vercel automatically via the Vercel Marketplace Integration
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/WPC_XsA-hero-vercel.webp
 categories:

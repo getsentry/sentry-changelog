@@ -1,7 +1,6 @@
 ---
 title: Monitors & Alerts — Now Generally Available
 slug: monitors--alerts--now-generally-available
-id: cmouppbhu0001rj4lble9xv8u
 summary: 'We’ve updated how you build alerts - separated now into Monitors and Alerts - to give you more control over what you track and how your team gets notified. '
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/rpr_V5o-Everything_Nothing_Blog.jpeg
 categories:

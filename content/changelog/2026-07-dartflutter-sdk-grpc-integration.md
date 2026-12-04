@@ -1,7 +1,6 @@
 ---
 title: 'Dart/Flutter SDK: gRPC Integration'
 slug: dartflutter-sdk-grpc-integration
-id: hc7jr5qb9z6fp36mj05at90x
 summary: "The new `sentry_grpc` package instruments outgoing gRPC calls in Dart and Flutter apps with tracing, breadcrumbs, and distributed tracing headers, and can capture failed calls as errors.\r\n"
 categories:
   - MOBILE

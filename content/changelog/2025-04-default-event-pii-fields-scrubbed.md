@@ -1,7 +1,6 @@
 ---
 title: Update to Default Event PII Fields for Data Scrubbing
 slug: default-event-pii-fields-scrubbed
-id: cma40qihg0001oxzjjansrbaz
 summary: "We've updated Sentry Docs to better reflect the Event fields we apply data scrubbing by default when using our Require Using Default Scrubbers feature.\r\n"
 categories:
   - REPLAY

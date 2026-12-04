@@ -1,7 +1,6 @@
 ---
 title: React Component Names is Now Available
 slug: react-component-names-is-now-available
-id: clv732u320004umnsgjtu6uc9
 summary: If you're using React and having a hard time deciphering CSS selectors, use our new component name plugin.
 categories:
   - JAVASCRIPT

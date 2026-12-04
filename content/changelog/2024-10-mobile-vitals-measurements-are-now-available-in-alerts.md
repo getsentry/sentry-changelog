@@ -1,7 +1,6 @@
 ---
 title: Mobile Vitals measurements are now available in alerts
 slug: mobile-vitals-measurements-are-now-available-in-alerts
-id: cm2w10cij0002tzbqgaczf5bq
 summary: You can now set up a Custom Measurement alerting rule using the Mobile Vitals metrics App Start Cold, App Start Warm, TTID, and TTFD.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/lGnOUfg-Screenshot%202024-10-30%20at%2011.17.06%E2%80%AFAM.png
 categories:

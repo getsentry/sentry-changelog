@@ -1,7 +1,6 @@
 ---
 title: Alpha release of Sentry's Astro SDK with 7.74.0
 slug: 2023-10-13-alpha-release-of-sentry-s-astro-sdk-with-7-74-0
-id: clsa4oonn000k1tnvwn7v4w7s
 summary: 'We just released version 7.74.0 of the JavaScript SDKs. This is a pretty significant update with 25+ changes, including:'
 categories:
   - JAVASCRIPT

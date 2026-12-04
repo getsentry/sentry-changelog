@@ -1,7 +1,6 @@
 ---
 title: User Click Search for Session Replay
 slug: 2023-4-27-user-click-search-for-session-replay
-id: clsa4pktb00681tnvtgkrq88c
 summary: User click search allows you to search for replays by DOM element, or in other words, where users have clicked to interact with specific parts of your web...
 categories:
   - REPLAY

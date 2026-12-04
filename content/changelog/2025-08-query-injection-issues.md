@@ -1,7 +1,6 @@
 ---
 title: Query Injection Issues
 slug: query-injection-issues
-id: cme3azngk00016perhglr5pyl
 summary: 'Sentry looks for potential query injection vulnerabilities in your database queries  '
 categories:
   - ISSUES

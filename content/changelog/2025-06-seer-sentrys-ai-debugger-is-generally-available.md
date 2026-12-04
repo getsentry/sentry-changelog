@@ -1,7 +1,6 @@
 ---
 title: Seer, Sentry’s AI Debugger, is Generally Available
 slug: seer-sentrys-ai-debugger-is-generally-available
-id: cmbzt5qzm0004nmbfw10typc1
 summary: Seer helps you troubleshoot (with 94.5% accuracy) and fix errors and performance issues in your apps using all of the context available to Sentry
 categories:
   - AI/ML

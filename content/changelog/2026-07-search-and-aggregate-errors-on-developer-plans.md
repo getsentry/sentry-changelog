@@ -1,7 +1,6 @@
 ---
 title: Search and Aggregate Errors on Developer Plans
 slug: search-and-aggregate-errors-on-developer-plans
-id: y9yguigkp2eyvycrkszqvm2x
 summary: "Explore → Errors is now available on Developer plans, making error search available alongside the rest of Sentry's telemetry.\r\n"
 categories:
   - ERROR MONITORING

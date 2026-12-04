@@ -1,7 +1,6 @@
 ---
 title: 'Uptime Monitors: Expanded Alert Configuration'
 slug: uptime-monitors-expanded-alert-configuration
-id: cmmto0c050001nzpqobbmcobg
 summary: "Uptime monitors now support custom configuration, so you can define what a successful check actually looks like. \r\n"
 categories:
   - UPTIME

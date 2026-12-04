@@ -1,7 +1,6 @@
 ---
 title: 'JavaScript SDK 11.1.0: TypeSafe Jev tracing'
 slug: javascript-sdk-1110-typesafe-jev-tracing
-id: iwwg9blwvhf2jqpohyubzk19
 summary: The JavaScript SDKs now trace TypeSafe Jev calls.
 categories:
   - AI

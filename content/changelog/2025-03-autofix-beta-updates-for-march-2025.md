@@ -1,7 +1,6 @@
 ---
 title: Autofix (Beta) updates for mid-March 2025
 slug: autofix-beta-updates-for-march-2025
-id: cm8dcc6c700038tjmb6vnalcb
 summary: Automatic Autofix runs (limited preview), use Autofix without GitHub integration, updated models, and more fixes and improvements.
 categories:
   - AI/ML

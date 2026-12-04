@@ -1,7 +1,6 @@
 ---
 title: Profiling CPU and Memory Usage for Mobile (iOS/Android)
 slug: 2023-9-25-profiling-cpu-and-memory-usage-for-mobile-ios-android
-id: clsa4qr3e00e41tnvksetkfdz
 summary: For mobile developers, the Sentry Profiling tool now captures and displays CPU and Memory usage for your iOS or Android applications. Tracking CPU and Memory...
 categories:
   - ANDROID

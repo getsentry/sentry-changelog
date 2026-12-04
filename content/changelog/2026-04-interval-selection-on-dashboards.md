@@ -1,7 +1,6 @@
 ---
 title: Interval Selection on Dashboards
 slug: interval-selection-on-dashboards
-id: cmo0blkw30001cj7w0ahv48om
 summary: You can now change the intervals used for how time series data is bucketed on dashboards.
 categories:
   - DASHBOARDS

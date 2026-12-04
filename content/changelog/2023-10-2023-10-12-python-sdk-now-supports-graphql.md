@@ -1,7 +1,6 @@
 ---
 title: Python SDK now supports GraphQL
 slug: 2023-10-12-python-sdk-now-supports-graphql
-id: clsa4om3s00041tnvmqkmsjdy
 summary: Sentry Python SDK 1.32.0 added GraphQL support for Graphene, Strawberry, Ariadne and GQL.
 categories:
   - ERROR MONITORING

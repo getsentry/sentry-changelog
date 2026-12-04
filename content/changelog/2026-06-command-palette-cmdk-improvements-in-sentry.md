@@ -1,7 +1,6 @@
 ---
 title: Command Palette (Cmd+K) improvements in Sentry
 slug: command-palette-cmdk-improvements-in-sentry
-id: cmpzvzbxw00011149x5gyigvi
 summary: 'The Command Palette (Cmd+K) got an upgrade: bulk-resolve issues, run any issue action without the toolbar, look up DSNs both directions, hand work to Seer, and search fast even with a lot of projects.'
 published: true
 date: '2026-06-04T19:26:58.062Z'

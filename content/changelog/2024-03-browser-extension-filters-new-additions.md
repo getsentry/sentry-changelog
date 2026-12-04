@@ -1,7 +1,6 @@
 ---
 title: Browser Extension Filters - New Additions
 slug: browser-extension-filters-new-additions
-id: cltri2fft00025xrfmtwms7eu
 summary: We've added three more browser extension filters. Noisy Google translations on iOS, adblock noise, and another for filtering noise from crypto wallet extensions.
 categories:
   - FRONTEND

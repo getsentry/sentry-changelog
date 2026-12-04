@@ -1,7 +1,6 @@
 ---
 title: Trace Waterfall View Improvements
 slug: trace-waterfall-view-improvements
-id: cmcdm5nxr0002ozguv6ovzcty
 summary: Trace waterfall will now show standalone INP spans, a streamlined list of attributes attached to spans and also Logs that are linked to a particular span
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/0vm7Bf8-0824_DTSD-961-tracing-crime-board-hero__1___1_.webp
 published: true

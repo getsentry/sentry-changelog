@@ -1,7 +1,6 @@
 ---
 title: "Bedrock tracing in the Python and JavaScript SDKs"
 slug: bedrock-tracing-python-javascript
-id: q7v5hjjc6urwabnr6tclror1
 summary: The Python and JavaScript SDKs now trace Amazon Bedrock calls, with model, token usage, prompts and responses.
 categories:
   - SDK

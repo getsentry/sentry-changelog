@@ -1,7 +1,6 @@
 ---
 title: LLM Monitoring  (Beta)
 slug: llm-monitoring
-id: clxaq2qoc0002hku288kcx9m2
 summary: Sentry now integrates with OpenAI, Anthropic, LangChain, Cohere, and HuggingFace to help you monitor your LLM pipelines.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/DafhTSI-llm-monitoring-ss.png
 categories:

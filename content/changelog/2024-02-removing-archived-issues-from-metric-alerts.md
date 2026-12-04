@@ -1,7 +1,6 @@
 ---
 title: Removing Archived Issues from Metric Alerts
 slug: removing-archived-issues-from-metric-alerts
-id: clt2ww72z00041t7a8vi8els6
 summary: You can now use `is:unresolved` directly in metric alerts which automatically excludes events from archived or resolved issues..
 categories:
   - BUSINESS

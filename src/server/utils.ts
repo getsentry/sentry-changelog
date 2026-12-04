@@ -3,8 +3,8 @@
 import type { ChangelogSummary } from "@/lib/changelog-feed";
 import {
   entryId,
-  loadCategoryIds,
   loadChangelogFiles,
+  loadLegacyIds,
   resolveDate,
   validateEntries,
 } from "../../scripts/changelog/lib.mjs";
@@ -28,7 +28,6 @@ export type Changelog = {
 type ChangelogFile = {
   slug: string;
   frontmatter: {
-    id?: string;
     title: string;
     summary?: string;
     image?: string;
@@ -47,16 +46,16 @@ type ChangelogFile = {
  */
 async function loadEntries(): Promise<Changelog[]> {
   const files = await loadChangelogFiles();
-  const errors = validateEntries(files);
+  const legacyIds = await loadLegacyIds();
+  const errors = validateEntries(files, legacyIds);
   if (errors.length > 0) {
     throw new Error(`Invalid changelog files:\n${errors.join("\n")}`);
   }
-  const categoryIds: Record<string, string> = await loadCategoryIds();
 
   return (files as ChangelogFile[])
     .filter(({ frontmatter }) => frontmatter.deleted !== true)
     .map(({ slug, frontmatter, content }) => ({
-      id: entryId(slug, frontmatter),
+      id: entryId(slug, legacyIds),
       title: frontmatter.title,
       slug,
       summary: frontmatter.summary ?? null,
@@ -67,7 +66,7 @@ async function loadEntries(): Promise<Changelog[]> {
       platform: frontmatter.platform ?? [],
       broadcastCategory: frontmatter.broadcastCategory ?? null,
       categories: [...new Set(frontmatter.categories ?? [])].map((name) => ({
-        id: categoryIds[name] ?? name,
+        id: legacyIds.categories[name] ?? name,
         name,
         deleted: false,
       })),

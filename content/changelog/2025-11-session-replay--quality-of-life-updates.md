@@ -1,7 +1,6 @@
 ---
 title: Session Replay – Quality of life updates
 slug: session-replay--quality-of-life-updates
-id: cmgz7twsq0001ogxhk66550di
 summary: We’ve made a few changes to make replays easier to use and share.
 categories:
   - REPLAY

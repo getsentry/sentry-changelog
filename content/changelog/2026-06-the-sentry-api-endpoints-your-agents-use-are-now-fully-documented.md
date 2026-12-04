@@ -1,7 +1,6 @@
 ---
 title: The Sentry API endpoints your agents use are now fully documented
 slug: the-sentry-api-endpoints-your-agents-use-are-now-fully-documented
-id: eg1zuwmmeo96773kd7xtpsox
 summary: "We've added 10 newly documented endpoints and cleaned up the ones developers and agents reach for most (tracing, profiling, and attachments), making building automated, self-healing workflows with Sentry more straightforward.\r\n"
 categories:
   - AI/ML

@@ -1,7 +1,6 @@
 ---
 title: Dashboard Quality-of-Life Improvements
 slug: dashboard-quality-of-life-improvements
-id: jhbqi3bhnrqjrstsuch3rffx
 summary: Several quality-of-life improvements to make dashboards easier to discover and navigate.
 categories:
   - DASHBOARDS

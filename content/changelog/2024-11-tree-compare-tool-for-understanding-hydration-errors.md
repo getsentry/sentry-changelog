@@ -1,7 +1,6 @@
 ---
 title: Tree Compare tool for understanding Hydration Errors
 slug: tree-compare-tool-for-understanding-hydration-errors
-id: cm3rw61xd000214fstt2s2zp4
 summary: The tree compare tool helps diagnose hydration errors in React by identifying and time stamping DOM mutations, with detailed context for debugging.
 categories:
   - JAVASCRIPT

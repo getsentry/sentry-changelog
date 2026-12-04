@@ -1,7 +1,6 @@
 ---
 title: AI-Powered User Feedback Summary and Categories in Open Beta
 slug: ai-powered-user-feedback-summary-and-categories-in-open-beta
-id: cmgr4qoms0003dsjtuuwqxgzd
 summary: "With the new AI-generated Feedback Summary, you’ll see a concise overview of your feedback trends, highlighting 2–3 recurring themes so you can quickly understand what users are saying, without reading every comment.\r\n"
 categories:
   - AI/ML

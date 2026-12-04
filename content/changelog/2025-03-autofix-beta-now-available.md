@@ -1,7 +1,6 @@
 ---
 title: Autofix (Beta) now available to Sentry users on paid plans
 slug: autofix-beta-now-available
-id: cm7tcs0uu0003hcjfkxg4i3fs
 summary: "Autofix helps developers solve issues faster by identifying the root cause of an error, generating a potential fix and tests, and opening a pull request. \r\n"
 categories:
   - AI/ML

@@ -1,7 +1,6 @@
 ---
 title: "Go SDK 1.0.0-alpha.1: Redesigned API"
 slug: go-sdk-v1-alpha
-id: gu54zskw3qg0jayd3xpb4kjs
 summary: Sentry Go SDK v1 redesigns the API around Go's context, removing hubs. Try the alpha and share feedback before the stable release.
 categories:
   - SDK

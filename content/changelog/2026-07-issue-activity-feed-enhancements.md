@@ -1,7 +1,6 @@
 ---
 title: Issue Activity Feed Enhancements
 slug: issue-activity-feed-enhancements
-id: lvn0vjys8zv6qyrlu7v1y1jb
 summary: 'Your issue activity feed and external links now give you real-time status updates, including linked PRs, so you can quickly see the status of an issue and who’s working on it. '
 categories:
   - ISSUES

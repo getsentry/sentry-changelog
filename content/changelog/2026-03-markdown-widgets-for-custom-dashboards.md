@@ -1,7 +1,6 @@
 ---
 title: Markdown Widgets for Custom Dashboards
 slug: markdown-widgets-for-custom-dashboards
-id: cmndjweu50001g2jotm4iwti8
 summary: You can now add rich text markdown widgets to your custom dashboard.
 categories:
   - DASHBOARDS

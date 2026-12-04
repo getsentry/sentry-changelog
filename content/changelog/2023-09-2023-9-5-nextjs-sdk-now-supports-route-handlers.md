@@ -1,7 +1,6 @@
 ---
 title: NextJS SDK now supports route handlers
 slug: 2023-9-5-nextjs-sdk-now-supports-route-handlers
-id: clsa4qv9h00ey1tnv88zt2574
 summary: The JS SDK team is happy to announce the release of the latest version of our JavaScript SDK 7.67.0 Including support for NextJS route handlers ! See the...
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/nextjs-sdk-now-supports-route-handlers.png
 categories:

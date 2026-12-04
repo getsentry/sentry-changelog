@@ -1,7 +1,6 @@
 ---
 title: Codecov in Sentry has been removed
 slug: codecov-in-sentry-has-been-removed
-id: cmppxqm7z000112akpwod8a6x
 summary: 'You will no longer see Codecov data in Sentry. '
 categories:
   - CODE COVERAGE

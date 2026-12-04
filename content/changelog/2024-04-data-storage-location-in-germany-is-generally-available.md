@@ -1,7 +1,6 @@
 ---
 title: Data Storage Location in Germany is Generally Available
 slug: data-storage-location-in-germany-is-generally-available
-id: clv1u0ft80001q95a1x177a91
 summary: Our data storage location in Germany is now generally available (GA) bringing EU data residency capabilities to all Sentry organizations.
 categories:
   - DATA RESIDENCY

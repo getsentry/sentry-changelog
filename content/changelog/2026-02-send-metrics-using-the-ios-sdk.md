@@ -1,7 +1,6 @@
 ---
 title: Send Metrics using the iOS SDK
 slug: send-metrics-using-the-ios-sdk
-id: cml5pvomt0001zpjr5nqx99l5
 summary: Send metrics using the iOS SDK
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/x6XwNwc-Metrics.jpg.webp
 published: true

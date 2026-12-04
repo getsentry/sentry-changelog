@@ -1,7 +1,6 @@
 ---
 title: Enrich Network Data in Session Replay with Request/Response Bodies
 slug: 2023-5-11-enrich-network-data-in-session-replay-with-request-response-bodies
-id: clsa4pm5m006g1tnvwrcawklm
 summary: View request/response bodies and API headers, for the URLs you care about in Session Replay . Identify the root cause of arcane errors, while mirroring the...
 categories:
   - REPLAY

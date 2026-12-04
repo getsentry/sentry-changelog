@@ -1,7 +1,6 @@
 ---
 title: Dashboards Now Support Equations for Application Metrics
 slug: dashboards-now-support-equations-for-application-metrics
-id: f4r8detvq9dvj76im9rqdfov
 summary: 'You can now add visualizations to Custom Dashboards based on Application Metrics equations. '
 categories:
   - DASHBOARDS

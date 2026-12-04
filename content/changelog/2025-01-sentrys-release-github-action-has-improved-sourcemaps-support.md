@@ -1,7 +1,6 @@
 ---
 title: Sentry's Release GitHub Action has improved Sourcemaps Support
 slug: sentrys-release-github-action-has-improved-sourcemaps-support
-id: cm5xy1yk500045uxb48u9puec
 summary: Sentry's Release GitHub Action has improved sourcemaps Support to ensure stacktraces of issues can be properly un-minified.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/mV987xk-Continuous_Profiling.jpg
 published: true

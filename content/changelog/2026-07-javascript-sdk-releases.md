@@ -1,7 +1,6 @@
 ---
 title: JavaScript SDK Releases — July 2026
 slug: 2026-07-javascript-sdk-releases
-id: n731yz7om3cyf47xewqtdck9
 summary: SvelteKit 3 support, Cloudflare nodejs_compat entrypoint, minimal OTel tracer by default, and richer URL attributes on routing spans.
 categories:
   - SDK

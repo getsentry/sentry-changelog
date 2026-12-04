@@ -1,7 +1,6 @@
 ---
 title: The New Trace View is Generally Available
 slug: the-new-trace-view-is-generally-available
-id: clvnysygq0001nglmuap7293f
 summary: 'The trace view now allows more efficient debugging of performance problems by displaying events as a part of the trace they belong to, at all times. '
 categories:
   - PERFORMANCE

@@ -1,7 +1,6 @@
 ---
 title: Unsupported Web Vitals measurements are now omitted in score calculation
 slug: missing-vitals-now-handled
-id: cm5o9x2820002jvhksxhcsw5d
 summary: Web Vitals Performance Scores now omit unsupported measurements.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/ZtL7EXk-firefox-improved-vitals.png
 categories:

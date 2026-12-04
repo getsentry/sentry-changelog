@@ -1,7 +1,6 @@
 ---
 title: Ruby and Java SDKs Overhead Management
 slug: 2024-1-25-ruby-and-java-sdks-overhead-management
-id: clsa4qz5s00fq1tnvgl1hv2k5
 summary: We are excited to announce the continued rollout of backpressure management to more Sentry SDKs. Now available on Python > v1.30.0 , Java >v7.1.0 , and Ruby...
 categories:
   - SDKS

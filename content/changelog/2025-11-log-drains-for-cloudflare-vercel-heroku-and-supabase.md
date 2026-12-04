@@ -1,7 +1,6 @@
 ---
 title: Log Drains for Cloudflare, Vercel, Heroku, and Supabase
 slug: log-drains-for-cloudflare-vercel-heroku-and-supabase
-id: cmhtohyik00019yehf9b3oj53
 summary: You can now forward logs from platforms like Cloudflare, Vercel, Heroku, and Supabase to Sentry
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/Z_ZInVw-0525-blog-new-logs.jpg
 categories:

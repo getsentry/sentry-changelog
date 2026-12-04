@@ -31,8 +31,6 @@ const LEGACY_SLUGS = new Set([
   "turso--sentry-trace-slow-queries-and-capture-sqlite-errors",
   "version-201---the-update-no-one-asked-for",
 ]);
-// Sentry stores the id as Broadcast.upstream_id, a VarChar(32).
-const ID_RE = /^[A-Za-z0-9_-]{1,32}$/;
 const FRONTMATTER_RE = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/;
 
 /**
@@ -94,26 +92,26 @@ export async function loadChangelogFiles(dir = CONTENT_DIR) {
 }
 
 /**
- * The entry's public id. getsentry matches "What's New" broadcasts by this id,
- * so it must not change once the entry is live. Entries from the old database
- * keep its id in frontmatter. Newer entries derive it from the slug.
+ * Ids from the old database: { changelogs: slug -> id, categories: name -> id }.
+ * getsentry matches "What's New" broadcasts by the entry id, so these must not
+ * change.
  */
-export function entryId(slug, frontmatter) {
-  return (
-    frontmatter.id ??
-    createHash("sha256").update(slug).digest("hex").slice(0, 24)
-  );
+export async function loadLegacyIds(dir = CONTENT_DIR) {
+  return JSON.parse(await readFile(path.join(dir, "legacy-ids.json"), "utf8"));
 }
 
-/** Category name to id. Names without an id use the name as id. */
-export async function loadCategoryIds(dir = CONTENT_DIR) {
-  return JSON.parse(await readFile(path.join(dir, "categories.json"), "utf8"));
+/** The entry's public id: its old database id, or a hash of its slug. */
+export function entryId(slug, legacyIds) {
+  return (
+    legacyIds.changelogs[slug] ??
+    createHash("sha256").update(slug).digest("hex").slice(0, 24)
+  );
 }
 
 /**
  * Validate parsed entries. Returns an array of error strings (empty == valid).
  */
-export function validateEntries(entries) {
+export function validateEntries(entries, legacyIds) {
   const errors = [];
   const seenSlugs = new Map();
   const seenIds = new Map();
@@ -155,10 +153,8 @@ export function validateEntries(entries) {
       }
     }
 
-    if (frontmatter.id !== undefined && !ID_RE.test(String(frontmatter.id))) {
-      errors.push(`${prefix} "id" must be 1 to 32 letters, digits, "-" or "_"`);
-    } else if (typeof slug === "string") {
-      const id = entryId(slug, frontmatter);
+    if (typeof slug === "string") {
+      const id = entryId(slug, legacyIds);
       if (seenIds.has(id)) {
         errors.push(
           `${prefix} duplicate id "${id}" (also used in ${seenIds.get(id)})`,
@@ -253,6 +249,14 @@ export function validateEntries(entries) {
 
     if (!frontmatter.deleted && content.trim() === "") {
       errors.push(`${prefix} body content is empty`);
+    }
+  }
+
+  for (const slug of Object.keys(legacyIds.changelogs)) {
+    if (!seenSlugs.has(slug)) {
+      errors.push(
+        `legacy-ids.json: no entry has the slug "${slug}". If you renamed it, rename the key too, so the entry keeps its id.`,
+      );
     }
   }
 

@@ -1,7 +1,6 @@
 ---
 title: Autofix Browser Notifications
 slug: autofix-browser-notifications
-id: h4htp5mmh4j1brqak6738nge
 summary: Get a notification when manually triggered Autofix steps are completed.
 categories:
   - AUTOFIX

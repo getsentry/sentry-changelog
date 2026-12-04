@@ -1,7 +1,6 @@
 ---
 title: Nav3 Support on the Android SDK
 slug: nav3-support-on-the-android-sdk
-id: deci6fb2lk9thtkxwavlariu
 summary: "The Android SDK can now instrument Nav3 back stacks to capture navigation transactions, breadcrumbs, screen names, and more.\r\n"
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/sentry-navigation-3-wbCltfbWNlyAevNfSXKwe3yyskSKzF.jpeg
 categories:

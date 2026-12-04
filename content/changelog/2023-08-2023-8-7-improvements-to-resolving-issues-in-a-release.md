@@ -1,7 +1,6 @@
 ---
 title: Improvements to Resolving Issues in a Release
 slug: 2023-8-7-improvements-to-resolving-issues-in-a-release
-id: clsa4qmtw00d81tnv8rzqhpez
 summary: 'We''ve shipped a few quality of life updates to resolving issues in a release:'
 categories:
   - ISSUES

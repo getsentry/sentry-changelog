@@ -1,7 +1,6 @@
 ---
 title: Initial support for tracing for Monitor check-ins
 slug: 2023-6-30-initial-support-for-tracing-for-monitor-check-ins
-id: clsa4q3rk009u1tnvjuqzygdr
 summary: Crons now features initial support for adding tracing to check-ins. This will allow you to directly link issues that were created during the run of a...
 categories:
   - CRONS

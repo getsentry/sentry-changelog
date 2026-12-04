@@ -1,7 +1,6 @@
 ---
 title: Introducing Trace-Related Issues
 slug: introducing-trace-related-issues
-id: clzre0lh50001za6yrfko78qj
 summary: A trace-related issue enables you to discover another issue within the same trace. Seeing that another issue occurred close to your error provides helpful debugging context so you can find a fix sooner.
 categories:
   - ISSUES

@@ -1,7 +1,6 @@
 ---
 title: Sentry PHP SDK 4.0 is live
 slug: 2023-11-7-sentry-php-sdk-4-0-is-live
-id: clsa4p53e003c1tnvhyq9zt0i
 summary: 'We are thrilled to announce the release of a new major version of our PHP SDK 4.0.0! Some new features available with this ship: For self-hosted users pay...'
 categories:
   - PHP

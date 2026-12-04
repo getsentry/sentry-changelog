@@ -1,7 +1,6 @@
 ---
 title: Rage Click Issues - General Availability Release
 slug: rage-click-issues
-id: cltq63uwq00029dxk049spdw9
 summary: Are users smashing buttons on your site expecting something to happen? Now you can get alerted to rage clicks within Sentry to take action on them as soon as they occur. With [rage click issues](https://docs.sentry.io/product/issues/issue-details/replay-issues/), you can get all the handy workflow components that come with Sentry issues to triage your rage clicks (i.e., resolve, assign, archive, etc.) as well as the debugging context needed to resolve them.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/VWacXdk-replay.jpg
 categories:

@@ -1,7 +1,6 @@
 ---
 title: Insights Overview Page for Next.js Now Available (Early Adopter)
 slug: insights-overview-page-for-nextjs-now-available-early-adopter
-id: cmawjy9tw00021179d2p6vhej
 summary: Get full-stack insights for Next.js projects and use the tree view to discover slow server-side-rendered components.
 categories:
   - EARLY ACCESS

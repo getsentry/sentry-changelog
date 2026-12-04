@@ -1,7 +1,6 @@
 ---
 title: Organization-level Data Forwarding is now available
 slug: organization-level-data-forwarding-is-now-available
-id: cmiyrkyp30001kzba917r1vep
 summary: We've renewed first-party support for data forwarding and migrated users onto organization-level configuration. You can now forward your errors across projects to Splunk, Segment and Amazon SQS with a single settings change.
 categories:
   - BUSINESS

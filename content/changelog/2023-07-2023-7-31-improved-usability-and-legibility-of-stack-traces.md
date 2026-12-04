@@ -1,7 +1,6 @@
 ---
 title: Improved Usability and Legibility of Stack Traces
 slug: 2023-7-31-improved-usability-and-legibility-of-stack-traces
-id: clsa4qc4700ba1tnvsx4k5yl0
 summary: We’ve heard your feedback on making stack traces easier to use. So, we’re shipping a set of changes to enhance the debugging experience, and make it easier...
 categories:
   - ISSUES

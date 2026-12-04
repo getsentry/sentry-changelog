@@ -1,7 +1,6 @@
 ---
 title: Performance Issues Enhanced with New Trace View
 slug: performance-issues-enhanced-with-new-trace-view
-id: cm8ormhv3000144v6e028sxyn
 summary: Performance issues have been upgraded with our new trace view.
 categories:
   - ISSUES

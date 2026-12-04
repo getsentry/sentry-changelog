@@ -1,7 +1,6 @@
 ---
 title: Sentry's Perforce Integration is now Generally Available
 slug: perforce-integration-ga
-id: cmolxnmgm0001xlhpn9udul7u
 summary: Sentry now connects natively to Perforce P4, bringing stack trace linking, suspect commits, on-demand source context, and P4 Code Review to teams using Perforce.
 categories:
   - INTEGRATIONS

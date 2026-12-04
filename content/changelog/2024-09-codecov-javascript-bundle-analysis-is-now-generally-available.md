@@ -1,7 +1,6 @@
 ---
 title: Codecov JavaScript Bundle Analysis is now generally available
 slug: codecov-javascript-bundle-analysis-is-now-generally-available
-id: cm11d4vc20002d3dw9jx2sc57
 summary: See JavaScript bundle size and change in your pull request
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/-tTjeZ4-bundle-size-matters-hero.jpg
 categories:

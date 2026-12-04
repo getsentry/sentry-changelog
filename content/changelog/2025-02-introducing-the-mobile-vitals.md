@@ -1,7 +1,6 @@
 ---
 title: Introducing the Mobile Vitals
 slug: introducing-the-mobile-vitals
-id: cm6qmy7r70002re2l6czevag3
 summary: We've introduced an opinionated Mobile Vitals landing page, summarizing your mobile metrics.
 categories:
   - MOBILE

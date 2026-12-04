@@ -1,7 +1,6 @@
 ---
 title: JavaScript SDK v11
 slug: javascript-sdk-v11
-id: yzs06tuwp9f52csjsv3ser55
 summary: Version 11 of the Sentry JavaScript SDK is out, with better OpenTelemetry compatibility and more complete instrumentation for Cloudflare, Bun and Deno. Spans are now streamed by default and `sendDefaultPii` is replaced by more granular data collection options.
 categories:
   - SDK

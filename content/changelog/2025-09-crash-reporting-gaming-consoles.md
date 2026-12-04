@@ -1,7 +1,6 @@
 ---
 title: Crash reporting for gaming consoles is now Generally Available
 slug: crash-reporting-gaming-consoles
-id: cmfbkninp0001zwauhqu2mthc
 summary: Crash reporting is now generally available for Xbox, PlayStation, and Nintendo Switch
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/NLExcnU-Console_Support.jpg
 categories:

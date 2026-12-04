@@ -1,7 +1,6 @@
 ---
 title: Upgrades to Table Widget in Dashboards (Early Adopter)
 slug: upgrades-to-table-widget-in-dashboards-early-adopter
-id: cmdj2n4sp00016v5phhytotby
 summary: We’ve rolled out an early adopter upgrade for table widgets in dashboards to improve the overall consistency and user experience.
 categories:
   - DASHBOARDS

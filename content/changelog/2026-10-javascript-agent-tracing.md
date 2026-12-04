@@ -1,7 +1,6 @@
 ---
 title: Agent Tracing improvements for JavaScript SDKs
 slug: javascript-agent-tracing-improvements
-id: j6en8f66xjip44xof3cbq8lu
 summary: The JavaScript SDKs now trace more AI frameworks, providers, and classifiers across Node.js, Bun, Cloudflare, and Deno, with more consistent data in traces.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/261002_agent-tracing-hero-fR1098URH292aitJrn8zoEiFwsP5SY.jpeg
 categories:

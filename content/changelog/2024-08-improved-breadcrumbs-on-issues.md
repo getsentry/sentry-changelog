@@ -1,7 +1,6 @@
 ---
 title: Improved Breadcrumbs on Issues
 slug: improved-breadcrumbs-on-issues
-id: clyhra3ds0002w5aon7lplt4a
 summary: The breadcrumbs section of the issue details page has a new look! You'll have an easier time searching/filtering/sorting your crumbs in the full-page slide out view!
 categories:
   - ISSUES

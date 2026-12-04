@@ -1,7 +1,6 @@
 ---
 title: The Sentry Solid SDK is live
 slug: official-sentry-solid-sdk-live
-id: clxlyid9k0001id3xaxl6qazq
 summary: "We are happy to announce that the Sentry Solid SDK is now live.\r\n"
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/p0ywT-A-solidjs.png
 categories:

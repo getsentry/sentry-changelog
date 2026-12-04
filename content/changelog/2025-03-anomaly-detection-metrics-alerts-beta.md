@@ -1,7 +1,6 @@
 ---
 title: Anomaly detection simplifies alert configuration–now in beta
 slug: anomaly-detection-metrics-alerts-beta
-id: cm8ow3au4000112oukldq7s0h
 summary: Anomaly alerts make metrics-based alerts easier to create and more flexible, by automatically detecting thresholds and adjusting them based on seasonality. They are now available in open beta.
 categories:
   - Alerts

@@ -1,7 +1,6 @@
 ---
 title: Mobile Replay is Now in Open Beta
 slug: mobile-replay-is-now-in-open-beta
-id: clyroxduw0005t70fixkdaoe9
 summary: We’re excited to finally announce that Session Replay is now available for mobile applications in open beta for React Native, iOS and Android. Session Replay lets developers see a visual reproduction of user engagement with their app, so you can understand when, where, and how an error is impacting your app without having to repro it yourself or talk to a customer.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/9P6SzBc-replay.jpg
 categories:

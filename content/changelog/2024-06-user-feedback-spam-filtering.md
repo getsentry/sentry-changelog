@@ -1,7 +1,6 @@
 ---
 title: User Feedback Spam Filtering
 slug: user-feedback-spam-filtering
-id: clwh28mo60002krmuwtb9bsf2
 summary: Sentry will now auto-detect feedback submissions likely to be spam and route them to a separate folder, which spares you from a notification while improving the quality of your inbox. You can also manually categorize feedback as spam or not spam, or opt-out of this feature.
 categories:
   - REPLAY

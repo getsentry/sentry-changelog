@@ -1,7 +1,6 @@
 ---
 title: 'User Frustration Signals: Rage and Dead Clicks in Session Replay'
 slug: 2023-8-10-user-frustration-signals-rage-and-dead-clicks-in-session-replay
-id: clsa4qf6x00bu1tnvams1wfjq
 summary: Go beyond errors and performance issues and understand when users are frustrated with rage and dead clicks in Session Replay! Rage and dead click cards are...
 categories:
   - REPLAY

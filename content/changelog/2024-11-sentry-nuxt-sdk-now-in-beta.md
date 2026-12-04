@@ -1,7 +1,6 @@
 ---
 title: Sentry Nuxt SDK now in Beta
 slug: sentry-nuxt-sdk-now-in-beta
-id: cm37arpw70003urmr0swu8lbx
 summary: 'With the [8.35.0 release](https://github.com/getsentry/sentry-javascript/releases/tag/8.35.0)  `@sentry/nuxt` Sentry SDK is officially in beta. '
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/0KaFLzI-nuxt_meta.jpeg
 categories:

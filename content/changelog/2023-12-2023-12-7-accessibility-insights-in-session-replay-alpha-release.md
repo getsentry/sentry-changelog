@@ -1,7 +1,6 @@
 ---
 title: Accessibility Insights in Session Replay - Alpha Release
 slug: 2023-12-7-accessibility-insights-in-session-replay-alpha-release
-id: clsa4pffz005a1tnv3kqd6ctq
 summary: Uncover accessibility issues in your application with Session Replay . Accessibility is the practice of making your websites usable by as many people as...
 published: true
 date: '2023-12-07T00:42:47.000Z'

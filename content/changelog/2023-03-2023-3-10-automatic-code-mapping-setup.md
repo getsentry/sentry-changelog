@@ -1,7 +1,6 @@
 ---
 title: Automatic Code Mapping Setup
 slug: 2023-3-10-automatic-code-mapping-setup
-id: clsa4ph8g005m1tnvm4quau0e
 summary: Sentry will automatically set up code mappings for your Python, Javascript, Ruby and Node projects. Once you have set up a GitHub integration, automatic code...
 categories:
   - INTEGRATIONS

@@ -1,7 +1,6 @@
 ---
 title: Attribute Breakdowns and Automated Comparisons for Spans
 slug: attribute-breakdowns-and-automated-comparisons-for-spans
-id: cmk1ej75j00015pooh2cpnv2e
 summary: See a breakdown of values across several attributes without manual querying. You can also compare breakdowns between any spike on your span based metric chart and the rest of the time range.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/kqqvpLg-TraceHero.jpeg
 published: true

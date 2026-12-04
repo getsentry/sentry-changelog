@@ -1,7 +1,6 @@
 ---
 title: 'Python SDK 2.75.0: Bedrock Converse and ConverseStream tracing'
 slug: python-sdk-2750-bedrock-tracing
-id: obks0hw26s1nz7bwtajhh7lr
 summary: The Python SDK now traces Bedrock Converse and ConverseStream calls.
 categories:
   - AI

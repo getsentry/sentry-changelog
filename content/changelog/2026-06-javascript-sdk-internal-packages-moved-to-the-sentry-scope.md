@@ -1,7 +1,6 @@
 ---
 title: JavaScript SDK Internal packages moved to the @sentry scope
 slug: javascript-sdk-internal-packages-moved-to-the-sentry-scope
-id: cj69f5yj58dt15elxvatj5z5
 summary: No action is needed for most users. In this release, Sentry’s published internal JavaScript packages moved from @sentry-internal/* to @sentry/*, and the SDK now depends on the new package names automatically.
 categories:
   - JAVASCRIPT

@@ -1,7 +1,6 @@
 ---
 title: Seer’s Claude integration is now generally available
 slug: seers-claude-integration-is-now-generally-available
-id: cmp370l1m0004avvfgcc7ke7g
 summary: "Trigger Claude to fix bugs using Seer’s root cause\r\n"
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/dLx34qg-Seer_Helps_FullSize.jpeg
 published: true

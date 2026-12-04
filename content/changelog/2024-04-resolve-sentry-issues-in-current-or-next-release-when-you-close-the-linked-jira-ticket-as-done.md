@@ -1,7 +1,6 @@
 ---
 title: Resolve Sentry Issues in current or next release when you close the linked Jira ticket as Done
 slug: resolve-sentry-issues-in-current-or-next-release-when-you-close-the-linked-jira-ticket-as-done
-id: clv180kst0001k9s0hmn5mdio
 summary: You can resolve a Sentry Issue in the current or next release when you close the linked Jira ticket
 categories:
   - INTEGRATIONS

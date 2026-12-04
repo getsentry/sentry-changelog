@@ -1,7 +1,6 @@
 ---
 title: Agent Tracing is now GA
 slug: agent-tracing-is-now-ga
-id: s3llebwlju9l54o9empccdwm
 summary: Sentry's Agent Tracing is now GA — trace every model call, tool execution, and handoff inside your existing traces, and read the full user-agent exchange in Conversations.
 categories:
   - Agent Monitoring

@@ -1,7 +1,6 @@
 ---
 title: Cross-Event Querying is now Generally Available
 slug: cross-event-querying-is-now-ga
-id: cmorlpac60003jp1x1au9w0vd
 summary: 'Cross-Event Querying is now generally available: join queries across logs, metrics, and spans.'
 categories:
   - Tracing

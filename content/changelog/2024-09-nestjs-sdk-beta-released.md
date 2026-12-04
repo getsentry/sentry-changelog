@@ -1,7 +1,6 @@
 ---
 title: NestJS SDK Beta Released
 slug: nestjs-sdk-beta-released
-id: cm0mgzs8a000235ri3j2x5g5h
 summary: The NestJS SDK is now officially in beta, starting with the [8.28.0 release](https://github.com/getsentry/sentry-javascript/releases) of our SDK.
 image: https://storage.googleapis.com/sentry-docs-changelog/i6GLE0Q-NestJs%20Sentry%20Meta%20(2).png
 categories:

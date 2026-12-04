@@ -1,7 +1,6 @@
 ---
 title: Sentry officially supports INP
 slug: sentry-officially-supports-inp
-id: cltoiykux00025ptxldjt5ti9
 summary: Sentry Performance officially supports INP (Interaction to Next Paint) - Google's newest core web vital.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/oPZc-0Y-Screenshot%202024-03-12%20at%2011.31.36%20AM.png
 categories:

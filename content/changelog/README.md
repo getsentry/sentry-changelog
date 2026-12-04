@@ -40,7 +40,6 @@ Body content here…
 | ------------ | -------- | --------------------------------------------------------------------- |
 | `title`      | yes      | Post title.                                                           |
 | `slug`       | no       | Kebab-case, unique. Defaults to the filename. This is the public URL. |
-| `id`         | no       | Only on entries from the old database. Do not change or copy it. New entries leave it out. |
 | `summary`    | no\*     | Used in listings, search, RSS, and social previews. Recommended.     |
 | `image`      | no       | Hero image URL or path.                                              |
 | `categories` | no       | List of strings. New names need no setup.                            |
@@ -63,13 +62,16 @@ pnpm changelog:validate
 
 getsentry copies each published entry into the "What's New" panel in Sentry
 once an hour. It matches entries by their `id` in
-[`/api/changelogs`](/README.md#api). Entries from the old database keep their
-database `id` in frontmatter. New entries get an `id` from their slug.
+[`/api/changelogs`](/README.md#api), so an entry's `id` must never change.
 
-- Do not change an `id`.
-- Do not change the slug of a live entry without an `id`: its `id` changes too,
-  and "What's New" shows it a second time. To rename it, first add
-  `id: <its current id>` (from `/api/changelogs/<slug>`).
+- Entries from the old database keep their database id, from
+  [`legacy-ids.json`](./legacy-ids.json) (slug to id). Newer entries get an id
+  from a hash of their slug.
+- If you rename the slug of an old entry, rename its key in `legacy-ids.json`
+  too. Validation fails until you do.
+- Do not rename the slug of a newer entry after it is live: its id changes, and
+  "What's New" shows it a second time. If you must, add the new slug to
+  `legacy-ids.json` with the old id (from `/api/changelogs/<old-slug>`).
 
-`categories.json` keeps the ids of the categories from the old database, so
-old category filter links still work.
+`legacy-ids.json` also keeps the ids of the old categories, so old category
+filter links still work.

@@ -1,7 +1,6 @@
 ---
 title: Spend Allocation
 slug: 2023-3-10-spend-allocation-beta
-id: clsa4piqy005w1tnv4suxy9f1
 summary: Spend Allocation allows you to better allocate reserved events based on your needs by allocating volumes of their reserved errors , transactions, and...
 categories:
   - BILLING AND SPEND

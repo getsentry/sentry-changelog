@@ -1,7 +1,6 @@
 ---
 title: Toggle the display of Autogrouped and Missing Instrumentation spans
 slug: toggle-the-display-of-autogrouped-and-missing-instrumentation-spans
-id: cm2uppuwe0001oychclh69vpu
 summary: Configure how your spans are displayed in a trace by toggling autogrouping in the Trace View
 categories:
   - PERFORMANCE

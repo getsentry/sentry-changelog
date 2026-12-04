@@ -1,7 +1,6 @@
 ---
 title: Okta login now available to all organizations on Codecov Enterprise plans
 slug: okta-login-now-available-to-all-organizations-on-codecov-enterprise-plans
-id: clzratla800033r990s7v74ji
 summary: All organizations on the Codecov Enterprise plan are now able to authenticate users through Okta
 categories:
   - CODE COVERAGE

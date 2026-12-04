@@ -1,7 +1,6 @@
 ---
 title: Seer can now hand off to GitHub Copilot to write the fix for you
 slug: gh-copilot-agent-GA
-id: skhku5zxlr2uhgexrguqv7xo
 summary: Seer's new GitHub Copilot agent handoff lets you go from root cause to pull request in one click. Seer analyzes the issue, then passes its findings to a Copilot agent to write and open the fix for you. Available for all GitHub Copilot plans.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/Seer_Helps_FullSize-Db7OXl1gwcJCKQiOxuQdP3BKd62lCE.jpeg
 categories:

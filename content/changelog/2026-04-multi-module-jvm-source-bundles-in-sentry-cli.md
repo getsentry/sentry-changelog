@@ -1,7 +1,6 @@
 ---
 title: Multi-Module JVM Source Bundles in Sentry CLI
 slug: multi-module-jvm-source-bundles-in-sentry-cli
-id: cmolgcgx500037hna89p0jqxf
 summary: Sentry CLI now supports bundling and uploading of Source Context for multi-module Android/JVM applications.
 categories:
   - ANDROID

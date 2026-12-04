@@ -1,7 +1,6 @@
 ---
 title: Easily add Ownership Rules for your issues
 slug: 2023-5-2-easily-add-ownership-rules-for-your-issues
-id: clsa4psi3007o1tnviq1h6c1n
 summary: You can define ownership rules from an issue itself. This helps you ensure that similar issues in the future will have the right Suggested Assignee for...
 categories:
   - ISSUES

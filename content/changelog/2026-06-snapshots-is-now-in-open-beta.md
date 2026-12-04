@@ -1,7 +1,6 @@
 ---
 title: Snapshots is now in Open Beta
 slug: snapshots-is-now-in-open-beta
-id: we0ml3wf3smwb5i1v2i2lmzs
 summary: Get screenshot diffing in CI to catch unintended visual changes. Works for any platform with a frontend.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/Snapshot_hero-00yY3r6NqILsCrobZOmw4gDOx9Hf7s.jpeg
 categories:

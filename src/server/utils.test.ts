@@ -70,8 +70,8 @@ beforeEach(async () => {
   await rm(contentDirectory, { recursive: true, force: true });
   await mkdir(contentDirectory, { recursive: true });
   await writeFile(
-    path.join(contentDirectory, "categories.json"),
-    JSON.stringify({ MCP: "database-category-mcp" }),
+    path.join(contentDirectory, "legacy-ids.json"),
+    JSON.stringify({ changelogs: {}, categories: {} }),
   );
 });
 
@@ -184,10 +184,14 @@ describe("changelog files", () => {
   });
 
   it("keeps database ids, which getsentry uses to match broadcasts", async () => {
-    await writeEntry("old-entry", {
-      id: "clx0database0id",
-      categories: ["MCP"],
-    });
+    await writeFile(
+      path.join(contentDirectory, "legacy-ids.json"),
+      JSON.stringify({
+        changelogs: { "old-entry": "clx0database0id" },
+        categories: { MCP: "database-category-mcp" },
+      }),
+    );
+    await writeEntry("old-entry", { categories: ["MCP"] });
     await writeEntry("new-entry", { categories: ["New category"] });
 
     const entries = await utils.getChangelogs();
@@ -206,7 +210,7 @@ describe("changelog files", () => {
     ]);
   });
 
-  it("rejects a published entry without a date, and duplicate ids", async () => {
+  it("rejects a published entry without a date, and a renamed legacy slug", async () => {
     await writeFile(
       path.join(contentDirectory, "no-date.md"),
       "---\ntitle: No date\npublished: true\n---\nBody.\n",
@@ -214,9 +218,14 @@ describe("changelog files", () => {
     await expect(utils.getChangelogs()).rejects.toThrow(/"date" is required/);
 
     await rm(path.join(contentDirectory, "no-date.md"));
-    await writeEntry("first", { id: "same" });
-    await writeEntry("second", { id: "same" });
-    await expect(utils.getChangelogs()).rejects.toThrow(/duplicate id "same"/);
+    await writeFile(
+      path.join(contentDirectory, "legacy-ids.json"),
+      JSON.stringify({ changelogs: { "old-slug": "clx0" }, categories: {} }),
+    );
+    await writeEntry("new-slug");
+    await expect(utils.getChangelogs()).rejects.toThrow(
+      /no entry has the slug "old-slug"/,
+    );
   });
 
   it("rejects invalid frontmatter", async () => {

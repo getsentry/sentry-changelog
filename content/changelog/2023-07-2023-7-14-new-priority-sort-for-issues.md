@@ -1,7 +1,6 @@
 ---
 title: New Priority Sort for Issues
 slug: 2023-7-14-new-priority-sort-for-issues
-id: clsa4q7vv00am1tnv9hk0n5e1
 summary: The new Priority Sort is designed to highlight new and escalating issues. Older issues and issues with fewer recent events are sorted lower on the list. The...
 categories:
   - ISSUES

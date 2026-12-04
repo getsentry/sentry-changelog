@@ -1,7 +1,6 @@
 ---
 title: Improved Project Selector
 slug: 2023-10-4-improved-project-selector
-id: clsa4ovuh001q1tnvk9qyo78q
 summary: If you use Sentry with multiple projects, you've likely encountered the "Lock" button. We're launching our brand new, lock-free project selector for Early Access organizations.
 categories:
   - EARLY ACCESS

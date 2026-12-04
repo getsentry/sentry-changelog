@@ -1,7 +1,6 @@
 ---
 title: Metrics Open Beta Now Supports Alerting
 slug: metrics-beta-alerts
-id: cmmtokc9v0003ybeeblc8ninc
 summary: Metrics, currently in open beta, now support creating alerts.
 categories:
   - Alerts

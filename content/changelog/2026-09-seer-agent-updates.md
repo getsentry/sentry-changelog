@@ -1,7 +1,6 @@
 ---
 title: Seer Agent now manages more of Sentry for you and connects to external telemetry
 slug: seer-agent-updates
-id: xob31au7s78buh84wa6j7mnb
 summary: Seer agent just got a lot more powerful. Now you can have the agent manage more of your Sentry projects for you and integrate third-party data sources, like Datadog and Google Cloud Platform, to help you better diagnose issues.
 categories:
   - AI

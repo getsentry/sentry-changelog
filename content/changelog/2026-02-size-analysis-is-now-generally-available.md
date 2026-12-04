@@ -1,7 +1,6 @@
 ---
 title: Size Analysis is now Generally Available
 slug: size-analysis-is-now-generally-available
-id: cmlh6ptjn00019mbj6lfiic9g
 summary: "Size Analysis is now generally available in Sentry. It helps you monitor and reduce your mobile app size so you can catch regressions before they reach end users. \r\n"
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/DT6fr5Q-Hero_Size_Analysis.jpg
 categories:

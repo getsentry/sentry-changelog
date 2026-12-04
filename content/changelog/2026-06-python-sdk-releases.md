@@ -1,7 +1,6 @@
 ---
 title: Python SDK Releases — June 2026
 slug: 2026-06-python-sdk-releases
-id: fdy15c2bbv0jf9s9pymmsu9n
 summary: gen_ai span streaming on by default, new aiomysql and HTTPX2 integrations, MCP SDK v2 support, and broad PII-gating improvements.
 categories:
   - SDK

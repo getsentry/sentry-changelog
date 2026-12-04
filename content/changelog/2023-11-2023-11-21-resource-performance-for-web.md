@@ -1,7 +1,6 @@
 ---
 title: Resource Performance for Web
 slug: 2023-11-21-resource-performance-for-web
-id: clsa4p1xb002q1tnvls9shux7
 summary: We are launching a new workflow centred on providing better visibility into resource performance - specifically JavaScript, CSS, and Fonts - across your web...
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/resource-performance-for-web.png
 categories:

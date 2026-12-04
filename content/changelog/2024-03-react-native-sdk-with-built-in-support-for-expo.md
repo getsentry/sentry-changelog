@@ -1,7 +1,6 @@
 ---
 title: React Native SDK with built-in support for Expo
 slug: react-native-sdk-with-built-in-support-for-expo
-id: cltmw8oas0004rcbqeda4jyhr
 summary: With Sentry React Native SDK 5.16.0 and Expo SDK 50, it’s now easier than ever to use Sentry with Expo applications.
 categories:
   - ANDROID

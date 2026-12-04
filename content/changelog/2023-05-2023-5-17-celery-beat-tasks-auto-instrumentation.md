@@ -1,7 +1,6 @@
 ---
 title: Celery Beat tasks auto-instrumentation
 slug: 2023-5-17-celery-beat-tasks-auto-instrumentation
-id: clsa4poz8006y1tnvf2pb3uyq
 summary: 'If you want to use Sentry Crons to monitor all your Celery Beat scheduled tasks, you can do so now by the flip of a switch: Now the Sentry Python SDK will...'
 categories:
   - BETA

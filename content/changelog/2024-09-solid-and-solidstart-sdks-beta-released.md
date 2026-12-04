@@ -1,7 +1,6 @@
 ---
 title: Solid and SolidStart SDKs Beta Released
 slug: solid-and-solidstart-sdks-beta-released
-id: cm0ufgxly0002kikf8q2d0ypk
 summary: The Solid and SolidStart SDKs are now officially in beta, starting with the [8.28.0 release](https://github.com/getsentry/sentry-javascript/releases) of our SDK.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/EIc8PYM-sentry_solidstart.jpg
 categories:

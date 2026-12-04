@@ -1,7 +1,6 @@
 ---
 title: 'JavaScript SDK 10.55.0: Hono SDK is now stable'
 slug: javascript-sdk-10550-hono-sdk-is-now-stable
-id: cmpxt1zaz0001qi8mcci7v7cd
 summary: The `@sentry/hono` SDK is now stable, with error monitoring, tracing, profiling, metrics, and logs for apps built with Hono. It works across Node.js, Cloudflare Workers, and Bun.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/c8EP2Ic-partner-header-icons-hono.jpg
 categories:

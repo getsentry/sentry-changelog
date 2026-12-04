@@ -1,7 +1,6 @@
 ---
 title: Optional change to Sentry GitHub App permissions
 slug: optional-change-to-sentry-github-app-permissions
-id: cmc0v6rh90002ksrw21sy6x9e
 summary: Sentry's GitHub App is being updated to request Check and Commit Status permissions. The new permissions are needed for upcoming feature launches.
 published: true
 date: '2025-06-18T16:43:15.896Z'

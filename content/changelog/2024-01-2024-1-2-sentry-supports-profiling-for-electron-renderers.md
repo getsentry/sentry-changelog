@@ -1,7 +1,6 @@
 ---
 title: Sentry Supports Profiling for Electron Renderers
 slug: 2024-1-2-sentry-supports-profiling-for-electron-renderers
-id: clsa4qy2700fi1tnv4ohgxv4v
 summary: We are proud to announce support for Electron Renderers (UIs)! Profiling offers code-level visibility into your running app, allowing you to identify hot...
 published: true
 date: '2024-01-02T19:14:44.000Z'

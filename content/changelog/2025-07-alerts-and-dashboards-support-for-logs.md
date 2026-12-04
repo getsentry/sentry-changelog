@@ -1,7 +1,6 @@
 ---
 title: Trigger alerts and build dashboards for Logs (in beta)
 slug: alerts-and-dashboards-support-for-logs
-id: cmdginwbl0001p6s4v56lv1bu
 summary: "You can now define alerts and build dashboards based on log queries — now available to all beta Logs users.\r\n"
 categories:
   - Logs

@@ -1,7 +1,6 @@
 ---
 title: "Uptime Monitoring Now in Open Beta\t"
 slug: uptime-monitoring-now-in-open-beta
-id: cm1gs0vqn0002tut4ibwb907s
 summary: Uptime Monitoring is officially in open beta. Now you can stay ahead of the game and keep tabs on your site’s performance 24/7 with ability to customize your alerts. Get real-time updates when your site’s down or acting up, so you’re always in the know.
 categories:
   - BETA

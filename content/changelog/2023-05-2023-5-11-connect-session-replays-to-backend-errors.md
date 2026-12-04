@@ -1,7 +1,6 @@
 ---
 title: Connect Session Replays to Backend Errors
 slug: 2023-5-11-connect-session-replays-to-backend-errors
-id: clsa4plht006c1tnvact1lzk6
 summary: 'Understand the user impact of your backend errors by viewing the associated replay video of the user session. Here''s how: 1. On Issue Details for backend web...'
 categories:
   - REPLAY

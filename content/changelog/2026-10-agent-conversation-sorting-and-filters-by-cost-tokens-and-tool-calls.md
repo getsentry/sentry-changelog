@@ -1,7 +1,6 @@
 ---
 title: Agent Conversation sorting and filters by cost, tokens, and tool calls
 slug: agent-conversation-sorting-and-filters-by-cost-tokens-and-tool-calls
-id: smdck8tot0w4s8wv4aknnvad
 summary: "You can now filter and sort conversations in Explore > Agents on totals like cost, token count, tool calls, and errors.\r\n"
 categories:
   - AI

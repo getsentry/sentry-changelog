@@ -1,7 +1,6 @@
 ---
 title: JS SDK provides more context on login-protected pages
 slug: 2023-8-10-js-sdk-provides-more-context-on-login-protected-pages
-id: clsa4qeb400bo1tnv4medjiym
 summary: The new ContextLines integration is now available as an optional integration in @sentry/integrations for browser based SDKs. It adds source code from inline...
 categories:
   - ERROR MONITORING

@@ -1,7 +1,6 @@
 ---
 title: Performance and Insights are merging
 slug: performance-and-insights-are-merging
-id: cm3hog70v00015tll9plwa9jd
 summary: Performance and Insights are merging and in the process focusing on the domains frontend, backend, mobile, and AI.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/JN2hRxs-frontend-insights.png
 categories:

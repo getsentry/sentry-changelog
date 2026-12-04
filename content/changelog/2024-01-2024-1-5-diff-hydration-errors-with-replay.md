@@ -1,7 +1,6 @@
 ---
 title: Diff Hydration Errors with Replay
 slug: 2024-1-5-diff-hydration-errors-with-replay
-id: clsa4qztx00fu1tnvlchw2adb
 summary: If you’re using Next.js with Sentry’s Session Replay, we’ve launched an experimental Hydration Error diff tool.
 categories:
   - JAVASCRIPT

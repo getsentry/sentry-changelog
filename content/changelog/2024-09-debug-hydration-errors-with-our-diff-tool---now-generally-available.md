@@ -1,7 +1,6 @@
 ---
 title: Debug Hydration Errors with our Diff Tool - Now Generally Available
 slug: debug-hydration-errors-with-our-diff-tool---now-generally-available
-id: cm18c8h6300023pgcr3gollti
 summary: See the differences between client-rendered and server-rendered HTML when hydration occurs on your app to debug the problem faster and improve your site's web performance.
 categories:
   - JAVASCRIPT

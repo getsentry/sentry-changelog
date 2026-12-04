@@ -1,7 +1,6 @@
 ---
 title: Link errors to your source code in Bitbucket or Azure DevOps
 slug: 2023-10-4-link-errors-to-your-source-code-in-bitbucket-azure-devops
-id: clsa4oxhb00201tnvl8u89e3i
 summary: You can enable stack trace linking for Bitbucket and Azure DevOps integrations. This allows you to jump from your error in Sentry to your source code...
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/link-errors-to-your-source-code-in-bitbucket-azure-devops.jpeg
 categories:

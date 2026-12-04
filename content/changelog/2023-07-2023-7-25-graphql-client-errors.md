@@ -1,7 +1,6 @@
 ---
 title: GraphQL Client Errors
 slug: 2023-7-25-graphql-client-errors
-id: clsa4qazj00b21tnvbgnvd1ww
 summary: First class support of GraphQL client side errors for Mobile has been shipped in beta! See our Android SDK docs for more info on how to get it working with...
 categories:
   - BETA

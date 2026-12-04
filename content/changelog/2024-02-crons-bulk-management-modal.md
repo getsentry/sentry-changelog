@@ -1,7 +1,6 @@
 ---
 title: Crons Bulk Management Modal
 slug: crons-bulk-management-modal
-id: clt1o9nnl000cvioo63ivmhb8
 summary: Cron monitors can now be managed in bulk.
 categories:
   - CRONS

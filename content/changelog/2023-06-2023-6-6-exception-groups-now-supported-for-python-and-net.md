@@ -1,7 +1,6 @@
 ---
 title: Exception groups now supported for Python and .NET
 slug: 2023-6-6-exception-groups-now-supported-for-python-and-net
-id: clsa4q5r900a81tnvkp0pa8ll
 summary: Sentry now handles exception groups for users using ExceptionGroup and derived types in Python, or similar classes such as AggregateException in .NET. Within...
 categories:
   - ERROR MONITORING
