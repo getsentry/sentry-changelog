@@ -1,3 +1,4 @@
+import { PgDialect } from "drizzle-orm/pg-core";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { _CategoryToChangelog, Category, Changelog } from "@/server/db/schema";
 
@@ -223,11 +224,21 @@ describe("GET /api/changelogs", () => {
       expect(getMainQueryInvocation().builder.where).toHaveBeenCalled();
     });
 
-    it("filters by to date", async () => {
-      const searchParams = new URLSearchParams({ to: "2024-12-31" });
-      await GET(createRequest(`/api/changelogs?${searchParams}`));
+    it.each([
+      ["2024-12-31", "<", "2025-01-01T00:00:00.000Z"],
+      ["2024-12-31T14:00:00+02:00", "<=", "2024-12-31T12:00:00.000Z"],
+    ])("applies the upper bound for to=%s", async (to, operator, cutoff) => {
+      const searchParams = new URLSearchParams({ to });
+      const response = await GET(
+        createRequest(`/api/changelogs?${searchParams}`),
+      );
 
-      expect(getMainQueryInvocation().builder.where).toHaveBeenCalled();
+      expect(response.status).toBe(200);
+      const [where] = getMainQueryInvocation().builder.where.mock.calls[0];
+      const query = new PgDialect().sqlToQuery(where);
+
+      expect(query.sql).toContain(`"Changelog"."publishedAt" ${operator} $3`);
+      expect(new Date(query.params[2]).toISOString()).toBe(cutoff);
     });
 
     it("returns 400 for invalid from date", async () => {
