@@ -23,10 +23,10 @@ Try these prompts:
 
 **Clean up the issue stream**
 
-> Clean up my issue stream for [project]. Find unresolved issues that are stale (no events in 30 days), low impact (many events, few users), or duplicates. Show me a list with event count, users affected, last seen, and what you'd do: resolve, archive until escalating, or merge. Don't change anything until I approve.
+> Clean up my issue stream for [project]. Find unresolved issues that are stale (no events in 30 days), low impact (many events, few users), or duplicates. Show me the list first, with event count, users affected, last seen, and what you'd do: resolve, archive until escalating, or merge. I'll pick what to apply.
 
 **Tune my alerts**
 
-> Review my alerts for [project]. For each one, show how often it fired in the last 30 days. Flag alerts that are noisy, duplicate each other, or fire on non-production environments, and suggest a specific fix for each. Also flag high-impact issues that no alert would catch. Don't change anything until I approve.
+> Review my alerts for [project]. For each one, show how often it fired in the last 30 days. Flag alerts that are noisy, duplicate each other, or fire on non-production environments, and suggest a specific fix for each. Also flag high-impact issues that no alert would catch.
 
 More in the [Seer documentation](https://docs.sentry.io/product/ai-in-sentry/seer/).
