@@ -38,4 +38,4 @@ v4 has breaking changes. The [migration guide](https://cli.sentry.dev/migrating-
 npx codemod@latest @getsentry/cli3to4
 ```
 
-See the [CLI documentation](https://cli.sentry.dev/) for everything else, and the [release notes](https://github.com/getsentry/toolkit/releases/tag/cli%404.0.0) for the full list of changes.
+See the [CLI documentation](https://cli.sentry.dev/) for everything else.
