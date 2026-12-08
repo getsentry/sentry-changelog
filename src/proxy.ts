@@ -1,12 +1,20 @@
+import {
+  decideFormat,
+  isPageRequest,
+  markdownHeaders,
+  profoundEntry,
+  sendToProfound,
+} from "@sentry/agent-markdown";
 import * as Sentry from "@sentry/nextjs";
 import { after, type NextRequest, NextResponse, userAgent } from "next/server";
-import { isAiAgent } from "@/lib/agent-detection";
-import {
-  MARKDOWN_VARY,
-  markdownRouteFor,
-  prefersMarkdown,
-} from "@/lib/markdown-negotiation";
-import { reportToProfound } from "@/lib/profound";
+import { markdownRouteFor } from "@/lib/markdown-negotiation";
+
+// sentry.io's nginx proxies /changelog/ here, sets this header to the visitor's
+// IP and forwards with `Host: sentry-changelog.sentry.dev`. Profound files
+// visits by host and drops hosts it doesn't track, so a request that carries
+// the header is reported as sentry.io.
+const PROXY_IP_HEADER = "x-sentry-connecting-ip";
+const PUBLIC_HOST = "sentry.io";
 
 // Reduce a Referer URL to just its hostname so it stays low-cardinality
 // ("github.com", "google.com", …). Same-origin and empty referers count as
@@ -20,6 +28,20 @@ function referrerSource(request: NextRequest): string {
   } catch {
     return "unknown";
   }
+}
+
+// Profound Agent Analytics. This project has no Profound log drain, so this is
+// the only source: every page view, people included, and Profound classifies
+// the visitor. Production only, so previews and local runs don't count. Sent
+// after the response, so a Profound failure never changes it.
+function reportToProfound(request: NextRequest) {
+  const token = process.env.PROFOUND_LOG_TOKEN;
+  if (!token || process.env.VERCEL_ENV !== "production") return;
+  const host = request.headers.has(PROXY_IP_HEADER)
+    ? PUBLIC_HOST
+    : request.nextUrl.hostname;
+  const entry = profoundEntry(request, { host });
+  after(() => sendToProfound([entry], { token }));
 }
 
 function isPrefetch(request: NextRequest): boolean {
@@ -71,23 +93,24 @@ export function proxy(request: NextRequest) {
   // flush them after the response has been sent.
   after(() => Sentry.flush(2000));
 
-  if (request.method !== "GET" && request.method !== "HEAD") {
-    return NextResponse.next();
-  }
+  if (!isPageRequest(request)) return NextResponse.next();
 
-  const ua = request.headers.get("user-agent");
-  if (isAiAgent(ua)) reportToProfound(request);
+  reportToProfound(request);
 
   const markdownRoute = markdownRouteFor(request.nextUrl);
-  if (!markdownRoute || !prefersMarkdown(request.headers.get("accept"), ua)) {
-    return NextResponse.next();
-  }
+  if (!markdownRoute) return NextResponse.next();
+
+  const decision = decideFormat(request);
+  if (decision.format !== "markdown") return NextResponse.next();
 
   // Rewrite rather than redirect, so the agent keeps the page URL and gets the
-  // Markdown in one request.
-  const response = NextResponse.rewrite(new URL(markdownRoute, request.url));
-  response.headers.set("Vary", MARKDOWN_VARY);
-  return response;
+  // Markdown in one request. Vary keeps sentry.io's nginx cache from serving
+  // the Markdown copy to a browser; the HTML can't carry it, because Vercel
+  // serves it prerendered and replaces any Vary we set. The Markdown routes
+  // set the canonical Link to the HTML page themselves.
+  return NextResponse.rewrite(new URL(markdownRoute, request.url), {
+    headers: markdownHeaders(decision),
+  });
 }
 
 // Only count visits to real pages — skip Next.js internals, API routes, the

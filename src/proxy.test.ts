@@ -84,6 +84,8 @@ describe("proxy page_visit counter", () => {
 
 const BOT_UA =
   "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot";
+const CLAUDEBOT_UA =
+  "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)";
 const BROWSER_UA =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
 // Chrome's Accept for a page load. ChatGPT-User sends the same.
@@ -109,8 +111,8 @@ describe("proxy Markdown negotiation", () => {
   it("serves an AI agent the Markdown of a post", () => {
     const response = proxy(
       viaSentryIo("/changelog/seer-agent-updates/", {
-        "user-agent": BOT_UA,
-        accept: BROWSER_ACCEPT,
+        "user-agent": CLAUDEBOT_UA,
+        accept: "*/*",
       }),
     );
     expect(rewrittenTo(response)).toBe(
@@ -128,10 +130,14 @@ describe("proxy Markdown negotiation", () => {
     expect(rewrittenTo(response)).toBe("/api/changelog/markdown/");
   });
 
-  it("serves a browser HTML", () => {
+  // ChatGPT-User sends a browser's Accept, which ranks HTML first.
+  it.each([
+    ["a browser", BROWSER_UA],
+    ["ChatGPT-User", BOT_UA],
+  ])("serves HTML to %s whose Accept ranks HTML first", (_, ua) => {
     const response = proxy(
       viaSentryIo("/changelog/seer-agent-updates/", {
-        "user-agent": BROWSER_UA,
+        "user-agent": ua,
         accept: BROWSER_ACCEPT,
       }),
     );
@@ -184,7 +190,7 @@ describe("proxy Profound reporting", () => {
   const runAfter = () =>
     Promise.all(after.mock.calls.map(([callback]) => callback()));
 
-  it("posts an AI agent's hit once, as seen on sentry.io", async () => {
+  it("posts an AI agent's visit once, as seen on sentry.io", async () => {
     proxy(
       viaSentryIo("/changelog/seer-agent-updates/?utm_source=chatgpt.com", {
         "user-agent": BOT_UA,
@@ -216,7 +222,7 @@ describe("proxy Profound reporting", () => {
     expect(Number.isNaN(Date.parse(entries[0].timestamp))).toBe(false);
   });
 
-  it("also posts an AI agent's hit on an HTML page", async () => {
+  it("also posts an AI agent's visit to a page with no Markdown", async () => {
     proxy(viaSentryIo("/changelog/?page=2", { "user-agent": BOT_UA }));
     await runAfter();
 
@@ -226,8 +232,37 @@ describe("proxy Profound reporting", () => {
     );
   });
 
-  it("does not post browser visits", async () => {
+  it("posts a person's visit too", async () => {
     proxy(viaSentryIo("/changelog/", { "user-agent": BROWSER_UA }));
+    await runAfter();
+
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(JSON.parse(fetchMock.mock.calls[0][1].body)[0]).toMatchObject({
+      host: "sentry.io",
+      user_agent: BROWSER_UA,
+    });
+  });
+
+  it("keeps the request's own host for a visit that skipped sentry.io", async () => {
+    proxy(
+      new NextRequest("https://sentry-changelog.sentry.dev/changelog/", {
+        headers: { "user-agent": BROWSER_UA },
+      }),
+    );
+    await runAfter();
+
+    expect(JSON.parse(fetchMock.mock.calls[0][1].body)[0].host).toBe(
+      "sentry-changelog.sentry.dev",
+    );
+  });
+
+  it("does not post a router prefetch", async () => {
+    proxy(
+      viaSentryIo("/changelog/seer-agent-updates/", {
+        "user-agent": BROWSER_UA,
+        "next-router-prefetch": "1",
+      }),
+    );
     await runAfter();
 
     expect(fetchMock).not.toHaveBeenCalled();
