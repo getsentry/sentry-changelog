@@ -19,8 +19,8 @@ importers:
         specifier: ^3.3.0
         version: 3.3.0(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(types-react-dom@19.0.0-rc.1)(types-react@19.0.0-rc.1)
       '@sentry/agent-markdown':
-        specifier: ^0.2.2
-        version: 0.2.2
+        specifier: ^0.2.3
+        version: 0.2.3
       '@sentry/nextjs':
         specifier: ^11.25.0
         version: 11.25.0(next@16.4.5(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@types/node@20.19.39)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)(sass@1.99.0))(react@19.2.5)(vite@7.3.6(@types/node@20.19.39)(jiti@1.21.7)(sass@1.99.0)(terser@5.49.0)(tsx@4.22.4)(yaml@2.8.3))(webpack@5.99.9(postcss@8.5.25))
@@ -2315,8 +2315,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@sentry/agent-markdown@0.2.2':
-    resolution: {integrity: sha512-2BtLY+zjzvb65Y3dbY4aDxOWoL3zuvJnc88mG4S+vFaM24UMBqE+zrkayIu+QCiyT8LJ9Jznd+5zgi9c5qHXlg==}
+  '@sentry/agent-markdown@0.2.3':
+    resolution: {integrity: sha512-jMdo4BCJYi198zpMtsZHM1lQQbwz+aKVwtXqCKHb3lk4iSxGY2qh1WsYwGHOpEHzYjRU1XrFe9FC/nRqG9/ioQ==}
     engines: {node: '>=20'}
 
   '@sentry/browser-utils@11.25.0':
@@ -6698,7 +6698,7 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.63.4':
     optional: true
 
-  '@sentry/agent-markdown@0.2.2': {}
+  '@sentry/agent-markdown@0.2.3': {}
 
   '@sentry/browser-utils@11.25.0':
     dependencies:

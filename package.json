@@ -35,7 +35,7 @@
   "dependencies": {
     "@paralleldrive/cuid2": "^3.3.0",
     "@radix-ui/themes": "^3.3.0",
-    "@sentry/agent-markdown": "^0.2.2",
+    "@sentry/agent-markdown": "^0.2.3",
     "@sentry/nextjs": "^11.25.0",
     "drizzle-orm": "^0.45.2",
     "import-in-the-middle": "^1.15.0",
