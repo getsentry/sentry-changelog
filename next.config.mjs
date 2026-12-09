@@ -26,7 +26,13 @@ const nextConfig = {
   // sentry.io only proxies /changelog/ to this app, so entry images in
   // public/img need a path under it. See src/server/rehype-changelog-asset-paths.ts.
   async rewrites() {
-    return [{ source: "/changelog/img/:path*", destination: "/img/:path*" }];
+    return [
+      { source: "/changelog/img/:path*", destination: "/img/:path*" },
+      {
+        source: "/changelog/:slug/markdown",
+        destination: "/api/changelog/:slug/markdown",
+      },
+    ];
   },
   async redirects() {
     return [

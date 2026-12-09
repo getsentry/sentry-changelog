@@ -17,7 +17,8 @@ export function CopyPageButton({ title, slug, content }: CopyPageButtonProps) {
     setPageUrl(`${window.location.origin}/changelog/${slug}`);
   }, [slug]);
 
-  const markdownUrl = `/api/changelog/${slug}/markdown`;
+  // Under /changelog/, the only path sentry.io's nginx sends to this app.
+  const markdownUrl = `/changelog/${slug}/markdown/`;
   const aiPrompt = encodeURIComponent(
     `Ask questions about this Sentry changelog entry: ${pageUrl}`,
   );

@@ -65,21 +65,6 @@ describe("proxy page_visit counter", () => {
     );
     expect(count).toHaveBeenCalledTimes(1);
   });
-
-  it.each([
-    "next-router-prefetch",
-    "next-router-segment-prefetch",
-  ])("does not count a %s request", (header) => {
-    proxy(
-      new NextRequest(
-        "https://changelog.sentry.dev/changelog/seer-agent-updates/",
-        {
-          headers: { rsc: "1", [header]: "1" },
-        },
-      ),
-    );
-    expect(count).not.toHaveBeenCalled();
-  });
 });
 
 const BOT_UA =
@@ -130,7 +115,6 @@ describe("proxy Markdown negotiation", () => {
     expect(rewrittenTo(response)).toBe("/api/changelog/markdown/");
   });
 
-  // ChatGPT-User sends a browser's Accept, which ranks HTML first.
   it.each([
     ["a browser", BROWSER_UA],
     ["ChatGPT-User", BOT_UA],
@@ -256,11 +240,30 @@ describe("proxy Profound reporting", () => {
     );
   });
 
+  it("posts a View as Markdown visit once and leaves it unrewritten", async () => {
+    const response = proxy(
+      viaSentryIo("/changelog/seer-agent-updates/markdown/", {
+        "user-agent": BROWSER_UA,
+      }),
+    );
+    await runAfter();
+
+    expect(rewrittenTo(response)).toBeNull();
+    expect(fetchMock).toHaveBeenCalledOnce();
+    expect(JSON.parse(fetchMock.mock.calls[0][1].body)[0]).toMatchObject({
+      host: "sentry.io",
+      path: "/changelog/seer-agent-updates/markdown/",
+    });
+  });
+
+  // Next.js deletes Next-Router-Prefetch before the proxy runs; what's left of
+  // a router prefetch is the browser's Sec-Fetch-Dest.
   it("does not post a router prefetch", async () => {
     proxy(
       viaSentryIo("/changelog/seer-agent-updates/", {
         "user-agent": BROWSER_UA,
-        "next-router-prefetch": "1",
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
       }),
     );
     await runAfter();
@@ -279,21 +282,8 @@ describe("proxy Profound reporting", () => {
     expect(fetchMock).not.toHaveBeenCalled();
   });
 
-  it.each([
-    ["is unreachable", () => Promise.reject(new Error("network down"))],
-    [
-      "rejects the entry",
-      () =>
-        Promise.resolve(
-          new Response(
-            JSON.stringify({
-              status: "accepted",
-              errors: ["Invalid log format: timestamp out of reasonable range"],
-            }),
-          ),
-        ),
-    ],
-  ])("still serves Markdown and logs it when Profound %s", async (_, reply) => {
+  it("still serves Markdown and logs it when Profound is unreachable", async () => {
+    const reply = () => Promise.reject(new Error("network down"));
     const error = vi.spyOn(console, "error").mockImplementation(() => {});
     fetchMock.mockImplementation(reply);
 

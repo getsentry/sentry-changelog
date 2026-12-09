@@ -44,18 +44,7 @@ function reportToProfound(request: NextRequest) {
   after(() => sendToProfound([entry], { token }));
 }
 
-function isPrefetch(request: NextRequest): boolean {
-  return (
-    request.headers.has("next-router-prefetch") ||
-    request.headers.has("next-router-segment-prefetch")
-  );
-}
-
 export function proxy(request: NextRequest) {
-  // The router prefetches every visible link, so one view of the feed would
-  // otherwise count as a visit to each article on screen.
-  if (isPrefetch(request)) return NextResponse.next();
-
   const { isBot, browser, device, os, engine } = userAgent(request);
 
   // Metric attributes must be primitives; drop any field we couldn't resolve
