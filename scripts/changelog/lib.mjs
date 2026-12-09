@@ -186,12 +186,17 @@ export function validateEntries(entries, legacyIds) {
       }
     }
 
-    for (const key of ["published", "deleted"]) {
-      if (frontmatter[key] !== undefined) {
-        errors.push(
-          `${prefix} "${key}" is not supported: every entry on main is live. Keep a draft in an open pull request, and delete the file to remove an entry.`,
-        );
-      }
+    if (
+      frontmatter.published !== undefined &&
+      typeof frontmatter.published !== "boolean"
+    ) {
+      errors.push(`${prefix} "published" must be a boolean`);
+    }
+
+    if (frontmatter.deleted !== undefined) {
+      errors.push(
+        `${prefix} "deleted" is not supported: delete the file to remove an entry.`,
+      );
     }
 
     const dateValue = frontmatter.date ?? frontmatter.publishedAt;
@@ -202,8 +207,8 @@ export function validateEntries(entries, legacyIds) {
       errors.push(
         `${prefix} "date" (${dateValue}) is not a valid date (use YYYY-MM-DD)`,
       );
-    } else if (dateValue === undefined) {
-      errors.push(`${prefix} "date" is required`);
+    } else if (dateValue === undefined && frontmatter.published !== false) {
+      errors.push(`${prefix} "date" is required, unless "published" is false`);
     }
 
     if (

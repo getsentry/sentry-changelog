@@ -12,7 +12,8 @@ an entry, open a pull request.
    with a clear message if something is wrong. Open the Vercel preview to review
    the entry before merging: it shows the site exactly as it will be live.
 3. A maintainer reviews and merges to `main`. The deploy publishes the entry.
-   Every entry on `main` is live, so keep a draft in an open pull request.
+   To merge an entry that must stay hidden until a launch, set
+   `published: false`.
 
 Editing an existing entry is the same flow: change the file and open a PR.
 
@@ -42,7 +43,8 @@ Body content here…
 | `summary`    | no\*     | Used in listings, search, RSS, and social previews. Recommended.     |
 | `image`      | no       | Hero image URL or path.                                              |
 | `categories` | no       | List of strings. New names need no setup.                            |
-| `date`       | yes      | `YYYY-MM-DD`. Controls ordering.                                      |
+| `published`  | no       | Defaults to `true`. Set `false` to keep the entry hidden.             |
+| `date`       | yes\*    | `YYYY-MM-DD`. Controls ordering. Not required when `published: false`. |
 | `author`     | no       | Email of the author. Not shown on the site.                           |
 | `platform`   | no       | List of Sentry platform slugs (e.g. `javascript-react`, `python-django`). Scopes getsentry broadcast targeting to matching orgs. Empty = all platforms. Valid slugs are getsentry's platform list (`GETTING_STARTED_DOCS_PLATFORMS`). |
 | `broadcastCategory` | no | Controls the label pill in Sentry's "What's New" panel. One of: `announcement`, `feature`, `sdk_update`. Defaults to `feature` when omitted. |

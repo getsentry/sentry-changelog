@@ -28,6 +28,7 @@ type ChangelogFile = {
   slug: string;
   frontmatter: {
     title: string;
+    published?: boolean;
     summary?: string;
     image?: string;
     categories?: string[];
@@ -38,8 +39,9 @@ type ChangelogFile = {
 };
 
 /**
- * Every entry in content/changelog, newest first. The files are the only
- * source: a merge to main deploys them.
+ * Every published entry in content/changelog, newest first. The files are the
+ * only source: a merge to main deploys them. An entry with "published: false"
+ * is a draft and is not shown anywhere.
  */
 export async function getChangelogs(): Promise<Changelog[]> {
   const files = await loadChangelogFiles();
@@ -50,6 +52,7 @@ export async function getChangelogs(): Promise<Changelog[]> {
   }
 
   return (files as ChangelogFile[])
+    .filter(({ frontmatter }) => frontmatter.published !== false)
     .map(({ slug, frontmatter, content }) => ({
       id: entryId(slug, legacyIds),
       title: frontmatter.title,
