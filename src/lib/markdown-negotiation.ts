@@ -15,6 +15,7 @@ export function markdownRouteFor(url: URL): string | null {
     return filtered ? null : "/api/changelog/markdown/";
   }
   const slug = /^\/changelog\/([^/]+)\/$/.exec(url.pathname)?.[1];
-  if (!slug || slug.startsWith("_")) return null;
+  // /changelog/markdown/ is the index's Markdown copy, not a post.
+  if (!slug || slug.startsWith("_") || slug === "markdown") return null;
   return `/api/changelog/${slug}/markdown/`;
 }

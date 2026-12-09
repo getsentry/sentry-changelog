@@ -82,9 +82,13 @@ export function proxy(request: NextRequest) {
   // flush them after the response has been sent.
   after(() => Sentry.flush(2000));
 
-  if (!isPageRequest(request)) return NextResponse.next();
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return NextResponse.next();
+  }
 
-  reportToProfound(request);
+  // Reporting skips a page's own fetch(); the format decision below still runs
+  // for it, so a fetch() that asks for Markdown gets it.
+  if (isPageRequest(request)) reportToProfound(request);
 
   const markdownRoute = markdownRouteFor(request.nextUrl);
   if (!markdownRoute) return NextResponse.next();

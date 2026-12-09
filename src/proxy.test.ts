@@ -1,3 +1,5 @@
+import { getPathMatch } from "next/dist/shared/lib/router/utils/path-match";
+import { compileNonPath } from "next/dist/shared/lib/router/utils/prepare-destination";
 import { unstable_doesMiddlewareMatch } from "next/experimental/testing/server";
 import { NextRequest } from "next/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -14,6 +16,7 @@ vi.mock("next/server", async (importOriginal) => ({
 }));
 
 const { config, proxy } = await import("./proxy");
+const { markdownViewUrl } = await import("./lib/markdown-urls");
 
 const matches = (url: string) => unstable_doesMiddlewareMatch({ config, url });
 
@@ -240,19 +243,39 @@ describe("proxy Profound reporting", () => {
     );
   });
 
-  it("posts a View as Markdown visit once and leaves it unrewritten", async () => {
-    const response = proxy(
-      viaSentryIo("/changelog/seer-agent-updates/markdown/", {
-        "user-agent": BROWSER_UA,
-      }),
+  // The URLs the View and Copy as Markdown buttons use, through the real
+  // next.config.mjs rewrites: sentry.io's nginx only forwards /changelog/.
+  it.each([
+    [
+      "a post",
+      "seer-agent-updates",
+      "/api/changelog/seer-agent-updates/markdown",
+    ],
+    ["the index", undefined, "/api/changelog/markdown"],
+  ])("serves %s's Markdown copy from a /changelog/ URL and posts the visit once", async (_, slug, route) => {
+    const url = markdownViewUrl(slug);
+    const nextConfig = (await import("../next.config.mjs")).default;
+    const rewrites = await nextConfig.rewrites();
+    const rewrite = rewrites.find(({ source }) =>
+      getPathMatch(source)(url.replace(/\/$/, "")),
     );
+    expect(url.startsWith("/changelog/")).toBe(true);
+    expect(
+      rewrite &&
+        compileNonPath(
+          rewrite.destination,
+          getPathMatch(rewrite.source)(url.replace(/\/$/, "")) || {},
+        ),
+    ).toBe(route);
+
+    const response = proxy(viaSentryIo(url, { "user-agent": CLAUDEBOT_UA }));
     await runAfter();
 
     expect(rewrittenTo(response)).toBeNull();
     expect(fetchMock).toHaveBeenCalledOnce();
     expect(JSON.parse(fetchMock.mock.calls[0][1].body)[0]).toMatchObject({
       host: "sentry.io",
-      path: "/changelog/seer-agent-updates/markdown/",
+      path: url,
     });
   });
 

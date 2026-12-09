@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { markdownViewUrl } from "@/lib/markdown-urls";
 import { CopyDropdown } from "./copyDropdown";
 
 interface CopyPageButtonProps {
@@ -17,8 +18,7 @@ export function CopyPageButton({ title, slug, content }: CopyPageButtonProps) {
     setPageUrl(`${window.location.origin}/changelog/${slug}`);
   }, [slug]);
 
-  // Under /changelog/, the only path sentry.io's nginx sends to this app.
-  const markdownUrl = `/changelog/${slug}/markdown/`;
+  const markdownUrl = markdownViewUrl(slug);
   const aiPrompt = encodeURIComponent(
     `Ask questions about this Sentry changelog entry: ${pageUrl}`,
   );
