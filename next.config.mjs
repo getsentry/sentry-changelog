@@ -1,4 +1,5 @@
 import { withSentryConfig } from "@sentry/nextjs/config";
+import { MARKDOWN_REWRITES } from "./src/lib/markdown-rewrites.mjs";
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -28,12 +29,7 @@ const nextConfig = {
   async rewrites() {
     return [
       { source: "/changelog/img/:path*", destination: "/img/:path*" },
-      // Public URLs of the Markdown copies (src/lib/markdown-urls.ts).
-      { source: "/changelog/markdown", destination: "/api/changelog/markdown" },
-      {
-        source: "/changelog/:slug/markdown",
-        destination: "/api/changelog/:slug/markdown",
-      },
+      ...MARKDOWN_REWRITES,
     ];
   },
   async redirects() {

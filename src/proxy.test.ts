@@ -17,6 +17,7 @@ vi.mock("next/server", async (importOriginal) => ({
 
 const { config, proxy } = await import("./proxy");
 const { markdownViewUrl } = await import("./lib/markdown-urls");
+const { MARKDOWN_REWRITES } = await import("./lib/markdown-rewrites.mjs");
 
 const matches = (url: string) => unstable_doesMiddlewareMatch({ config, url });
 
@@ -243,8 +244,8 @@ describe("proxy Profound reporting", () => {
     );
   });
 
-  // The URLs the View and Copy as Markdown buttons use, through the real
-  // next.config.mjs rewrites: sentry.io's nginx only forwards /changelog/.
+  // The URLs the View and Copy as Markdown buttons use, through the rewrites
+  // next.config.mjs applies: sentry.io's nginx only forwards /changelog/.
   it.each([
     [
       "a post",
@@ -254,9 +255,7 @@ describe("proxy Profound reporting", () => {
     ["the index", undefined, "/api/changelog/markdown"],
   ])("serves %s's Markdown copy from a /changelog/ URL and posts the visit once", async (_, slug, route) => {
     const url = markdownViewUrl(slug);
-    const nextConfig = (await import("../next.config.mjs")).default;
-    const rewrites = await nextConfig.rewrites();
-    const rewrite = rewrites.find(({ source }) =>
+    const rewrite = MARKDOWN_REWRITES.find(({ source }) =>
       getPathMatch(source)(url.replace(/\/$/, "")),
     );
     expect(url.startsWith("/changelog/")).toBe(true);
