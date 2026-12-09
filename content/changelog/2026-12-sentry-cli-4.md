@@ -3,7 +3,7 @@ title: "Sentry CLI 4.0: It's just `sentry` now"
 slug: sentry-cli-4
 summary: Sentry CLI v4 is a ground-up rewrite of sentry-cli. The command is now just sentry, and it lets you and your agents work with Sentry data from the terminal.
 broadcastCategory: announcement
-published: false
+published: true
 ---
 
 Sentry CLI v4 is a ground-up rewrite of `sentry-cli`, now in TypeScript, and the command is just `sentry`. It still uploads your source maps and debug files. Now you and your agents can also work with Sentry data from the terminal.
