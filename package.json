@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "@radix-ui/themes": "^3.3.0",
-    "@sentry/nextjs": "^11.23.0",
+    "@sentry/nextjs": "^11.25.0",
     "import-in-the-middle": "^1.15.0",
     "js-yaml": "^4.3.2",
     "next": "^16.4.5",
