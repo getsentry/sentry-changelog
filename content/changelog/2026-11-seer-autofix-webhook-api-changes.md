@@ -1,16 +1,17 @@
 ---
 title: "Upcoming changes to Seer Autofix webhooks and API"
 slug: seer-autofix-webhook-api-changes
-summary: Autofix will find the root cause and can write the fix and open a PR in one run, without separate steps. If you use Seer webhooks or the Autofix API, some events and fields change.
+summary: Starting January 12, 2027, Autofix will find the root cause and can write the fix and open a PR in one run, without separate steps. If you use Seer webhooks or the Autofix API, some events and fields change.
 categories:
   - AI
   - API
   - INTEGRATIONS
 broadcastCategory: announcement
 published: true
+date: 2026-12-10
 ---
 
-We're moving organizations to a new Autofix flow. You no longer need to tell Autofix to move on after each step. It finds the root cause and, if **Enable Code Generation** is on, goes on to write the fix and can open a PR. When Autofix isn't confident, it stops early and says why.
+Starting **January 12, 2027**, we're moving organizations to a new Autofix flow. You no longer need to tell Autofix to move on after each step. It finds the root cause and, if **Enable Code Generation** is on, goes on to write the fix and can open a PR. When Autofix isn't confident, it stops early and says why.
 
 If you use Autofix only in Sentry, you don't need to do anything. If you use Seer webhooks or the Autofix API, here's what changes once your organization moves.
 
