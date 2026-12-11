@@ -21,6 +21,7 @@ Settings are now grouped into three scopes: **Organization**, **Project**, and *
 
 - **Organization settings** show the organization you're editing. If you belong to more than one, switch organizations from the sidebar and stay on the same settings page.
 - **Project settings** have a project selector grouped into My Projects and Other Projects. Sentry remembers the last project you picked, so going from Organization to Project settings takes you back to where you were.
+- **Account settings** hold your personal settings, such as security, notifications, email addresses, and authorized apps. You can open them from your user avatar.
 
 ## Account settings and quick preferences in the user menu
 
