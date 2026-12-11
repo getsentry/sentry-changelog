@@ -17,7 +17,7 @@
     "lint:fix": "biome check --write .",
     "format": "biome format --write .",
     "changelog:validate": "node scripts/changelog/validate.mjs",
-    "spotlight": "spotlight",
+    "spotlight": "sentry local serve",
     "prepare": "simple-git-hooks"
   },
   "lint-staged": {
@@ -29,7 +29,7 @@
   "dependencies": {
     "@radix-ui/themes": "^3.3.0",
     "@sentry/agent-markdown": "^0.2.3",
-    "@sentry/nextjs": "^11.25.0",
+    "@sentry/nextjs": "^11.26.0",
     "import-in-the-middle": "^1.15.0",
     "js-yaml": "^4.3.2",
     "next": "^16.4.5",
@@ -49,7 +49,6 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.4.13",
-    "@spotlightjs/spotlight": "^4.11.8",
     "@tailwindcss/forms": "^0.5.11",
     "@tailwindcss/typography": "^0.5.19",
     "@types/hast": "^3.0.4",
@@ -62,13 +61,14 @@
     "@types/unist": "^3.0.3",
     "@vitejs/plugin-react": "^5.2.0",
     "autoprefixer": "^10.5.0",
-    "lint-staged": "^15.5.2",
+    "lint-staged": "^17.7.0",
     "postcss": "^8.5.25",
+    "sentry": "^4.8.0",
     "simple-git-hooks": "^2.13.1",
     "tailwindcss": "^3.4.19",
     "typescript": "^5.9.3",
-    "vite": "^7.3.6",
-    "vitest": "^4.1.5"
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12"
   },
   "volta": {
     "node": "22.23.4",
