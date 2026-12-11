@@ -149,14 +149,12 @@ describe("changelog files", () => {
     expect(xml).not.toContain("draft-filename");
   });
 
-  it("hides drafts, which need no date", async () => {
-    await writeFile(
-      path.join(contentDirectory, "draft.md"),
-      "---\ntitle: Draft\npublished: false\n---\nBody.\n",
-    );
+  it("rejects the old published flag, so a draft cannot go live by mistake", async () => {
+    await writeEntry("draft", { published: false });
 
-    expect(await utils.getChangelogs()).toEqual([]);
-    expect(await utils.getChangelog("draft")).toBeNull();
+    await expect(utils.getChangelogs()).rejects.toThrow(
+      /"published" is not supported/,
+    );
   });
 
   it("returns four recent entries sorted by publication date", async () => {

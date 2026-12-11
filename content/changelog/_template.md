@@ -31,13 +31,8 @@ platform:
 # Defaults to "feature" (New Feature) when omitted or null.
 # broadcastCategory: announcement
 
-# Optional. Defaults to true: the entry goes live when its pull request
-# merges. Set to false to merge a draft that stays hidden until you set it
-# back to true.
-# published: false
-
-# Required unless published is false. Publish date (YYYY-MM-DD). Controls
-# ordering.
+# Required. Publish date (YYYY-MM-DD). Controls ordering. The entry goes live
+# when its pull request merges.
 date: 2026-06-03
 
 # Optional. Email of the author. Not shown on the site.

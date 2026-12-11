@@ -5,7 +5,6 @@ summary: You can now connect Seer Agent to your Linear workspace and Supabase or
 categories:
   - AI
 broadcastCategory: feature
-published: true
 date: 2026-12-04
 author: dhrumil.parekh@sentry.io
 ---
