@@ -5,7 +5,6 @@ summary: The new Cloudflare Worker-Sentry integration automatically sends errors
 categories:
   - INTEGRATIONS
   - TEAM
-published: true
 date: '2023-09-28T20:42:27.000Z'
 ---
 

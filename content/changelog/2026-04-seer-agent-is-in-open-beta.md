@@ -3,7 +3,6 @@ title: Seer Agent is in open beta — ask it anything about your app
 slug: seer-agent-is-in-open-beta
 summary: 'Seer Agent is now in open beta. Ask anything about what''s happening in your application and get answers based on all the connected Sentry telemetry and context. '
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/tsaovNc-Seer_Helps_FullSize.jpeg
-published: true
 date: '2026-04-29T15:57:51.822Z'
 author: lindsay.piper@sentry.io
 ---

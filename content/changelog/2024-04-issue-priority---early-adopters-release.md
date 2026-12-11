@@ -4,7 +4,6 @@ slug: issue-priority---early-adopters-release
 summary: We're excited to announce the rollout of issue priority, a new feature that helps development teams streamline their workflow by intelligently surfacing critical errors.
 categories:
   - ISSUES
-published: true
 date: '2024-04-15T19:19:17.350Z'
 author: malachi.willey@sentry.io
 ---

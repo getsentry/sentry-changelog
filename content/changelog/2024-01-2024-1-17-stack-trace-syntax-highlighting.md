@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/stack-trace-synta
 categories:
   - ISSUES
   - UI/UX UPDATE
-published: true
 date: '2024-01-17T19:45:04.000Z'
 ---
 

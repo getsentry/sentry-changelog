@@ -8,7 +8,6 @@ categories:
   - PERFORMANCE
   - Tracing
 broadcastCategory: feature
-published: true
 date: '2026-07-08T16:30:35.582Z'
 author: sasha.blumenfeld@sentry.io
 ---

@@ -7,7 +7,6 @@ categories:
   - BETA
   - JAVASCRIPT
   - MOBILE
-published: true
 date: '2025-10-21T15:22:26.830Z'
 author: jasmin.kassas@sentry.io
 ---

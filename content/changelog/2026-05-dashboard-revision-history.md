@@ -4,7 +4,6 @@ slug: dashboard-revision-history
 summary: Dashboards now maintain a revision history of your most recent changes.
 categories:
   - DASHBOARDS
-published: true
 date: '2026-05-13T16:46:05.852Z'
 author: benjamin.coe@sentry.io
 ---

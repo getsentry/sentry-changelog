@@ -5,7 +5,6 @@ summary: "\r\nWhen you open a pull request in GitHub, Sentry will comment and in
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/MqNp5c8-z24jlnjyl98z2wed9zha13w86yon.webp
 categories:
   - INTEGRATIONS
-published: true
 date: '2024-02-14T08:06:13.656Z'
 author: dgriesser@sentry.io
 ---

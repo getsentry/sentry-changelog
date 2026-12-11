@@ -5,7 +5,6 @@ summary: Send your existing logs instrumented with Serilog to Sentry automatical
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/SGiFisc-LogsHeroImage.webp
 categories:
   - Logs
-published: true
 date: '2025-10-09T16:31:04.059Z'
 author: dhrumil.parekh@sentry.io
 ---

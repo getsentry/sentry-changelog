@@ -7,7 +7,6 @@ categories:
   - CI
   - FRONTEND
   - MOBILE
-published: true
 date: '2026-06-15T22:56:27.673Z'
 author: steve.zegalia@sentry.io
 ---

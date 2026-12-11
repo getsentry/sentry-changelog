@@ -2,7 +2,6 @@
 title: GitHub secret scanning notifications
 slug: github-secret-scanning
 summary: Sentry is now a GitHub secret scanning partner.
-published: true
 date: '2025-12-30T12:27:13.030Z'
 author: alex.tarasov@sentry.io
 ---

@@ -5,7 +5,6 @@ summary: "Sentry Logs search now supports regular expressions (regex), so that y
 categories:
   - Logs
 broadcastCategory: feature
-published: true
 date: '2026-10-09T18:41:35.124Z'
 author: allison.rogers@sentry.io
 ---

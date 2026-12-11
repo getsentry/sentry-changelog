@@ -4,7 +4,6 @@ slug: uptime-monitors-expanded-alert-configuration
 summary: "Uptime monitors now support custom configuration, so you can define what a successful check actually looks like. \r\n"
 categories:
   - UPTIME
-published: true
 date: '2026-03-16T22:01:18.416Z'
 author: allison.rogers@sentry.io
 ---

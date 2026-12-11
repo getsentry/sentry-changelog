@@ -4,7 +4,6 @@ slug: monitors--alerts-are-in-early-access
 summary: 'Sentry Alerts is splitting into two features — Monitors and Alerts — to give you more control over what you track and how your team gets notified. '
 categories:
   - Alerts
-published: true
 date: '2026-04-20T20:06:49.999Z'
 author: allison.rogers@sentry.io
 ---

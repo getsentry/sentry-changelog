@@ -5,7 +5,6 @@ summary: You can send your existing Pino and Consola logger based logging to Sen
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/3ep6Iik-LogsHeroImage.webp
 categories:
   - Logs
-published: true
 date: '2025-10-09T15:06:54.505Z'
 author: dhrumil.parekh@sentry.io
 ---

@@ -6,7 +6,6 @@ categories:
   - CODE COVERAGE
   - INTEGRATIONS
   - RELEASES
-published: true
 date: '2024-08-12T18:04:44.274Z'
 author: lindsay.piper@sentry.io
 ---

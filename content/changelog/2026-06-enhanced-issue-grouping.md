@@ -4,7 +4,6 @@ slug: enhanced-issue-grouping
 summary: "Sentry's AI issue grouping got a major upgrade. You'll see less noise in your issue feed, with 20% fewer duplicate issues and incorrect merges cut in half.\r\n"
 categories:
   - ISSUES
-published: true
 date: '2026-06-12T18:35:12.491Z'
 author: allison.rogers@sentry.io
 ---

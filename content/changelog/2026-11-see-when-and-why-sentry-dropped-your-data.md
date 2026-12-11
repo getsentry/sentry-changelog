@@ -5,7 +5,6 @@ summary: Quickly see when and why Sentry dropped error events, spans, logs, and 
 categories:
   - Explore
 broadcastCategory: feature
-published: true
 date: '2026-11-18T23:10:22.330Z'
 author: allison.rogers@sentry.io
 ---

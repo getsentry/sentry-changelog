@@ -5,7 +5,6 @@ summary: The JS SDK team is happy to announce the release of the latest version 
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/nextjs-sdk-now-supports-route-handlers.png
 categories:
   - SDKS
-published: true
 date: '2023-09-05T13:31:07.000Z'
 ---
 

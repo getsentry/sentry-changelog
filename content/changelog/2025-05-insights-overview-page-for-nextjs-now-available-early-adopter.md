@@ -5,7 +5,6 @@ summary: Get full-stack insights for Next.js projects and use the tree view to d
 categories:
   - EARLY ACCESS
   - INSIGHTS
-published: true
 date: '2025-05-21T06:50:16.734Z'
 author: simon.hellmayr@sentry.io
 ---

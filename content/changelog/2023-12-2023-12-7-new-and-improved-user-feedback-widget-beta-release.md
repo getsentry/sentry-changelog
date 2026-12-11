@@ -2,7 +2,6 @@
 title: New and Improved User Feedback Widget - Beta Release
 slug: 2023-12-7-new-and-improved-user-feedback-widget-beta-release
 summary: Our new and improved User Feedback product is now available to all organizations in open beta. The latest addition to User Feedback allows you to install a...
-published: true
 date: '2023-12-07T00:50:59.000Z'
 ---
 

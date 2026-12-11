@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/p0ywT-A-solidjs.p
 categories:
   - JAVASCRIPT
   - SDKS
-published: true
 date: '2024-06-19T16:30:00.480Z'
 author: andrei.borza@sentry.io
 ---

@@ -5,7 +5,6 @@ summary: Sentry will comment on recent pull requests suspected of causing issues
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/sentry-comments-on-merged-pull-requests.jpg
 categories:
   - INTEGRATIONS
-published: true
 date: '2023-07-07T03:38:20.000Z'
 ---
 

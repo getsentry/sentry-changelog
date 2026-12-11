@@ -5,7 +5,6 @@ summary: You can now forward logs from platforms like Cloudflare, Vercel, Heroku
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/Z_ZInVw-0525-blog-new-logs.jpg
 categories:
   - Logs
-published: true
 date: '2025-11-10T22:33:53.126Z'
 author: aprasad@sentry.io
 ---

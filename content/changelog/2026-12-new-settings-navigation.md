@@ -5,7 +5,6 @@ summary: The main entry point to Settings is now in the organization menu, and s
 categories:
   - FRONTEND
 broadcastCategory: feature
-published: true
 date: 2026-12-03
 ---
 

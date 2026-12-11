@@ -4,7 +4,7 @@ import {
   parseAsInteger,
   parseAsString,
 } from "nuqs/server";
-import type { CategoryModel } from "@/server/db/schema";
+import type { Category } from "@/server/utils";
 
 export const feedParsers = {
   search: parseAsString,
@@ -35,7 +35,7 @@ export type ChangelogSummary = {
   slug: string;
   summary: string;
   publishedAt: string;
-  categories: CategoryModel[];
+  categories: Category[];
   month: string;
   searchText: string;
 };

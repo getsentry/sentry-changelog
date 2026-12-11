@@ -5,7 +5,6 @@ summary: "We've added 10 newly documented endpoints and cleaned up the ones deve
 categories:
   - AI/ML
   - API
-published: true
 date: '2026-06-08T17:59:34.831Z'
 author: allison.rogers@sentry.io
 ---

@@ -6,7 +6,6 @@ categories:
   - ISSUES
   - PERFORMANCE
   - UI/UX UPDATE
-published: true
 date: '2025-03-25T17:44:57.383Z'
 author: scott.cooper@sentry.io
 ---

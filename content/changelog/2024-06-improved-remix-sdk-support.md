@@ -6,7 +6,6 @@ categories:
   - JAVASCRIPT
   - PERFORMANCE
   - SDKS
-published: true
 date: '2024-06-19T14:55:39.386Z'
 author: steven.eubank@sentry.io
 ---

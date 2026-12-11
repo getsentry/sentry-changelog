@@ -2,7 +2,6 @@
 title: Ingestion IP Addresses are Changing
 slug: ingestion-ip-addresses-are-changing
 summary: We are changing the list of IP addresses that are used for event ingestion
-published: true
 date: '2025-11-20T13:39:08.975Z'
 author: bojan.oro@sentry.io
 ---

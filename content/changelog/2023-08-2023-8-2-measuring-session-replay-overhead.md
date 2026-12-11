@@ -5,7 +5,6 @@ summary: If you’re wondering how Session Replay impacts the overhead of your a
 categories:
   - REPLAY
   - SDKS
-published: true
 date: '2023-08-02T17:11:51.000Z'
 ---
 

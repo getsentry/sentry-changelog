@@ -6,7 +6,6 @@ categories:
   - ERROR MONITORING
   - ISSUES
   - UI/UX UPDATE
-published: true
 date: '2023-09-21T17:19:17.000Z'
 ---
 

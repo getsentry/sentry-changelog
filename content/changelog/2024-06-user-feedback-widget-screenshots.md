@@ -5,7 +5,6 @@ summary: 'End-users can send screenshots as part of their feedback to provide mo
 categories:
   - JAVASCRIPT
   - REPLAY
-published: true
 date: '2024-06-05T17:39:10.729Z'
 author: catherine.lee@sentry.io
 ---

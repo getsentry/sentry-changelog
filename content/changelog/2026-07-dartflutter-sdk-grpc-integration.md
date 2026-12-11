@@ -8,7 +8,6 @@ platform:
   - dart
   - flutter
 broadcastCategory: feature
-published: true
 date: '2026-07-15T17:15:48.931Z'
 author: giancarlo.buenaflor@sentry.io
 ---

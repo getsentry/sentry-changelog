@@ -5,7 +5,6 @@ summary: Sentry will automatically set up code mappings for your Python, Javascr
 categories:
   - INTEGRATIONS
   - ISSUES
-published: true
 date: '2023-03-10T17:31:23.000Z'
 ---
 

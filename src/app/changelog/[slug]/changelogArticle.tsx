@@ -1,5 +1,5 @@
 import * as Sentry from "@sentry/nextjs";
-import { cacheLife, cacheTag } from "next/cache";
+import { cacheLife } from "next/cache";
 import Link from "next/link";
 import { compileMDX } from "next-mdx-remote/rsc";
 import type { ReactNode } from "react";
@@ -8,7 +8,6 @@ import { ChangelogImage } from "@/client/components/changelogImage";
 import { CopyPageButton } from "@/client/components/copyPageButton";
 import { DateComponent } from "@/client/components/date";
 import { ShareButtons } from "@/client/components/shareButtons";
-import { changelogTag } from "@/server/changelog-cache";
 import { mdxOptions } from "@/server/mdxOptions";
 import type { getChangelog } from "@/server/utils";
 
@@ -119,7 +118,6 @@ async function ArticleBody({
 }) {
   "use cache";
   cacheLife("max");
-  cacheTag("changelog-detail", changelogTag(slug));
   try {
     const compiled = await compileMDX({
       source: content ?? "No content found.",

@@ -4,7 +4,6 @@ slug: anomaly-detection-metrics-alerts-beta
 summary: Anomaly alerts make metrics-based alerts easier to create and more flexible, by automatically detecting thresholds and adjusting them based on seasonality. They are now available in open beta.
 categories:
   - Alerts
-published: true
 date: '2025-03-25T19:31:16.876Z'
 author: alessandro.segala@sentry.io
 ---

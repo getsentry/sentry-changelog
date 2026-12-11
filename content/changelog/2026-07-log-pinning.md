@@ -4,7 +4,6 @@ slug: log-pinning
 summary: You can now pin important log lines while debugging.
 categories:
   - Logs
-published: true
 date: '2026-07-21T17:27:50.982Z'
 author: benjamin.coe@sentry.io
 ---

@@ -7,7 +7,6 @@ categories:
   - ERROR MONITORING
   - JAVASCRIPT
   - SDKS
-published: true
 date: '2024-11-07T10:53:41.885Z'
 author: steven.eubank@sentry.io
 ---

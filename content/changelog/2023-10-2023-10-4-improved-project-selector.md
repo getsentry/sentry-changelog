@@ -7,7 +7,6 @@ categories:
   - FRONTEND
   - ISSUES
   - UI/UX UPDATE
-published: true
 date: '2023-10-03T22:37:46.000Z'
 ---
 

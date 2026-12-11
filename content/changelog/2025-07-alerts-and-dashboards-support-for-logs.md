@@ -4,7 +4,6 @@ slug: alerts-and-dashboards-support-for-logs
 summary: "You can now define alerts and build dashboards based on log queries — now available to all beta Logs users.\r\n"
 categories:
   - Logs
-published: true
 date: '2025-07-23T22:25:51.576Z'
 author: sasha.blumenfeld@sentry.io
 ---

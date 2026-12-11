@@ -7,7 +7,6 @@ categories:
   - ISSUES
   - TEAM
   - UI/UX UPDATE
-published: true
 date: '2023-05-02T16:38:38.000Z'
 ---
 

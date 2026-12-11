@@ -10,7 +10,6 @@ categories:
   - MOBILE
   - PERFORMANCE
   - SDKS
-published: true
 date: '2025-02-18T10:07:39.175Z'
 author: alexander.dinauer@sentry.io
 ---

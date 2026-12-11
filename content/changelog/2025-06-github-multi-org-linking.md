@@ -2,7 +2,6 @@
 title: Link multiple Sentry orgs to the same GitHub account
 slug: github-multi-org-linking
 summary: Users with multiple Sentry orgs can now link to the same GitHub account
-published: true
 date: '2025-06-06T17:04:29.649Z'
 author: alessandro.segala@sentry.io
 ---

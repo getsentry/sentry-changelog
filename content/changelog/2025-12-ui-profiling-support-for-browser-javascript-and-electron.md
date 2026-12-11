@@ -5,7 +5,6 @@ summary: UI Profiling is now supported in the Sentry Browser JavaScript and Elec
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/hdbEGyI-github_sdk_js.webp
 categories:
   - PROFILING
-published: true
 date: '2025-12-01T17:25:26.807Z'
 author: aprasad@sentry.io
 ---

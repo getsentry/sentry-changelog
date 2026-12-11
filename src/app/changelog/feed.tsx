@@ -1,13 +1,12 @@
 import * as Sentry from "@sentry/nextjs";
 import type { Root, RootContent } from "hast";
-import { cacheLife, cacheTag } from "next/cache";
+import { cacheLife } from "next/cache";
 import Link from "next/link";
 import { compileMDX } from "next-mdx-remote/rsc";
 import { Fragment } from "react";
 import { Article } from "@/client/components/article";
 import { ChangelogFilters, FeedPagination } from "@/client/components/list";
 import { type FeedQuery, getFeedPage } from "@/lib/changelog-feed";
-import { changelogTag } from "@/server/changelog-cache";
 import { getChangelogSummaries } from "@/server/utils";
 
 const stripLinks = () => (tree: Root) => {
@@ -24,7 +23,6 @@ const stripLinks = () => (tree: Root) => {
 async function Summary({ slug, summary }: { slug: string; summary: string }) {
   "use cache";
   cacheLife("max");
-  cacheTag("changelog-detail", changelogTag(slug));
   try {
     const { content } = await compileMDX({
       source: summary,
@@ -42,7 +40,6 @@ async function Summary({ slug, summary }: { slug: string; summary: string }) {
 
 export async function ChangelogFeed({ query }: { query: FeedQuery }) {
   "use cache";
-  cacheTag("changelogs");
   const result = getFeedPage(await getChangelogSummaries(), query);
 
   return (

@@ -4,7 +4,6 @@ slug: explore-and-dashboard-previews-in-slack
 summary: Sentry's Slack integration now provides previews for additional charts.
 categories:
   - INTEGRATIONS
-published: true
 date: '2026-05-28T15:25:56.930Z'
 author: benjamin.coe@sentry.io
 ---

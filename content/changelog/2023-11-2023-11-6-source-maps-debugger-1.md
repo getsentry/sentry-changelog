@@ -7,7 +7,6 @@ categories:
   - ISSUES
   - JAVASCRIPT
   - MOBILE
-published: true
 date: '2023-11-06T09:42:38.000Z'
 ---
 

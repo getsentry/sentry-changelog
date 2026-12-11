@@ -5,7 +5,6 @@ summary: Automated Test Selection intelligently chooses which tests to run based
 categories:
   - BETA
   - CODE COVERAGE
-published: true
 date: '2023-10-17T17:16:50.000Z'
 ---
 

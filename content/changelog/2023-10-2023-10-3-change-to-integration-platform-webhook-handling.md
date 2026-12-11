@@ -2,7 +2,6 @@
 title: Change to Integration Platform Webhook Handling
 slug: 2023-10-3-change-to-integration-platform-webhook-handling
 summary: If you are subscribing to Sentry's Webhooks then your server should respond within 1 second. Otherwise, the response is considered a timeout. If a webhook...
-published: true
 date: '2023-10-03T16:13:57.000Z'
 ---
 

@@ -5,7 +5,6 @@ summary: Seer agent just got a lot more powerful. Now you can have the agent man
 categories:
   - AI
   - Seer
-published: true
 date: '2026-09-29T15:11:49.966Z'
 author: peter.mccarron@sentry.io
 ---

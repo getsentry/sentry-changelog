@@ -2,7 +2,6 @@
 title: Remix 2.x release support
 slug: 2023-9-21-remix-2-x-release-support
 summary: The Sentry Remix SDK now officially supports Remix v2, with our 7.70.0 release ! Since the announcement of Remix V2 stable release, we are happy to confirm...
-published: true
 date: '2023-09-21T18:09:05.000Z'
 ---
 

@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/EIc8PYM-sentry_so
 categories:
   - JAVASCRIPT
   - SDKS
-published: true
 date: '2024-09-10T07:19:02.719Z'
 author: andrei.borza@sentry.io
 ---

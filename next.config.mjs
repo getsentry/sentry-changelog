@@ -10,6 +10,8 @@ const nextConfig = {
     "/changelog": ["./content/changelog/**/*"],
     "/changelog/**": ["./content/changelog/**/*"],
     "/api/changelog/**": ["./content/changelog/**/*"],
+    "/api/changelogs": ["./content/changelog/**/*"],
+    "/api/changelogs/**": ["./content/changelog/**/*"],
   },
   images: {
     remotePatterns: [

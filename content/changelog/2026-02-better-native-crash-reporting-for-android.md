@@ -7,7 +7,6 @@ categories:
   - ANDROID
   - ERROR MONITORING
   - MOBILE
-published: true
 date: '2026-02-17T13:47:49.150Z'
 author: roman.zavarnitsyn@sentry.io
 ---

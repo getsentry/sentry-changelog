@@ -4,7 +4,6 @@ slug: subscription-page-updates
 summary: "We’ve refreshed the Subscription experience to make it easier to understand your usage, see upcoming billing cycles, and manage your plan. \r\n"
 categories:
   - BILLING AND SPEND
-published: true
 date: '2025-11-03T18:18:03.581Z'
 author: sasha.blumenfeld@sentry.io
 ---

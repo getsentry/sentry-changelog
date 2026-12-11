@@ -5,7 +5,6 @@ summary: "We've improved the context and formatting of Slack alerts to help deve
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/Rpnz7LM-Screenshot%202024-03-28%20at%209.40.02%20AM.png
 categories:
   - INTEGRATIONS
-published: true
 date: '2024-03-28T16:25:19.842Z'
 author: dhrumil.parekh@sentry.io
 ---

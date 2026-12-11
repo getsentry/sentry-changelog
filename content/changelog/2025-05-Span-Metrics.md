@@ -3,7 +3,6 @@ title: Trace Explorer with Span Metrics - Generally Available
 slug: Span-Metrics
 summary: Browse Span/Trace samples and aggregate any span based attribute to compute metrics on the fly without cardinality constraints
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/_PIJDLM-0824_DTSD-961-tracing-crime-board-hero.webp
-published: true
 date: '2025-05-13T15:38:19.711Z'
 author: dhrumil.parekh@sentry.io
 ---

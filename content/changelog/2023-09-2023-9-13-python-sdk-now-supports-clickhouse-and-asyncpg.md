@@ -5,7 +5,6 @@ summary: 'Sentry''s Python SDK now supports: ClickHouse and asyncpg'
 categories:
   - PERFORMANCE
   - SDKS
-published: true
 date: '2023-09-13T12:45:16.000Z'
 ---
 

@@ -11,7 +11,6 @@ platform:
   - node-cloudflare-pages
   - node-cloudflare-workers
 broadcastCategory: sdk_update
-published: true
 date: '2026-07-31'
 ---
 

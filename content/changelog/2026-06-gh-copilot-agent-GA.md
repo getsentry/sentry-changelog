@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/Seer_Helps_FullSi
 categories:
   - Seer
 broadcastCategory: feature
-published: true
 date: '2026-06-30T18:16:31.519Z'
 author: sasha.blumenfeld@sentry.io
 ---

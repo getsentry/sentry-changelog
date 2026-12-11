@@ -5,7 +5,6 @@ summary: 8.6.0 of the Sentry React and Next.js SDKs add support for React 19 and
 categories:
   - ERROR MONITORING
   - JAVASCRIPT
-published: true
 date: '2024-06-17T12:13:33.107Z'
 author: steven.eubank@sentry.io
 ---

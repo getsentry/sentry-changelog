@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/ZtL7EXk-firefox-i
 categories:
   - FRONTEND
   - PERFORMANCE
-published: true
 date: '2025-01-10T17:11:23.558Z'
 author: benjamin.coe@sentry.io
 ---

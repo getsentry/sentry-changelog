@@ -5,7 +5,6 @@ summary: At Sentry, we employ several measures to avoid Session Replay negativel
 categories:
   - REPLAY
   - SDKS
-published: true
 date: '2023-06-16T18:05:14.000Z'
 ---
 

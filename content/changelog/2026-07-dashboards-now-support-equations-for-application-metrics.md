@@ -5,7 +5,6 @@ summary: 'You can now add visualizations to Custom Dashboards based on Applicati
 categories:
   - DASHBOARDS
   - METRICS
-published: true
 date: '2026-07-07T15:11:56.034Z'
 author: benjamin.coe@sentry.io
 ---

@@ -6,7 +6,6 @@ categories:
   - ANDROID
   - JAVA
   - SOURCE CONTEXT
-published: true
 date: '2026-04-30T12:27:26.171Z'
 author: roman.zavarnitsyn@sentry.io
 ---

@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/IPa499k-CleanShot
 categories:
   - FRONTEND
   - MOBILE
-published: true
 date: '2026-05-05T22:57:41.571Z'
 author: max.topolsky@sentry.io
 ---

@@ -5,7 +5,6 @@ summary: Today we are excited to launch an update to the Queries tool that will 
 categories:
   - BACKEND
   - PERFORMANCE
-published: true
 date: '2023-12-20T21:34:24.000Z'
 ---
 

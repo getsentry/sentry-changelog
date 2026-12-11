@@ -2,7 +2,6 @@
 title: Seer Agent in Slack requires updated permissions
 slug: seer-agent-in-slack-requires-updated-permissions
 summary: To access Seer Agent through Slack, update Slack permissions
-published: true
 date: '2026-04-29T15:58:04.600Z'
 author: lindsay.piper@sentry.io
 ---

@@ -2,7 +2,6 @@
 title: Session Replay for Mobile Is Now Generally Available
 slug: session-replay-for-mobile-is-now-generally-available
 summary: Session Replay for mobile is now generally available. It captures everything from device type, taps and swipes, to the cryptic gestures that somehow manage to crash your app.
-published: true
 date: '2025-01-15T16:32:52.548Z'
 author: sasha.blumenfeld@sentry.io
 ---

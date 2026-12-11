@@ -5,7 +5,6 @@ summary: Replay now has Web Vital breadcrumbs, which show the Web Vital score as
 categories:
   - JAVASCRIPT
   - REPLAY
-published: true
 date: '2024-09-12T18:13:04.141Z'
 author: catherine.lee@sentry.io
 ---

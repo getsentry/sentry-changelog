@@ -6,7 +6,6 @@ image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/oPZc-0Y-Screensho
 categories:
   - FRONTEND
   - PERFORMANCE
-published: true
 date: '2024-03-12T16:29:30.075Z'
 author: zoe.chou@sentry.io
 ---

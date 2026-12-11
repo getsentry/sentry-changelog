@@ -5,7 +5,6 @@ summary: The JavaScript SDK now supports the Long Animation Frames API for perfo
 categories:
   - JAVASCRIPT
   - SDKS
-published: true
 date: '2024-08-15T18:45:32.692Z'
 author: kevin.liu@sentry.io
 ---

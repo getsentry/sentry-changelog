@@ -2,7 +2,6 @@
 title: Sentry JavaScript SDK 9.13.0
 slug: sentry-javascript-sdk-9130
 summary: Sentry's JavaScript SDK version 9.13.0 includes new features and fixes for Sentry Logging, MCP instrumentation, Cloudflare, Bun, and more!
-published: true
 date: '2025-04-16T14:26:54.935Z'
 author: aprasad@sentry.io
 ---

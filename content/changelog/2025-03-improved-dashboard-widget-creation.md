@@ -3,7 +3,6 @@ title: Improved dashboard widget creation
 slug: improved-dashboard-widget-creation
 summary: We’ve redesigned the Dashboards widget builder to make creating and editing widgets faster, allowing you to quickly visualize and refine your data without disrupting your workflow.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/cM0DJ-0-New_Widget_Builder.png
-published: true
 date: '2025-03-13T17:44:13.607Z'
 author: alexandra.cota@sentry.io
 ---

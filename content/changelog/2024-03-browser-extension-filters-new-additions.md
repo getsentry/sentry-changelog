@@ -5,7 +5,6 @@ summary: We've added three more browser extension filters. Noisy Google translat
 categories:
   - FRONTEND
   - ISSUES
-published: true
 date: '2024-03-25T16:35:22.422Z'
 author: scott.cooper@sentry.io
 ---

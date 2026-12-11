@@ -5,7 +5,6 @@ summary: 'We enriched the available information on the Stats page, so you can ea
 categories:
   - BILLING AND SPEND
   - STATS
-published: true
 date: '2024-07-23T13:58:32.536Z'
 author: alexandra.cota@sentry.io
 ---

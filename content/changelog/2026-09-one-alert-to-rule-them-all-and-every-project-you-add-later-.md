@@ -5,7 +5,6 @@ summary: "A single alert can now be triggered by an issue in any one of your pro
 categories:
   - Alerts
 broadcastCategory: feature
-published: true
 date: '2026-09-24T16:19:31.194Z'
 author: allison.rogers@sentry.io
 ---

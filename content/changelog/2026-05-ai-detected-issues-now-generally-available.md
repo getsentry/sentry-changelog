@@ -4,7 +4,6 @@ slug: ai-detected-issues-now-generally-available
 summary: "Sentry can use AI to analyze your traces and logs to detect issues that traditional pattern-matching would miss, like database inefficiencies, blocking operations, and security concerns.\r\n"
 categories:
   - ISSUES
-published: true
 date: '2026-05-27T18:07:34.520Z'
 author: allison.rogers@sentry.io
 ---
