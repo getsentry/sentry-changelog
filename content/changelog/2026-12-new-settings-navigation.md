@@ -22,8 +22,8 @@ Settings are now grouped into three scopes: **Organization**, **Project**, and *
 - **Organization settings** show the organization you're editing. If you belong to more than one, switch organizations from the sidebar and stay on the same settings page.
 - **Project settings** have a project selector grouped into My Projects and Other Projects. Sentry remembers the last project you picked, so going from Organization to Project settings takes you back to where you were.
 
-## Quick preferences in the user menu
+## Account settings and quick preferences in the user menu
 
-Click your user avatar to change your theme (light, dark, or system) or time format (12-hour or 24-hour) without leaving the page you're on.
+Click your user avatar in the bottom-left corner and pick **Settings** to open your account settings. The same menu lets you change your theme (light, dark, or system) or time format (12-hour or 24-hour) without leaving the page you're on.
 
 A short tour points out where everything moved the first time you see the new navigation.
