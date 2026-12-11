@@ -38,12 +38,7 @@ function isSupportedHost(src: string) {
     const url = new URL(src);
     return (
       url.protocol === "https:" &&
-      (url.hostname.endsWith(".public.blob.vercel-storage.com") ||
-        [
-          "images.ctfassets.net",
-          "lh7-qw.googleusercontent.com",
-          "lh3.googleusercontent.com",
-        ].includes(url.hostname))
+      url.hostname.endsWith(".public.blob.vercel-storage.com")
     );
   } catch {
     return false;
