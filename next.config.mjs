@@ -1,4 +1,5 @@
 import { withSentryConfig } from "@sentry/nextjs/config";
+import { MARKDOWN_REWRITES } from "./src/lib/markdown-rewrites.mjs";
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -28,7 +29,10 @@ const nextConfig = {
   // sentry.io only proxies /changelog/ to this app, so entry images in
   // public/img need a path under it. See src/server/rehype-changelog-asset-paths.ts.
   async rewrites() {
-    return [{ source: "/changelog/img/:path*", destination: "/img/:path*" }];
+    return [
+      { source: "/changelog/img/:path*", destination: "/img/:path*" },
+      ...MARKDOWN_REWRITES,
+    ];
   },
   async redirects() {
     return [
