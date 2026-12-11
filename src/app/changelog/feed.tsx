@@ -7,6 +7,7 @@ import { Fragment } from "react";
 import { Article } from "@/client/components/article";
 import { ChangelogFilters, FeedPagination } from "@/client/components/list";
 import { type FeedQuery, getFeedPage } from "@/lib/changelog-feed";
+import remarkStripUnsafeHtml from "@/server/remark-strip-unsafe-html";
 import { getChangelogSummaries } from "@/server/utils";
 
 const stripLinks = () => (tree: Root) => {
@@ -26,7 +27,12 @@ async function Summary({ slug, summary }: { slug: string; summary: string }) {
   try {
     const { content } = await compileMDX({
       source: summary,
-      options: { mdxOptions: { rehypePlugins: [stripLinks] } },
+      options: {
+        mdxOptions: {
+          remarkPlugins: [remarkStripUnsafeHtml],
+          rehypePlugins: [stripLinks],
+        },
+      },
     });
     return content;
   } catch (error) {
