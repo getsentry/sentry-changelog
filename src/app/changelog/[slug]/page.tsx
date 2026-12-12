@@ -1,29 +1,18 @@
 import type { Metadata, ResolvingMetadata } from "next";
-import { cacheTag } from "next/cache";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getServerSession } from "next-auth/next";
 import { ChangelogImage } from "@/client/components/changelogImage";
 import { DateComponent } from "@/client/components/date";
-import { authOptions } from "@/server/authOptions";
-import type { ChangelogModel as Changelog } from "@/server/db/schema";
 import {
+  type Changelog,
   getChangelog,
   getChangelogs,
   getRecentChangelogs,
 } from "@/server/utils";
 import { ChangelogArticle } from "./changelogArticle";
 
-// Newly published slugs remain available on demand after this build.
 export async function generateStaticParams() {
-  const changelogs = await getChangelogs();
-  // Next 16.3 uses the first validation path's resume cache for on-demand
-  // routes. Validate a reserved, missing slug first so that fallback cannot
-  // retain a real article's build-time body after targeted revalidation.
-  return [
-    { slug: "__empty_changelog__" },
-    ...changelogs.map(({ slug }) => ({ slug })),
-  ];
+  return (await getChangelogs()).map(({ slug }) => ({ slug }));
 }
 
 export async function generateMetadata(
@@ -35,14 +24,6 @@ export async function generateMetadata(
   try {
     changelog = await getChangelog(params.slug);
   } catch (_e) {
-    return { title: (await parent).title };
-  }
-
-  if (
-    changelog &&
-    !changelog.published &&
-    !(await getServerSession(authOptions))
-  ) {
     return { title: (await parent).title };
   }
 
@@ -68,13 +49,6 @@ export default async function ChangelogEntry(props: {
     notFound();
   }
 
-  if (!changelog.published) {
-    const session = await getServerSession(authOptions);
-    if (!session) {
-      notFound();
-    }
-  }
-
   return (
     <ChangelogArticle changelog={changelog}>
       <RecentEntries slug={params.slug} />
@@ -84,7 +58,6 @@ export default async function ChangelogEntry(props: {
 
 async function RecentEntries({ slug }: { slug: string }) {
   "use cache";
-  cacheTag("changelog-recent");
   const relatedEntries = (await getRecentChangelogs())
     .filter((entry) => entry.slug !== slug)
     .slice(0, 3);

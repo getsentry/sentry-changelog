@@ -1,0 +1,23 @@
+---
+title: Recommended Event in Issue Details
+slug: 2023-8-17-recommended-event-in-issue-details
+summary: Issues are getting smarter! Instead of always showing you the latest event, Sentry curates an event with the most context to give you the best shot at debugging your problem.
+categories:
+  - ISSUES
+  - UI/UX UPDATE
+date: '2023-08-17T18:58:42.000Z'
+---
+
+Issue details now default to displaying the most recent and complete event data. With this update, we’ll automatically surface events with an associated replay, profile, or trace to give you all the rich context you need to solve critical problems.
+
+We use the following criteria in determining the recommended event:
+
+* **Recency**: The recommended event is never more than 7 days older than the latest event
+
+* **Relevance**: The recommended event takes into account what terms you've searched for on your way to the issue
+
+* **Content**: The recommended event prioritizes events that contain debugging tools such as replays, profiles, and traces
+
+![](https://cslswue7zohm4cat.public.blob.vercel-storage.com/recommended-event-in-issue-details-1.jpg)
+
+If you have feedback, let us know in our [GitHub discussion](https://github.com/getsentry/sentry/discussions/54522)!

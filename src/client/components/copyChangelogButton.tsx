@@ -1,13 +1,14 @@
 "use client";
 
 import { useState } from "react";
+import { markdownViewUrl } from "@/lib/markdown-urls";
 import { CopyDropdown } from "./copyDropdown";
 
 export function CopyChangelogButton() {
   const [copied, setCopied] = useState(false);
   const [loading, setLoading] = useState(false);
 
-  const markdownUrl = "/api/changelog/markdown";
+  const markdownUrl = markdownViewUrl();
   const aiPrompt = encodeURIComponent(
     "Ask questions about Sentry's changelog: https://sentry.io/changelog/",
   );

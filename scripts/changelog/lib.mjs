@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { load } from "js-yaml";
@@ -5,6 +6,30 @@ import { load } from "js-yaml";
 export const CONTENT_DIR = path.join(process.cwd(), "content", "changelog");
 
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+// Live entries created in the old admin UI before the kebab-case rule. Their
+// slugs are public URLs, so they keep them. Do not add new slugs here.
+const LEGACY_SLUGS = new Set([
+  "-surface-sentry-context-while-debugging-your-own-site-with-the-dev-toolbar",
+  "ai-agent-monitoring--open-beta",
+  "build-dashboard-widgets-for-your-metrics---open-beta",
+  "compare-queries-in-trace-explorer--early-adopters",
+  "debug-hydration-errors-with-our-diff-tool---now-generally-available",
+  "debug-issues-better-with-feature-flag-context---now-in-beta",
+  "gh-copilot-agent-GA",
+  "issue-priority---early-adopters-release",
+  "logs-in-sentry---open-beta",
+  "mcp-monitoring---generally-available",
+  "monitors--alerts--now-generally-available",
+  "monitors--alerts-are-in-early-access",
+  "one-alert-to-rule-them-all-and-every-project-you-add-later-",
+  "query-your-traces-using-natural-language---available-for-early-adopters",
+  "redesigned-conversations-view-",
+  "replay-ai-summaries--now-available-for-early-adopters",
+  "serilog-integration-for-net-",
+  "session-replay--quality-of-life-updates",
+  "Span-Metrics",
+  "turso--sentry-trace-slow-queries-and-capture-sqlite-errors",
+]);
 const FRONTMATTER_RE = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/;
 
 /**
@@ -66,11 +91,29 @@ export async function loadChangelogFiles(dir = CONTENT_DIR) {
 }
 
 /**
+ * Ids from the old database: { changelogs: slug -> id, categories: name -> id }.
+ * getsentry matches "What's New" broadcasts by the entry id, so these must not
+ * change.
+ */
+export async function loadLegacyIds(dir = CONTENT_DIR) {
+  return JSON.parse(await readFile(path.join(dir, "legacy-ids.json"), "utf8"));
+}
+
+/** The entry's public id: its old database id, or a hash of its slug. */
+export function entryId(slug, legacyIds) {
+  return (
+    legacyIds.changelogs[slug] ??
+    createHash("sha256").update(slug).digest("hex").slice(0, 24)
+  );
+}
+
+/**
  * Validate parsed entries. Returns an array of error strings (empty == valid).
  */
-export function validateEntries(entries) {
+export function validateEntries(entries, legacyIds) {
   const errors = [];
   const seenSlugs = new Map();
+  const seenIds = new Map();
 
   for (const entry of entries) {
     const { filename, slug, frontmatter, content } = entry;
@@ -88,10 +131,6 @@ export function validateEntries(entries) {
       errors.push(
         `${prefix} "title" is required and must be a non-empty string`,
       );
-    } else if (frontmatter.title.length > 255) {
-      // Mirrors the VarChar(255) column limit so overflows fail validation
-      // rather than blowing up mid-sync.
-      errors.push(`${prefix} "title" must be 255 characters or fewer`);
     }
 
     // Guard the type first: YAML can parse `slug: 123` as a number, which
@@ -99,12 +138,10 @@ export function validateEntries(entries) {
     if (typeof slug !== "string") {
       errors.push(`${prefix} "slug" must be a string`);
     } else {
-      if (!SLUG_RE.test(slug)) {
+      if (!SLUG_RE.test(slug) && !LEGACY_SLUGS.has(slug)) {
         errors.push(
           `${prefix} slug "${slug}" must be kebab-case (lowercase letters, digits, hyphens)`,
         );
-      } else if (slug.length > 255) {
-        errors.push(`${prefix} slug "${slug}" must be 255 characters or fewer`);
       }
       if (seenSlugs.has(slug)) {
         errors.push(
@@ -112,6 +149,17 @@ export function validateEntries(entries) {
         );
       } else {
         seenSlugs.set(slug, filename);
+      }
+    }
+
+    if (typeof slug === "string") {
+      const id = entryId(slug, legacyIds);
+      if (seenIds.has(id)) {
+        errors.push(
+          `${prefix} duplicate id "${id}" (also used in ${seenIds.get(id)})`,
+        );
+      } else {
+        seenIds.set(id, filename);
       }
     }
 
@@ -135,25 +183,15 @@ export function validateEntries(entries) {
         frontmatter.categories.some((c) => typeof c !== "string")
       ) {
         errors.push(`${prefix} "categories" must be a list of strings`);
-      } else if (frontmatter.categories.some((c) => c.length > 255)) {
-        // Mirrors the Category.name VarChar(255) limit so an overflow fails
-        // validation rather than rolling back the whole sync transaction.
-        errors.push(`${prefix} each category must be 255 characters or fewer`);
       }
     }
 
-    if (
-      frontmatter.published !== undefined &&
-      typeof frontmatter.published !== "boolean"
-    ) {
-      errors.push(`${prefix} "published" must be a boolean`);
-    }
-
-    if (
-      frontmatter.deleted !== undefined &&
-      typeof frontmatter.deleted !== "boolean"
-    ) {
-      errors.push(`${prefix} "deleted" must be a boolean`);
+    for (const key of ["published", "deleted"]) {
+      if (frontmatter[key] !== undefined) {
+        errors.push(
+          `${prefix} "${key}" is not supported: every entry on main is live. Keep a draft in an open pull request, and delete the file to remove an entry.`,
+        );
+      }
     }
 
     const dateValue = frontmatter.date ?? frontmatter.publishedAt;
@@ -164,6 +202,8 @@ export function validateEntries(entries) {
       errors.push(
         `${prefix} "date" (${dateValue}) is not a valid date (use YYYY-MM-DD)`,
       );
+    } else if (dateValue === undefined) {
+      errors.push(`${prefix} "date" is required`);
     }
 
     if (
@@ -193,15 +233,19 @@ export function validateEntries(entries) {
         errors.push(
           `${prefix} "platform" must be a list of platform slug strings`,
         );
-      } else if (frontmatter.platform.some((p) => p.length > 255)) {
-        errors.push(
-          `${prefix} each platform slug must be 255 characters or fewer`,
-        );
       }
     }
 
-    if (!frontmatter.deleted && content.trim() === "") {
+    if (content.trim() === "") {
       errors.push(`${prefix} body content is empty`);
+    }
+  }
+
+  for (const slug of Object.keys(legacyIds.changelogs)) {
+    if (!seenSlugs.has(slug)) {
+      errors.push(
+        `legacy-ids.json: no entry has the slug "${slug}". If you renamed it, rename the key too, so the entry keeps its id.`,
+      );
     }
   }
 

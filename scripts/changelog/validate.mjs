@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-import { loadChangelogFiles, validateEntries } from "./lib.mjs";
+import { loadChangelogFiles, loadLegacyIds, validateEntries } from "./lib.mjs";
 
 async function main() {
   const entries = await loadChangelogFiles();
-  const errors = validateEntries(entries);
+  const errors = validateEntries(entries, await loadLegacyIds());
 
   if (errors.length > 0) {
     console.error(

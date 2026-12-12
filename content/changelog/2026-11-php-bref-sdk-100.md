@@ -10,7 +10,6 @@ platform:
   - php-laravel
   - php-symfony
 broadcastCategory: sdk_update
-published: true
 date: 2026-11-18
 ---
 

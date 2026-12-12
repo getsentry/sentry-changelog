@@ -17,25 +17,21 @@ export async function GET() {
   const allChangelogs = await getChangelogs();
 
   if (allChangelogs) {
-    allChangelogs
-      .filter((changelog) => {
-        return changelog.publishedAt !== null;
-      })
-      .map((changelog) => {
-        return feed.item({
-          title: changelog.title,
-          description:
-            changelog.summary ??
-            (changelog.content && `${changelog.content?.slice(0, 100)}...`) ??
-            "",
-          url: `https://sentry.io/changelog/${changelog.slug}`,
-          categories:
-            changelog.categories.map((category) => {
-              return category.name;
-            }) || [],
-          date: changelog.publishedAt!,
-        });
+    allChangelogs.map((changelog) => {
+      return feed.item({
+        title: changelog.title,
+        description:
+          changelog.summary ??
+          (changelog.content && `${changelog.content?.slice(0, 100)}...`) ??
+          "",
+        url: `https://sentry.io/changelog/${changelog.slug}`,
+        categories:
+          changelog.categories.map((category) => {
+            return category.name;
+          }) || [],
+        date: changelog.publishedAt,
       });
+    });
   }
 
   return new Response(feed.xml({ indent: true }), {

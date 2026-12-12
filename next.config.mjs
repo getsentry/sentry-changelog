@@ -1,4 +1,5 @@
 import { withSentryConfig } from "@sentry/nextjs/config";
+import { MARKDOWN_REWRITES } from "./src/lib/markdown-rewrites.mjs";
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
@@ -9,6 +10,8 @@ const nextConfig = {
     "/changelog": ["./content/changelog/**/*"],
     "/changelog/**": ["./content/changelog/**/*"],
     "/api/changelog/**": ["./content/changelog/**/*"],
+    "/api/changelogs": ["./content/changelog/**/*"],
+    "/api/changelogs/**": ["./content/changelog/**/*"],
   },
   images: {
     remotePatterns: [
@@ -16,25 +19,23 @@ const nextConfig = {
         protocol: "https",
         hostname: "*.public.blob.vercel-storage.com",
       },
-      ...[
-        "images.ctfassets.net",
-        "lh7-qw.googleusercontent.com",
-        "lh3.googleusercontent.com",
-      ].map((hostname) => ({ protocol: "https", hostname })),
     ],
   },
   // sentry.io only proxies /changelog/ to this app, so entry images in
   // public/img need a path under it. See src/server/rehype-changelog-asset-paths.ts.
   async rewrites() {
-    return [{ source: "/changelog/img/:path*", destination: "/img/:path*" }];
+    return [
+      { source: "/changelog/img/:path*", destination: "/img/:path*" },
+      ...MARKDOWN_REWRITES,
+    ];
   },
   async redirects() {
     return [
       // sentry.io/changelog/ is the canonical URL, so send pages on
       // changelog.sentry.dev there. sentry.io proxies to this app through
-      // sentry-changelog.sentry.dev, which keeps serving pages. The API, admin,
-      // auth and static files stay on changelog.sentry.dev: getsentry,
-      // NextAuth and sentry.io pages load them from there.
+      // sentry-changelog.sentry.dev, which keeps serving pages. The API and
+      // static files stay on changelog.sentry.dev: getsentry and sentry.io
+      // pages load them from there.
       {
         source: "/",
         has: [{ type: "host", value: "changelog.sentry.dev" }],
@@ -42,7 +43,7 @@ const nextConfig = {
         permanent: true,
       },
       {
-        source: "/changelog/:path((?!_admin).*)",
+        source: "/changelog/:path(.*)",
         has: [{ type: "host", value: "changelog.sentry.dev" }],
         destination: "https://sentry.io/changelog/:path",
         permanent: true,

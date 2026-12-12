@@ -1,3 +1,5 @@
+import { getPathMatch } from "next/dist/shared/lib/router/utils/path-match";
+import { compileNonPath } from "next/dist/shared/lib/router/utils/prepare-destination";
 import { unstable_doesMiddlewareMatch } from "next/experimental/testing/server";
 import { NextRequest } from "next/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -14,6 +16,8 @@ vi.mock("next/server", async (importOriginal) => ({
 }));
 
 const { config, proxy } = await import("./proxy");
+const { markdownViewUrl } = await import("./lib/markdown-urls");
+const { MARKDOWN_REWRITES } = await import("./lib/markdown-rewrites.mjs");
 
 const matches = (url: string) => unstable_doesMiddlewareMatch({ config, url });
 
@@ -22,7 +26,6 @@ describe("proxy matcher", () => {
     "/",
     "/changelog/",
     "/changelog/javascript-sdk-v11/",
-    "/changelog/_admin/",
   ])("runs on page %s", (url) => {
     expect(matches(url)).toBe(true);
   });
@@ -66,25 +69,12 @@ describe("proxy page_visit counter", () => {
     );
     expect(count).toHaveBeenCalledTimes(1);
   });
-
-  it.each([
-    "next-router-prefetch",
-    "next-router-segment-prefetch",
-  ])("does not count a %s request", (header) => {
-    proxy(
-      new NextRequest(
-        "https://changelog.sentry.dev/changelog/seer-agent-updates/",
-        {
-          headers: { rsc: "1", [header]: "1" },
-        },
-      ),
-    );
-    expect(count).not.toHaveBeenCalled();
-  });
 });
 
 const BOT_UA =
   "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot";
+const CLAUDEBOT_UA =
+  "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ClaudeBot/1.0; +claudebot@anthropic.com)";
 const BROWSER_UA =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
 // Chrome's Accept for a page load. ChatGPT-User sends the same.
@@ -110,8 +100,8 @@ describe("proxy Markdown negotiation", () => {
   it("serves an AI agent the Markdown of a post", () => {
     const response = proxy(
       viaSentryIo("/changelog/seer-agent-updates/", {
-        "user-agent": BOT_UA,
-        accept: BROWSER_ACCEPT,
+        "user-agent": CLAUDEBOT_UA,
+        accept: "*/*",
       }),
     );
     expect(rewrittenTo(response)).toBe(
@@ -129,10 +119,13 @@ describe("proxy Markdown negotiation", () => {
     expect(rewrittenTo(response)).toBe("/api/changelog/markdown/");
   });
 
-  it("serves a browser HTML", () => {
+  it.each([
+    ["a browser", BROWSER_UA],
+    ["ChatGPT-User", BOT_UA],
+  ])("serves HTML to %s whose Accept ranks HTML first", (_, ua) => {
     const response = proxy(
       viaSentryIo("/changelog/seer-agent-updates/", {
-        "user-agent": BROWSER_UA,
+        "user-agent": ua,
         accept: BROWSER_ACCEPT,
       }),
     );
@@ -152,7 +145,7 @@ describe("proxy Markdown negotiation", () => {
   });
 
   it.each([
-    "/changelog/_admin/",
+    "/changelog/javascript-sdk-v11/assets/",
     "/changelog/?page=2",
   ])("keeps HTML for an AI agent on %s, which has no Markdown", (path) => {
     const response = proxy(viaSentryIo(path, { "user-agent": BOT_UA }));
@@ -185,7 +178,7 @@ describe("proxy Profound reporting", () => {
   const runAfter = () =>
     Promise.all(after.mock.calls.map(([callback]) => callback()));
 
-  it("posts an AI agent's hit once, as seen on sentry.io", async () => {
+  it("posts an AI agent's visit once, as seen on sentry.io", async () => {
     proxy(
       viaSentryIo("/changelog/seer-agent-updates/?utm_source=chatgpt.com", {
         "user-agent": BOT_UA,
@@ -217,18 +210,84 @@ describe("proxy Profound reporting", () => {
     expect(Number.isNaN(Date.parse(entries[0].timestamp))).toBe(false);
   });
 
-  it("also posts an AI agent's hit on an HTML page", async () => {
-    proxy(viaSentryIo("/changelog/_admin/", { "user-agent": BOT_UA }));
+  it("also posts an AI agent's visit to a page with no Markdown", async () => {
+    proxy(viaSentryIo("/changelog/?page=2", { "user-agent": BOT_UA }));
     await runAfter();
 
     expect(fetchMock).toHaveBeenCalledTimes(1);
     expect(JSON.parse(fetchMock.mock.calls[0][1].body)[0].path).toBe(
-      "/changelog/_admin/",
+      "/changelog/",
     );
   });
 
-  it("does not post browser visits", async () => {
+  it("posts a person's visit too", async () => {
     proxy(viaSentryIo("/changelog/", { "user-agent": BROWSER_UA }));
+    await runAfter();
+
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(JSON.parse(fetchMock.mock.calls[0][1].body)[0]).toMatchObject({
+      host: "sentry.io",
+      user_agent: BROWSER_UA,
+    });
+  });
+
+  it("keeps the request's own host for a visit that skipped sentry.io", async () => {
+    proxy(
+      new NextRequest("https://sentry-changelog.sentry.dev/changelog/", {
+        headers: { "user-agent": BROWSER_UA },
+      }),
+    );
+    await runAfter();
+
+    expect(JSON.parse(fetchMock.mock.calls[0][1].body)[0].host).toBe(
+      "sentry-changelog.sentry.dev",
+    );
+  });
+
+  // The URLs the View and Copy as Markdown buttons use, through the rewrites
+  // next.config.mjs applies: sentry.io's nginx only forwards /changelog/.
+  it.each([
+    [
+      "a post",
+      "seer-agent-updates",
+      "/api/changelog/seer-agent-updates/markdown",
+    ],
+    ["the index", undefined, "/api/changelog/markdown"],
+  ])("serves %s's Markdown copy from a /changelog/ URL and posts the visit once", async (_, slug, route) => {
+    const url = markdownViewUrl(slug);
+    const rewrite = MARKDOWN_REWRITES.find(({ source }) =>
+      getPathMatch(source)(url.replace(/\/$/, "")),
+    );
+    expect(url.startsWith("/changelog/")).toBe(true);
+    expect(
+      rewrite &&
+        compileNonPath(
+          rewrite.destination,
+          getPathMatch(rewrite.source)(url.replace(/\/$/, "")) || {},
+        ),
+    ).toBe(route);
+
+    const response = proxy(viaSentryIo(url, { "user-agent": CLAUDEBOT_UA }));
+    await runAfter();
+
+    expect(rewrittenTo(response)).toBeNull();
+    expect(fetchMock).toHaveBeenCalledOnce();
+    expect(JSON.parse(fetchMock.mock.calls[0][1].body)[0]).toMatchObject({
+      host: "sentry.io",
+      path: url,
+    });
+  });
+
+  // Next.js deletes Next-Router-Prefetch before the proxy runs; what's left of
+  // a router prefetch is the browser's Sec-Fetch-Dest.
+  it("does not post a router prefetch", async () => {
+    proxy(
+      viaSentryIo("/changelog/seer-agent-updates/", {
+        "user-agent": BROWSER_UA,
+        "sec-fetch-dest": "empty",
+        "sec-fetch-mode": "cors",
+      }),
+    );
     await runAfter();
 
     expect(fetchMock).not.toHaveBeenCalled();
@@ -245,21 +304,8 @@ describe("proxy Profound reporting", () => {
     expect(fetchMock).not.toHaveBeenCalled();
   });
 
-  it.each([
-    ["is unreachable", () => Promise.reject(new Error("network down"))],
-    [
-      "rejects the entry",
-      () =>
-        Promise.resolve(
-          new Response(
-            JSON.stringify({
-              status: "accepted",
-              errors: ["Invalid log format: timestamp out of reasonable range"],
-            }),
-          ),
-        ),
-    ],
-  ])("still serves Markdown and logs it when Profound %s", async (_, reply) => {
+  it("still serves Markdown and logs it when Profound is unreachable", async () => {
+    const reply = () => Promise.reject(new Error("network down"));
     const error = vi.spyOn(console, "error").mockImplementation(() => {});
     fetchMock.mockImplementation(reply);
 

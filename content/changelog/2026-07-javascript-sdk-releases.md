@@ -8,25 +8,15 @@ platform:
   - javascript
   - node
   - react-native
+  - node-cloudflare-pages
+  - node-cloudflare-workers
 broadcastCategory: sdk_update
-published: false
-date: 2026-07-31
-author: rahulchhabria@sentry.io
+date: '2026-07-31'
 ---
 
-Releases covered:
-
-| Version | Date | Link |
-|---------|------|------|
-| 10.68.0 | 2026-07-24 | [Release notes](https://github.com/getsentry/sentry-javascript/releases/tag/10.68.0) |
-| 10.67.0 | 2026-07-20 | [Release notes](https://github.com/getsentry/sentry-javascript/releases/tag/10.67.0) |
-| 10.66.0 | 2026-07-16 | [Release notes](https://github.com/getsentry/sentry-javascript/releases/tag/10.66.0) |
-| 10.65.0 | 2026-07-10 | [Release notes](https://github.com/getsentry/sentry-javascript/releases/tag/10.65.0) |
-| 10.64.0 | 2026-07-07 | [Release notes](https://github.com/getsentry/sentry-javascript/releases/tag/10.64.0) |
-| 10.63.0 | 2026-07-01 | [Release notes](https://github.com/getsentry/sentry-javascript/releases/tag/10.63.0) |
-
 ## TL;DR
-
+- New `instrumentAgentWithSentry` API for Cloudflare Agents. works like `instrumentDurableObjectWithSentry`, plus spans for `@callable` RPC methods and automatic conversationId
+- Cloudflare Agents are auto-instrumented when building with the Sentry Vite plugin (including classes extending `Agent`, like `McpAgent` or `AIChatAgent`)
 - SvelteKit 3 is supported with automatic version detection — client pageload/navigation tracing and server-side native tracing work alongside SvelteKit 2 with no Sentry setup changes.
 - New `@sentry/cloudflare/nodejs_compat` entrypoint unlocks Node SDK features on Workers with the `nodejs_compat` flag, including `prismaIntegration` and Vercel AI v7.
 - Node now uses Sentry's minimal OpenTelemetry tracer provider by default for lower overhead; opt back into the full provider with `openTelemetryBasicTracerProvider: true`.
@@ -35,6 +25,8 @@ Releases covered:
 ## Release notes
 
 ### New Features
+
+10.69.0 adds instrumentAgentWithSentry for Cloudflare Agents. It works like instrumentDurableObjectWithSentry for Agent classes from the agents SDK, but also creates spans for @callable RPC methods and automatically sets conversationId from the agent's name. When building with the Sentry Vite plugin, Agents get instrumented automatically with no extra setup.
 
 10.67.0 adds support for the SvelteKit 3 pre-release. Client-side pageload and navigation tracing and server-side native tracing work for both SvelteKit 2 and 3; the SDK detects your kit version and picks the right implementation automatically, so no Sentry-specific setup changes are required.
 

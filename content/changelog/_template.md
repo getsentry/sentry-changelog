@@ -14,7 +14,7 @@ summary: A short description of what changed and why it matters.
 # Optional. Absolute URL or path to the hero image.
 image: https://example.com/hero.png
 
-# Optional. Category tags. Created automatically if they don't exist yet.
+# Optional. Category tags.
 categories:
   - Performance
   - Web
@@ -22,7 +22,7 @@ categories:
 # Optional. Platform slugs to scope this entry (e.g. "javascript-react",
 # "python-django"). Mirrors getsentry's broadcast targeting dropdown.
 # Leave empty (or omit) to show to all platforms.
-# Valid slugs are defined in src/lib/platforms.ts.
+# Valid slugs are getsentry's platform list (GETTING_STARTED_DOCS_PLATFORMS).
 platform:
   - javascript-react
 
@@ -31,14 +31,11 @@ platform:
 # Defaults to "feature" (New Feature) when omitted or null.
 # broadcastCategory: announcement
 
-# Optional. Defaults to false. Set to true to make the entry live.
-published: false
-
-# Optional. Publish date (YYYY-MM-DD). If omitted on a published entry,
-# the merge date is used. Set this to control ordering.
+# Required. Publish date (YYYY-MM-DD). Controls ordering. The entry goes live
+# when its pull request merges.
 date: 2026-06-03
 
-# Optional. Email of an existing user to attribute as author.
+# Optional. Email of the author. Not shown on the site.
 author: you@sentry.io
 ---
 

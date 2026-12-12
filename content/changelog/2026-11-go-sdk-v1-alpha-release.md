@@ -14,7 +14,6 @@ platform:
   - go-iris
   - go-negroni
 broadcastCategory: sdk_update
-published: true
 date: 2026-11-05
 author: giannis.gkiortzis@sentry.io
 ---

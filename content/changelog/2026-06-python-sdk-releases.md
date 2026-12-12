@@ -7,19 +7,8 @@ categories:
 platform:
   - python
 broadcastCategory: sdk_update
-published: true
-date: 2026-06-30
-author: rahulchhabria@sentry.io
+date: '2026-06-30'
 ---
-
-Releases covered:
-
-| Version | Date | Link |
-|---------|------|------|
-| 2.64.0 | 2026-06-30 | [Release notes](https://github.com/getsentry/sentry-python/releases/tag/2.64.0) |
-| 2.63.0 | 2026-06-16 | [Release notes](https://github.com/getsentry/sentry-python/releases/tag/2.63.0) |
-| 2.62.0 | 2026-06-08 | [Release notes](https://github.com/getsentry/sentry-python/releases/tag/2.62.0) |
-| 2.61.1 | 2026-06-01 | [Release notes](https://github.com/getsentry/sentry-python/releases/tag/2.61.1) |
 
 ## TL;DR
 
