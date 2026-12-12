@@ -4,10 +4,20 @@ import { getChangelogs } from "@/server/utils";
 
 const MAX_SEARCH_LENGTH = 100;
 const MAX_CATEGORY_LENGTH = 100;
+const DATE_ONLY = /^\d{4}-\d{2}-\d{2}$/;
 
 function isValidDate(str: string): boolean {
   const date = Date.parse(str);
   return !Number.isNaN(date);
+}
+
+function isAfterUpperBound(publishedAt: number, to: string): boolean {
+  const cutoff = new Date(to);
+  if (DATE_ONLY.test(to)) {
+    cutoff.setUTCDate(cutoff.getUTCDate() + 1);
+    return publishedAt >= cutoff.getTime();
+  }
+  return publishedAt > cutoff.getTime();
 }
 
 function sanitizeSearch(term: string): string {
@@ -45,7 +55,6 @@ export async function GET(request: Request) {
     }
 
     const fromTime = from ? new Date(from).getTime() : null;
-    const toTime = to ? new Date(to).getTime() : null;
     const term = search?.replace(/\s+/g, " ").toLowerCase();
 
     const changelogs = (await getChangelogs())
@@ -54,7 +63,7 @@ export async function GET(request: Request) {
         if (fromTime !== null && time < fromTime) {
           return false;
         }
-        if (toTime !== null && time > toTime) {
+        if (to && isAfterUpperBound(time, to)) {
           return false;
         }
         if (

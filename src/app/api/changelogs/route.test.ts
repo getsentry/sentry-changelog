@@ -85,6 +85,32 @@ describe("GET /api/changelogs", () => {
     ]);
   });
 
+  it("includes the full UTC day for a date-only upper bound", async () => {
+    getChangelogs.mockResolvedValue([
+      entry("next-day", { publishedAt: new Date("2025-01-01T00:00:00Z") }),
+      entry("evening", { publishedAt: new Date("2024-12-31T18:30:00Z") }),
+      entry("midnight", { publishedAt: new Date("2024-12-31T00:00:00Z") }),
+      entry("before", { publishedAt: new Date("2024-12-30T23:00:00Z") }),
+    ]);
+
+    expect(await slugs("?from=2024-12-31&to=2024-12-31")).toEqual([
+      "evening",
+      "midnight",
+    ]);
+  });
+
+  it("keeps an explicit timestamp as an inclusive instant", async () => {
+    getChangelogs.mockResolvedValue([
+      entry("after", { publishedAt: new Date("2024-12-31T12:00:01Z") }),
+      entry("exact", { publishedAt: new Date("2024-12-31T12:00:00Z") }),
+      entry("before", { publishedAt: new Date("2024-12-31T11:59:59Z") }),
+    ]);
+
+    expect(
+      await slugs(`?to=${encodeURIComponent("2024-12-31T14:00:00+02:00")}`),
+    ).toEqual(["exact", "before"]);
+  });
+
   it.each([
     "from",
     "to",
