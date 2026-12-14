@@ -7,6 +7,7 @@ categories:
   - API
   - INTEGRATIONS
 broadcastCategory: announcement
+inProductWhatsNew: false
 date: 2026-12-15
 ---
 
