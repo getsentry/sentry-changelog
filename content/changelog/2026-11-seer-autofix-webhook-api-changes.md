@@ -8,7 +8,7 @@ categories:
   - INTEGRATIONS
 broadcastCategory: announcement
 published: true
-date: 2026-12-10
+date: 2026-12-15
 ---
 
 Starting **January 12, 2027**, we're moving organizations to a new Autofix flow. You no longer need to tell Autofix to move on after each step. It finds the root cause and, if **Enable Code Generation** is on, goes on to write the fix and can open a PR. When Autofix isn't confident, it stops early and says why.
