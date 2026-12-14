@@ -225,6 +225,13 @@ export function validateEntries(entries, legacyIds) {
       }
     }
 
+    if (
+      frontmatter.inProductWhatsNew !== undefined &&
+      typeof frontmatter.inProductWhatsNew !== "boolean"
+    ) {
+      errors.push(`${prefix} "inProductWhatsNew" must be true or false`);
+    }
+
     if (frontmatter.platform !== undefined) {
       if (
         !Array.isArray(frontmatter.platform) ||

@@ -50,6 +50,10 @@ export async function GET(request: Request) {
 
     const changelogs = (await getChangelogs())
       .filter((entry) => {
+        // getsentry copies every entry in this list into "What's New".
+        if (!entry.inProductWhatsNew) {
+          return false;
+        }
         const time = entry.publishedAt.getTime();
         if (fromTime !== null && time < fromTime) {
           return false;

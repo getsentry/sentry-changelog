@@ -105,6 +105,7 @@ describe("changelog files", () => {
       categories: [{ name: "MCP" }],
       platform: ["javascript"],
       broadcastCategory: "feature",
+      inProductWhatsNew: true,
     });
     expect(summaries).toHaveLength(1);
     expect(summaries[0]).toMatchObject({
@@ -154,6 +155,23 @@ describe("changelog files", () => {
 
     await expect(utils.getChangelogs()).rejects.toThrow(
       /"published" is not supported/,
+    );
+  });
+
+  it("keeps an entry with inProductWhatsNew false on the site", async () => {
+    await writeEntry("notice", { inProductWhatsNew: false });
+
+    expect(await utils.getChangelog("notice")).toMatchObject({
+      slug: "notice",
+      inProductWhatsNew: false,
+    });
+  });
+
+  it("rejects a inProductWhatsNew value that is not a boolean", async () => {
+    await writeEntry("notice", { inProductWhatsNew: "false" });
+
+    await expect(utils.getChangelogs()).rejects.toThrow(
+      /"inProductWhatsNew" must be true or false/,
     );
   });
 

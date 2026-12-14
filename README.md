@@ -26,6 +26,8 @@ The application will be available at [http://localhost:3000](http://localhost:30
 ### GET /api/changelogs
 
 Returns a list of published changelog entries. Supports filtering, search, and pagination.
+Entries with `inProductWhatsNew: false` are left out, because getsentry copies every entry
+in this list into Sentry's "What's New" panel.
 
 #### Query Parameters
 
