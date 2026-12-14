@@ -6,7 +6,6 @@ categories:
   - Security
   - API
 broadcastCategory: feature
-published: true
 date: 2026-12-09
 author: benjamin.coe@sentry.io
 ---
