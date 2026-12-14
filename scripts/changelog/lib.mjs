@@ -226,10 +226,10 @@ export function validateEntries(entries, legacyIds) {
     }
 
     if (
-      frontmatter.whatsNew !== undefined &&
-      typeof frontmatter.whatsNew !== "boolean"
+      frontmatter.inProductWhatsNew !== undefined &&
+      typeof frontmatter.inProductWhatsNew !== "boolean"
     ) {
-      errors.push(`${prefix} "whatsNew" must be true or false`);
+      errors.push(`${prefix} "inProductWhatsNew" must be true or false`);
     }
 
     if (frontmatter.platform !== undefined) {

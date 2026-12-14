@@ -46,7 +46,7 @@ Body content here…
 | `author`     | no       | Email of the author. Not shown on the site.                           |
 | `platform`   | no       | List of Sentry platform slugs (e.g. `javascript-react`, `python-django`). Scopes getsentry broadcast targeting to matching orgs. Empty = all platforms. Valid slugs are getsentry's platform list (`GETTING_STARTED_DOCS_PLATFORMS`). |
 | `broadcastCategory` | no | Controls the label pill in Sentry's "What's New" panel. One of: `announcement`, `feature`, `sdk_update`. Defaults to `feature` when omitted. |
-| `whatsNew`   | no       | `false` keeps the entry out of Sentry's "What's New" panel; it is still on the changelog site and RSS. Defaults to `true`. |
+| `inProductWhatsNew`   | no       | `false` keeps the entry out of Sentry's "What's New" panel; it is still on the changelog site and RSS. Defaults to `true`. |
 
 Files starting with `_` (like `_template.md`) or `.` are ignored.
 
@@ -71,7 +71,7 @@ once an hour. It matches entries by their `id` in
   "What's New" shows it a second time. If you must, add the new slug to
   `legacy-ids.json` with the old id (from `/api/changelogs/<old-slug>`).
 
-Set `whatsNew: false` before the entry merges to keep it out of "What's New".
+Set `inProductWhatsNew: false` before the entry merges to keep it out of "What's New".
 Such entries are left out of `/api/changelogs`, so getsentry never sees them.
 If getsentry already copied the entry, setting the flag later does not remove
 the broadcast: a Sentry admin must deactivate it.

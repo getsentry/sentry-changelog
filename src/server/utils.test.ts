@@ -105,7 +105,7 @@ describe("changelog files", () => {
       categories: [{ name: "MCP" }],
       platform: ["javascript"],
       broadcastCategory: "feature",
-      whatsNew: true,
+      inProductWhatsNew: true,
     });
     expect(summaries).toHaveLength(1);
     expect(summaries[0]).toMatchObject({
@@ -158,20 +158,20 @@ describe("changelog files", () => {
     );
   });
 
-  it("keeps an entry with whatsNew false on the site", async () => {
-    await writeEntry("notice", { whatsNew: false });
+  it("keeps an entry with inProductWhatsNew false on the site", async () => {
+    await writeEntry("notice", { inProductWhatsNew: false });
 
     expect(await utils.getChangelog("notice")).toMatchObject({
       slug: "notice",
-      whatsNew: false,
+      inProductWhatsNew: false,
     });
   });
 
-  it("rejects a whatsNew value that is not a boolean", async () => {
-    await writeEntry("notice", { whatsNew: "false" });
+  it("rejects a inProductWhatsNew value that is not a boolean", async () => {
+    await writeEntry("notice", { inProductWhatsNew: "false" });
 
     await expect(utils.getChangelogs()).rejects.toThrow(
-      /"whatsNew" must be true or false/,
+      /"inProductWhatsNew" must be true or false/,
     );
   });
 

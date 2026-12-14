@@ -33,7 +33,7 @@ platform:
 
 # Optional. Set to false to publish the entry on the changelog only, and keep
 # it out of Sentry's "What's New" panel. Defaults to true.
-# whatsNew: false
+# inProductWhatsNew: false
 
 # Required. Publish date (YYYY-MM-DD). Controls ordering. The entry goes live
 # when its pull request merges.
