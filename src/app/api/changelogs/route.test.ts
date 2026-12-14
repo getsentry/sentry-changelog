@@ -19,6 +19,7 @@ function entry(slug: string, fields: Partial<Changelog> = {}): Changelog {
     publishedAt: new Date("2024-01-15T00:00:00Z"),
     platform: [],
     broadcastCategory: null,
+    whatsNew: true,
     categories: [],
     ...fields,
   };
@@ -58,9 +59,19 @@ describe("GET /api/changelogs", () => {
         publishedAt: "2024-01-15T00:00:00.000Z",
         platform: ["javascript"],
         broadcastCategory: "feature",
+        whatsNew: true,
         categories: [{ id: "cat-1", name: "SDK", deleted: false }],
       },
     ]);
+  });
+
+  it("leaves out entries that opt out of What's New", async () => {
+    getChangelogs.mockResolvedValue([
+      entry("shown"),
+      entry("hidden", { whatsNew: false }),
+    ]);
+
+    expect(await slugs("")).toEqual(["shown"]);
   });
 
   it("filters by category name", async () => {

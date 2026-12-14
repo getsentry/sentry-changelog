@@ -21,6 +21,7 @@ export type Changelog = {
   publishedAt: Date;
   platform: string[];
   broadcastCategory: string | null;
+  whatsNew: boolean;
   categories: Category[];
 };
 
@@ -33,6 +34,7 @@ type ChangelogFile = {
     categories?: string[];
     platform?: string[];
     broadcastCategory?: string;
+    whatsNew?: boolean;
   };
   content: string;
 };
@@ -60,6 +62,7 @@ export async function getChangelogs(): Promise<Changelog[]> {
       publishedAt: resolveDate(frontmatter) as Date,
       platform: frontmatter.platform ?? [],
       broadcastCategory: frontmatter.broadcastCategory ?? null,
+      whatsNew: frontmatter.whatsNew ?? true,
       categories: [...new Set(frontmatter.categories ?? [])].map((name) => ({
         id: legacyIds.categories[name] ?? name,
         name,
