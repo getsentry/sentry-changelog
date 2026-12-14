@@ -25,7 +25,7 @@ Now the waterfall has a **Static page** or **Static part** row under the documen
 
 ![The trace waterfall with a Static part row under the document request, marked as rendered earlier and not on this timeline](/img/changelog/2026-12-trace-static-row.png)
 
-Select the row to open the **Server rendering** section. It shows the part rendered earlier and reused, and the part rendered for this page load. **Open trace** opens the trace of the earlier render.
+Select the row to open the **Server rendering** section. It shows the part rendered earlier and reused, and the part rendered for this page load. **Open trace** opens the trace of the earlier render. A page prerendered during the build shows no linked trace, because the build sends no spans.
 
 ![The Server rendering section of a partially static page, with the static part rendered earlier and reused, and the dynamic part rendered for this page load](/img/changelog/2026-12-server-rendering.png)
 
@@ -43,4 +43,4 @@ To find cache hits, search for [`span.op:cache.get cache.hit:true`](https://sent
 
 Upgrade the Sentry SDK to [11.15.0](https://github.com/getsentry/sentry-javascript/releases/tag/11.15.0) or later. You do not need to change your code.
 
-See the Next.js docs for [pageloads of cached pages](https://docs.sentry.io/platforms/javascript/guides/nextjs/tracing/#pageloads-of-cached-pages) and [`'use cache'` spans](https://docs.sentry.io/platforms/javascript/guides/nextjs/tracing/#use-cache-spans).
+See the Next.js docs for [pageloads of cached pages](https://docs.sentry.io/platforms/javascript/guides/nextjs/tracing/#pageloads-of-cached-pages) and [`'use cache'` spans](https://docs.sentry.io/platforms/javascript/guides/nextjs/tracing/#use-cache-spans). To learn why `'use cache'` may not cache on Vercel, read our [blog post](https://blog.sentry.io/nextjs-use-cache/).
