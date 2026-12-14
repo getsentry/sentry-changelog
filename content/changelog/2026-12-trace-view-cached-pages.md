@@ -11,7 +11,7 @@ platform:
   - javascript-nuxt
   - javascript-astro
 broadcastCategory: feature
-date: 2026-12-09
+date: 2026-12-14
 author: sigrid.huemer@sentry.io
 ---
 
