@@ -13,7 +13,7 @@ date: 2026-12-15
 
 Starting **January 12, 2027**, we're moving organizations to a new Autofix flow. You no longer need to tell Autofix to move on after each step. It finds the root cause and, if **Enable Code Generation** is on, goes on to write the fix and can open a PR. When Autofix isn't confident, it stops early and says why.
 
-If you use Autofix only in Sentry, you don't need to do anything. If you use Seer webhooks or the Autofix API, here's what changes once your organization moves.
+If you use Autofix only in Sentry, you don't need to do anything. If you use Seer webhooks, the Autofix API or the Sentry CLI, here's what changes once your organization moves.
 
 ## Webhooks
 
@@ -64,6 +64,11 @@ These changes apply to `/api/0/organizations/{organization_id_or_slug}/issues/{i
 - **Reading a run:** the root cause has `headline`, `cause`, and `relevant_repos`, a list of `owner/name` strings. `one_line_description`, `five_whys`, `reproduction_steps`, and `relevant_repo` are removed, and there's no plan. The `?llmFormat=markdown` export changes the same way.
 - **Starting a run:** if you don't send `stopping_point`, the run follows the project's **Open PRs** setting. It can open a PR if the setting is on, or stop at code changes if it's off. Either way, **Enable Code Generation** must be on for Autofix to write code. Before, it stopped at the root cause. Send `"stopping_point": "root_cause"` to keep the old behavior.
 - **Continuing a run:** sending `step` as `root_cause`, `solution`, or `code_changes` with a `run_id` returns `409`. Set `stopping_point` when you start the run instead.
+
+## Sentry CLI
+
+- Update the Sentry CLI to 0.51.0 or later. On older versions, `sentry issue plan` fails and `sentry issue explain` can time out.
+- `sentry issue plan` no longer writes a plan. It waits for the run and shows the root cause, the changed files and any PR, or why Autofix stopped. Its JSON output keeps `solution` as `null` and adds `code_changes`, `pull_requests` and `stop`.
 
 ## Coming later
 
