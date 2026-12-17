@@ -12,7 +12,7 @@ Sentry.init({
     Sentry.replayIntegration(),
     Sentry.thirdPartyErrorFilterIntegration({
       filterKeys: ["sentry-changelog"],
-      behaviour: "apply-tag-if-contains-third-party-frames",
+      behaviour: "drop-error-if-exclusively-contains-third-party-frames",
     }),
     Sentry.experimentalReportSdkConfigIntegration(),
   ],
