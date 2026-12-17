@@ -17,7 +17,7 @@ The model picker is in the Seer Agent chat window. Choose a model, like Opus, So
 
 Your pick is saved, and your next new chat starts on it. Once you send the first message, the chat keeps that model until it ends. Switching models mid-chat would mean paying to reprocess the whole conversation, so to try a different model, start a new chat.
 
-Larger models and higher effort use more tokens, so they use more Seer credit.
+Larger models and higher effort use more Seer credit.
 
 ## Set a default for your organization
 
