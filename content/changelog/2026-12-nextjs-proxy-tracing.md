@@ -12,7 +12,7 @@ date: 2026-12-21
 author: charly.gomez@sentry.io
 ---
 
-Your `proxy.ts` (or `middleware.ts`) runs first on almost every request, but in Sentry it often looked like a separate request. Now the proxy, the server render and the browser page load show up together in one trace.
+Your `proxy.ts` (or `middleware.ts`) runs first on almost every request, but in Sentry it always looked like a separate request. Now the proxy, the server render and the browser page load show up together in one trace.
 
 ## One trace instead of two
 
