@@ -18,13 +18,15 @@ Your `proxy.ts` (or `middleware.ts`) runs first on almost every request, but in 
 
 Since Next.js 16.4.3, Next.js passes the trace from the proxy to the render in a way the SDK did not read, so the proxy and the render ended up in two separate traces. This happened with `next start`, and on Vercel, where the proxy runs on its own.
 
-Now a request that comes in without a trace, such as a page load, gets one trace. The proxy span is the root. On a page load, the browser spans sit under it, and the server render sits under the browser request that triggered it. If the request already brings a trace from another service, the proxy and the render continue that trace, as before.
+Now a request that comes in without a trace, such as a page load, gets one trace. If the request already brings a trace from another service, the proxy and the render continue that trace, as before.
 
-![A trace with the proxy span middleware GET /users/[id] at the root, the browser page load under it, and the server render under the browser request](/img/changelog/2026-12-nextjs-proxy-one-trace.jpg)
+The trace view also shows a page load in the order it happened: the page load is at the top, and the proxy and the server render are together under the browser request that triggered them.
+
+![A trace with the page load at the root, and the proxy span middleware GET /users/[id] and the server render under the browser request](/img/changelog/2026-12-nextjs-proxy-one-trace.png)
 
 ## Proxy spans named after the route
 
-The proxy span names the whole trace, but every GET request showed up as just `middleware GET`. Now the proxy span is named after the route of the request, for example `middleware GET /users/[id]`.
+Every GET request through the proxy used to show up as just `middleware GET`. Now the proxy span is named after the route of the request, for example `middleware GET /users/[id]`.
 
 - **Sampling rules on routes work again.** The trace's sampling context carries the route name instead of `middleware GET`.
 - **Cleaner grouping.** `middleware GET` is no longer written to `http.route`, and proxy spans always have the `middleware` op.
