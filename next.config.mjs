@@ -5,6 +5,9 @@ import { MARKDOWN_REWRITES } from "./src/lib/markdown-rewrites.mjs";
 const nextConfig = {
   cacheComponents: true,
   trailingSlash: true,
+  // sentry.io proxies /changelog/ to this app, so load the JS and CSS chunks
+  // from /changelog/_next/. Next.js adds the rewrite to /_next/ itself.
+  assetPrefix: "/changelog",
   transpilePackages: ["next-mdx-remote"],
   outputFileTracingIncludes: {
     "/changelog": ["./content/changelog/**/*"],
@@ -14,6 +17,8 @@ const nextConfig = {
     "/api/changelogs/**": ["./content/changelog/**/*"],
   },
   images: {
+    // assetPrefix does not apply to the image optimizer.
+    path: "/changelog/_next/image",
     remotePatterns: [
       {
         protocol: "https",
@@ -23,9 +28,14 @@ const nextConfig = {
   },
   // sentry.io only proxies /changelog/ to this app, so entry images in
   // public/img need a path under it. See src/server/rehype-changelog-asset-paths.ts.
+  // The same applies to the menu icons in public/nav-icons.
   async rewrites() {
     return [
       { source: "/changelog/img/:path*", destination: "/img/:path*" },
+      {
+        source: "/changelog/nav-icons/:path*",
+        destination: "/nav-icons/:path*",
+      },
       ...MARKDOWN_REWRITES,
     ];
   },

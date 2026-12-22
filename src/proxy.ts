@@ -111,6 +111,6 @@ export function proxy(request: NextRequest) {
 // Page slugs are kebab-case, so no page path contains a dot.
 export const config = {
   matcher: [
-    "/((?!api|_next/static|_next/image|sentry-tunnel|changelog/sentry-tunnel|.*\\..*).*)",
+    "/((?!api|_next/static|_next/image|changelog/_next/image|sentry-tunnel|changelog/sentry-tunnel|.*\\..*).*)",
   ],
 };
