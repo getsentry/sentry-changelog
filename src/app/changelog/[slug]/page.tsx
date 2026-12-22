@@ -1,8 +1,6 @@
 import type { Metadata, ResolvingMetadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ChangelogImage } from "@/client/components/changelogImage";
-import { DateComponent } from "@/client/components/date";
+import { EntryRow, LIST_LABEL } from "@/client/components/entryRow";
 import {
   type Changelog,
   getChangelog,
@@ -63,33 +61,21 @@ async function RecentEntries({ slug }: { slug: string }) {
     .slice(0, 3);
   if (relatedEntries.length === 0) return null;
   return (
-    <section className="mt-16 pt-10 border-t border-blog-border">
-      <h2 className="text-sm font-semibold uppercase tracking-widest text-blog-muted mb-6">
+    <section aria-labelledby="recent-heading" className="pt-20">
+      <h2 className={LIST_LABEL} id="recent-heading">
         Recent entries
       </h2>
-      <div className="grid sm:grid-cols-3 gap-5">
+      <ul className="list-none p-0">
         {relatedEntries.map((entry) => (
-          <Link
-            key={entry.slug}
-            href={`/changelog/${entry.slug}`}
-            className="group block bg-white border border-blog-border rounded-xl overflow-hidden hover:shadow-md transition-shadow duration-200"
-          >
-            {entry.image && (
-              <ChangelogImage src={entry.image} alt={entry.title} />
-            )}
-            <div className="p-4">
-              <h3 className="text-sm font-semibold text-blog-text group-hover:text-blog-accent transition-colors duration-150 line-clamp-2">
-                {entry.title}
-              </h3>
-              {entry.publishedAt && (
-                <p className="mt-2 text-xs text-blog-muted">
-                  <DateComponent date={entry.publishedAt} />
-                </p>
-              )}
-            </div>
-          </Link>
+          <li key={entry.slug}>
+            <EntryRow
+              date={entry.publishedAt}
+              slug={entry.slug}
+              title={entry.title}
+            />
+          </li>
         ))}
-      </div>
+      </ul>
     </section>
   );
 }

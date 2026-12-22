@@ -1,8 +1,8 @@
 "use client";
 
-import Link from "next/link";
 import type { MouseEvent } from "react";
 import { serializeFeedQuery } from "@/lib/changelog-feed";
+import { ButtonLink } from "./ui/button";
 
 export function Pagination({
   totalPages,
@@ -53,61 +53,38 @@ export function Pagination({
     event.preventDefault();
     onPageNumberChange(page);
   };
-  const edgeClass =
-    "hidden md:flex items-center gap-2 px-6 py-3 font-sans text-xs font-bold text-center text-white uppercase rounded-lg hover:bg-white/10 active:bg-white/20";
   return (
     <nav
       aria-label="Changelog pages"
-      className="flex items-center justify-center gap-0 md:gap-4"
+      className="flex flex-wrap items-center justify-center gap-3"
     >
-      {currentPage > 1 ? (
-        <Link
-          href={href(currentPage - 1)}
-          onClick={(event) => navigate(event, currentPage - 1)}
-          className={edgeClass}
-        >
-          ← Previous
-        </Link>
-      ) : (
-        <span aria-disabled="true" className={`${edgeClass} opacity-50`}>
-          ← Previous
-        </span>
-      )}
-      <div className="flex items-center gap-0 md:gap-2">
-        {pages.map((page, index) =>
-          page === 0 ? (
-            <span
-              key={`ellipsis-${pages[index - 1]}`}
-              aria-hidden="true"
-              className="w-10 text-center text-white/60"
-            >
-              …
-            </span>
-          ) : (
-            <Link
-              key={page}
-              href={href(page)}
-              onClick={(event) => navigate(event, page)}
-              aria-current={page === currentPage ? "page" : undefined}
-              className={`inline-flex h-10 w-10 items-center justify-center select-none rounded-lg text-center font-sans text-xs font-medium text-white hover:bg-white/10 active:bg-white/20 ${page === currentPage ? "bg-white/20 shadow-md hover:bg-white/25" : ""}`}
-            >
-              {page}
-            </Link>
-          ),
-        )}
-      </div>
-      {currentPage < totalPages ? (
-        <Link
+      <ol className="flex list-none flex-wrap items-center justify-center gap-2 p-0 sm:gap-3">
+        {pages.map((page, index) => (
+          <li key={page || `ellipsis-${pages[index - 1]}`}>
+            {page === 0 ? (
+              <span aria-hidden="true">…</span>
+            ) : (
+              <ButtonLink
+                aria-current={page === currentPage ? "page" : undefined}
+                aria-label={`Page ${page}`}
+                href={href(page)}
+                onClick={(event) => navigate(event, page)}
+                variant={page === currentPage ? "secondary" : "outline"}
+              >
+                {page}
+              </ButtonLink>
+            )}
+          </li>
+        ))}
+      </ol>
+      {currentPage < totalPages && (
+        <ButtonLink
           href={href(currentPage + 1)}
           onClick={(event) => navigate(event, currentPage + 1)}
-          className={edgeClass}
+          variant="outline"
         >
-          Next →
-        </Link>
-      ) : (
-        <span aria-disabled="true" className={`${edgeClass} opacity-50`}>
-          Next →
-        </span>
+          Next page →
+        </ButtonLink>
       )}
     </nav>
   );
