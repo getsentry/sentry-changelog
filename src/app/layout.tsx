@@ -31,7 +31,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <PlausibleProvider domain="changelog.sentry.io" />
+        <PlausibleProvider domain="changelog.sentry.io" taggedEvents />
       </head>
       <body>
         <Theme accentColor="iris" grayColor="sand" radius="large" scaling="95%">

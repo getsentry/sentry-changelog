@@ -90,7 +90,10 @@ export async function ChangelogFeed({ query }: { query: FeedQuery }) {
             )}
           </div>
           <div className="hidden sm:block w-40 flex-shrink-0">
-            <div className="sticky top-[7rem] pt-6">
+            <div
+              className="sticky top-[calc(var(--fold,var(--header-height))+2rem)] pt-6"
+              data-reads-fold
+            >
               <ChangelogFilters query={query} months={result.months} />
             </div>
           </div>
