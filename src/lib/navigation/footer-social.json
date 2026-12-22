@@ -1,0 +1,40 @@
+{
+  "menuItems": [
+    {
+      "label": "Twitter Menu Button",
+      "destination": "https://x.com/sentry/",
+      "variant": "default",
+      "icon": {
+        "url": "/astro-assets/nav-icons/x-twitter.png",
+        "description": "X"
+      }
+    },
+    {
+      "label": "Github Social Menu Button",
+      "destination": "https://github.com/getsentry/",
+      "variant": "default",
+      "icon": {
+        "url": "/astro-assets/nav-icons/github.png",
+        "description": "github"
+      }
+    },
+    {
+      "label": "LinkedIn Menu Button",
+      "destination": "https://www.linkedin.com/company/getsentry/",
+      "variant": "default",
+      "icon": {
+        "url": "/astro-assets/nav-icons/linkedin.png",
+        "description": "LinkedIn"
+      }
+    },
+    {
+      "label": "Discord Menu Button",
+      "destination": "https://discord.gg/sentry",
+      "variant": "default",
+      "icon": {
+        "url": "/astro-assets/nav-icons/discord.png",
+        "description": "Discord"
+      }
+    }
+  ]
+}

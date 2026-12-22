@@ -2,7 +2,6 @@
 
 import "./siteNav.css";
 
-import localFont from "next/font/local";
 import { usePathname } from "next/navigation";
 import {
   type MouseEvent,
@@ -12,11 +11,7 @@ import {
   useRef,
   useState,
 } from "react";
-import {
-  decorateHref,
-  getMarketingParams,
-  type MarketingParams,
-} from "@/lib/navigation/link-params";
+import { decorateHref } from "@/lib/navigation/link-params";
 import type { MenuEntry } from "@/lib/navigation/types";
 import { DropdownMenu } from "./DropdownMenu";
 import { ChevronDown, SentryLogo } from "./icons";
@@ -24,16 +19,9 @@ import { NavButton } from "./NavButton";
 import { NavLink, NavPageContext } from "./NavLink";
 import { trackNavEvent } from "./track";
 import { useHeaderFold } from "./useHeaderFold";
+import { useMarketingParams } from "./useMarketingParams";
 import { useMobileSheet } from "./useMobileSheet";
 
-// The site's own Rubik files stop at weight 500, and the nav needs 700.
-const rubik = localFont({
-  src: "./rubik-latin-variable.woff2",
-  variable: "--font-site-nav",
-  weight: "300 900",
-});
-
-const NO_PARAMS: MarketingParams = new Map();
 const WELCOME_HREF = "https://sentry.io/welcome/";
 const BRANDING_HREF = "https://sentry.io/branding/";
 const DEMO_HREF = "https://sentry.io/demo/";
@@ -51,13 +39,7 @@ export function SiteNav({ entries }: { entries: MenuEntry[] }) {
   const backdropRef = useRef<HTMLDivElement>(null);
   const logoPointer = useRef("");
   const [pathname, setPathname] = useState<string>();
-  // Read once. Client-side navigations drop the query string, and the nav
-  // stays mounted across them, so links keep the landing page's params.
-  const [params, setParams] = useState(NO_PARAMS);
-
-  useEffect(() => {
-    setParams(getMarketingParams(window.location.href, document.referrer));
-  }, []);
+  const params = useMarketingParams();
 
   useHeaderFold(headerRef);
   useMobileSheet(headerRef, backdropRef);
@@ -83,7 +65,7 @@ export function SiteNav({ entries }: { entries: MenuEntry[] }) {
       <Suspense fallback={null}>
         <PathnameSync onChange={setPathname} />
       </Suspense>
-      <a className={`${rubik.variable} site-nav-skip`} href="#main-content">
+      <a className="site-nav-skip" href="#main-content">
         Skip to content
         <ChevronDown />
       </a>
@@ -94,7 +76,7 @@ export function SiteNav({ entries }: { entries: MenuEntry[] }) {
         hidden
         ref={backdropRef}
       />
-      <header className={`${rubik.variable} site-nav`} ref={headerRef}>
+      <header className="site-nav" ref={headerRef}>
         <div className="site-nav-bar">
           <NavLink
             aria-label="Sentry home"

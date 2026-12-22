@@ -1,0 +1,224 @@
+{
+  "menuItems": [
+    {
+      "entryTitle": "Footer Company Column",
+      "label": "Company",
+      "order": 0,
+      "menuItemsCollection": {
+        "items": [
+          {
+            "label": "About Menu Button",
+            "cta": "About",
+            "destination": "https://sentry.io/about/",
+            "variant": "default"
+          },
+          {
+            "label": "Blog Menu Button",
+            "cta": "Blog",
+            "destination": "https://blog.sentry.io/",
+            "variant": "default"
+          },
+          {
+            "label": "Careers Menu Button",
+            "cta": "Careers",
+            "destination": "https://sentry.io/careers/",
+            "variant": "default"
+          },
+          {
+            "label": "Contact Us Menu Button",
+            "cta": "Contact Us",
+            "destination": "https://sentry.io/contact/enterprise/",
+            "variant": "default"
+          },
+          {
+            "label": "Trust Menu Button",
+            "cta": "Trust",
+            "destination": "https://sentry.io/trust/",
+            "variant": "default"
+          }
+        ]
+      }
+    },
+    {
+      "entryTitle": "Footer Platform Column",
+      "label": "Platform",
+      "order": 0,
+      "menuItemsCollection": {
+        "items": [
+          {
+            "label": "Errors Menu Button",
+            "cta": "Error Monitoring",
+            "destination": "https://sentry.io/product/error-monitoring/",
+            "variant": "default"
+          },
+          {
+            "label": "Logs Menu Button",
+            "cta": "Logs",
+            "destination": "https://sentry.io/product/logs/",
+            "variant": "default"
+          },
+          {
+            "label": "Seer Menu Button",
+            "cta": "Seer",
+            "destination": "https://sentry.io/product/seer/",
+            "variant": "default",
+            "class": "new"
+          },
+          {
+            "label": "Replay Menu Button",
+            "cta": "Session Replay",
+            "destination": "https://sentry.io/product/session-replay/",
+            "variant": "default"
+          },
+          {
+            "label": "Metrics Menu Button",
+            "cta": "Metrics",
+            "destination": "https://sentry.io/product/metrics/",
+            "variant": "default",
+            "class": "new"
+          },
+          {
+            "label": "Tracing Menu Button",
+            "cta": "Tracing",
+            "destination": "https://sentry.io/product/tracing/",
+            "variant": "default"
+          },
+          {
+            "label": "Uptime Menu Button",
+            "cta": "Uptime Monitoring",
+            "destination": "https://sentry.io/product/uptime-monitoring/",
+            "variant": "default"
+          },
+          {
+            "label": "Profiling Menu Button",
+            "cta": "Profiling",
+            "destination": "https://sentry.io/product/profiling/",
+            "variant": "default"
+          },
+          {
+            "label": "Cron Menu Button",
+            "cta": "Cron Monitoring",
+            "destination": "https://sentry.io/product/cron-monitoring/",
+            "variant": "default"
+          },
+          {
+            "label": "Integrations Menu Button",
+            "cta": "Integrations",
+            "destination": "https://sentry.io/integrations/",
+            "variant": "default"
+          }
+        ]
+      }
+    },
+    {
+      "entryTitle": "Solutions Dropdown Menu",
+      "label": "Solutions",
+      "order": 0,
+      "className": "plausible-event-name=Nav+Click+Solutions",
+      "menuItemsCollection": {
+        "items": [
+          {
+            "label": "Full Stack Menu Button",
+            "cta": "Web / Full Stack Development",
+            "destination": "https://sentry.io/solutions/full-stack/",
+            "variant": "default"
+          },
+          {
+            "label": "Mobile Crash Reporting Menu Button",
+            "cta": "Mobile Crash Reporting",
+            "destination": "https://sentry.io/solutions/mobile-developers/",
+            "variant": "default"
+          },
+          {
+            "label": "Game Crash Reporting Menu Button",
+            "cta": "Game Crash Reporting",
+            "destination": "https://sentry.io/solutions/game-developers/",
+            "variant": "default"
+          },
+          {
+            "label": "AI Observability Menu Button",
+            "cta": "AI Observability",
+            "destination": "https://sentry.io/solutions/ai-observability/",
+            "variant": "default"
+          },
+          {
+            "label": "Application Performance Monitoring Menu Button",
+            "cta": "Application Performance Monitoring",
+            "destination": "https://sentry.io/solutions/application-performance-monitoring/",
+            "variant": "default"
+          },
+          {
+            "label": "Application Observability Menu Button",
+            "cta": "Application Observability",
+            "destination": "https://sentry.io/solutions/application-observability/",
+            "variant": "default"
+          },
+          {
+            "label": "Real User Monitoring Menu Button",
+            "cta": "Real User Monitoring",
+            "destination": "https://sentry.io/solutions/real-user-monitoring-rum/",
+            "variant": "default"
+          },
+          {
+            "label": "Ecommerce",
+            "cta": "Ecommerce",
+            "destination": "https://sentry.io/solutions/ecommerce/",
+            "variant": "default"
+          },
+          {
+            "label": "Enterprise Menu Button",
+            "cta": "Enterprise",
+            "destination": "https://sentry.io/for/enterprise/",
+            "variant": "default"
+          },
+          {
+            "label": "Startups Menu Button",
+            "cta": "Startups",
+            "destination": "https://sentry.io/for/startups/",
+            "variant": "default"
+          }
+        ]
+      }
+    },
+    {
+      "entryTitle": "Footer Get Help Column",
+      "label": "Get Help",
+      "order": 0,
+      "menuItemsCollection": {
+        "items": [
+          {
+            "label": "Docs Menu Button",
+            "cta": "Docs",
+            "destination": "https://docs.sentry.io/",
+            "variant": "default",
+            "class": "plausible-event-name=Nav+Click+Docs"
+          },
+          {
+            "label": "Support Menu Button",
+            "cta": "Help Center",
+            "destination": "https://sentry.help/",
+            "variant": "default"
+          },
+          {
+            "label": "Status Menu Button",
+            "cta": "Status",
+            "destination": "https://status.sentry.io/",
+            "variant": "default"
+          },
+          {
+            "label": "Cookbook Menu Button",
+            "cta": "Cookbook",
+            "destination": "https://sentry.io/cookbook/",
+            "variant": "default"
+          },
+          {
+            "label": "Dev Resources Menu Button",
+            "cta": "Dev Resources",
+            "destination": "https://develop.sentry.dev/getting-started/",
+            "variant": "default"
+          }
+        ]
+      }
+    }
+  ]
+}

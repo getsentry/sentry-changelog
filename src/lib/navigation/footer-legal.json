@@ -1,0 +1,22 @@
+{
+  "menuItems": [
+    {
+      "label": "Terms Menu Button",
+      "cta": "Terms",
+      "destination": "https://sentry.io/terms/",
+      "variant": "default"
+    },
+    {
+      "label": "Privacy Policy Button",
+      "cta": "Privacy Policy",
+      "destination": "https://sentry.io/privacy/",
+      "variant": "default"
+    },
+    {
+      "label": "Trust Center Button",
+      "cta": "Trust Center",
+      "destination": "https://sentry.io/trust/",
+      "variant": "default"
+    }
+  ]
+}
