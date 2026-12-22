@@ -177,7 +177,7 @@
                         "destination": "https://sentry.io/integrations/github/",
                         "variant": "default",
                         "icon": {
-                          "url": "/nav-icons/github.png",
+                          "url": "/changelog/nav-icons/github.png",
                           "description": ""
                         }
                       },
@@ -188,7 +188,7 @@
                         "destination": "https://sentry.io/integrations/slack/",
                         "variant": "default",
                         "icon": {
-                          "url": "/nav-icons/slack.png",
+                          "url": "/changelog/nav-icons/slack.png",
                           "description": ""
                         }
                       },

@@ -43,6 +43,7 @@ describe("proxy matcher", () => {
     "/changelog/img/changelog/2026-11-custom-inbound-filters.png",
     "/api/changelogs",
     "/_next/static/chunks/main.js",
+    "/changelog/_next/image/?url=%2Fnav-icons%2Fintro-demo.png&w=640&q=75",
   ])("skips non-page %s", (url) => {
     expect(matches(url)).toBe(false);
   });
