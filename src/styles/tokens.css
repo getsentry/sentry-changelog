@@ -1,0 +1,250 @@
+/* Design tokens shared with sentry.io and its blog. A copy of
+   packages/ui/src/styles/globals.css in getsentry/marketing-sites, less the
+   parts only those apps use. When the tokens there change, copy them over. */
+@import "tailwindcss" source("../");
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Matches prose and code, not a class name. */
+@source not inline("collapse");
+
+@theme {
+  --xs: 25rem; /* 400px */
+  --breakpoint-3xl: 128rem; /* 112.5rem = 1800px, 128rem = 2048px */
+}
+
+@theme inline {
+  /* Figma `display/*`, including `display/card`, is Wonky Chonk: font-heading.
+     font-display is Rubik, the same face as font-sans. */
+  --font-heading: var(--font-chonk);
+  /* src/lib/fonts.ts sets --font-wonky-chonk, --font-rubik and
+     --font-ibm-plex-mono on <html>. The literal stacks are fallbacks. */
+  --font-chonk: var(
+    --font-wonky-chonk,
+    "WonkyChonk",
+    "Impact",
+    "Haettenschweiler",
+    "Arial Narrow Bold",
+    sans-serif
+  );
+  --font-sans: var(--font-rubik, "Rubik", sans-serif);
+  --font-display: var(--font-rubik, "Rubik", sans-serif);
+  --font-mono: var(
+    --font-ibm-plex-mono,
+    "IBM Plex Mono",
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Monaco,
+    monospace
+  );
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Shared design tokens. */
+:root {
+  /* ----old token definitions used by hardcoded astro components, to be migrated to shadcn variants---- */
+
+  /* CTA accents — the only fills for primary CTA buttons. All four are
+      tuned to take solid black (#000) text, borders, and hard shadows so
+      the silhouette stays consistent across hues. Do not use these as
+      full-bleed section backgrounds. */
+  --c-pink: #ff4bc1;
+  --c-yellow: #fabd01;
+  --c-green: #a3e81c;
+  --c-orange: #ff7d00;
+
+  /* Sparing section backgrounds. Pair with solid white (#fff) text.
+      Off-black (--c-text) is the default dark bg; violet and orchid are
+      the two chromatic options. */
+  --c-violet: #311a54;
+  --c-orchid: #9900aa;
+  --c-deep-purple: #181225;
+
+  /* Illustration / icon accent only — not CTAs, not section
+      backgrounds. Checkmarks, focus rings, selected-control fills, and
+      illustration spots are the intended uses. */
+  --c-blurple: #724eff;
+
+  /* Ink: solid black for chrome (borders, hard shadows, button labels).
+      Off-black for body/header copy on paper, and as the default dark
+      background. */
+  --c-black: #000;
+  --c-text: #191919;
+  --c-ink: var(--c-text);
+
+  /* Paper is the page / large-background fill. True white is for cards
+      (and other raised surfaces) so they pop off paper, and for text on
+      dark / violet / orchid. */
+  --c-paper: #efefef;
+  --c-off-white: #f4f4f4;
+  --c-white: #fff;
+  --c-surface: var(--c-white);
+
+  /* Interaction grays only — not a parallel palette. Hover / press /
+      disabled / placeholder steps for flat controls sitting on paper. */
+  --c-gray-100: #e5e5e5;
+  --c-gray-200: #d8d8d8;
+  --c-gray-300: #c9c9c9;
+  --c-gray-400: #a5a5a5;
+  --c-gray-500: #757575;
+  --c-gray-600: #555;
+  --c-blue: #378add;
+  --c-error: var(--c-pink);
+
+  /* border + shadow */
+  --border-w: 3px;
+  --border-w-bold: 4px;
+  --shadow-md: 0.5rem 0.5rem 0 0 var(--c-black);
+  --shadow-sm: 0.25rem 0.25rem 0 0 var(--c-black);
+  /* Edge shadows: straight down below md so full-width surfaces don't push
+      a diagonal shadow into the page gutter; diagonal from md up. */
+  --shadow-edge-md: 0 0.5rem 0 0 var(--c-black);
+  --shadow-edge-sm: 0 0.25rem 0 0 var(--c-black);
+
+  /* radius */
+  --radius-pill: 999px;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+
+  /* focus: blurple halo, no offset (hugs the border radius) */
+  --focus-ring: 4px solid var(--c-blurple);
+  --focus-offset: 0;
+
+  /* type */
+  /* Rubik, the same face as font-sans. Figma `display/*` is --font-chonk. */
+  --font-display: var(--font-rubik, "Rubik", sans-serif);
+  /* Wonky Chonk, the Figma `display/*` face. display/card is 48px, leading 0.9.
+      Marquee headers and expander cards. Falls back through impact-style
+      faces before generic sans. Same value as the @theme inline entry above. */
+  --font-chonk: var(
+    --font-wonky-chonk,
+    "WonkyChonk",
+    "Impact",
+    "Haettenschweiler",
+    "Arial Narrow Bold",
+    sans-serif
+  );
+
+  /* motion */
+  --ease-spring: cubic-bezier(0.34, 1.7, 0.5, 1);
+  --ease-out-back: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ----shadcn variable structure---- */
+  --background: var(--c-paper);
+  --foreground: var(--c-text);
+
+  /* TODO: override shadcn defaults */
+  --card: var(--c-white);
+  --card-foreground: var(--c-text);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --radius: 0.625rem;
+}
+
+@media (width >= 48rem) {
+  :root {
+    --shadow-edge-md: var(--shadow-md);
+    --shadow-edge-sm: var(--shadow-sm);
+  }
+}
+
+.dark {
+  --background: var(--c-text);
+  --foreground: var(--c-white);
+
+  /* TODO: override shadcn defaults */
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background leading-normal text-foreground;
+  }
+  html {
+    color-scheme: only light;
+    @apply font-sans;
+  }
+  ::selection {
+    background-color: var(--c-green);
+    color: var(--c-black);
+  }
+  /* h1 and h2 are the Figma `display/*` face: font-heading (Wonky Chonk)
+     at leading 0.9. That tight leading is the style. font-display is Rubik.
+     Set font-heading and leading-[0.9] on the element as well. Leading
+     opens up from h3 down to body copy. */
+  h1,
+  h2 {
+    @apply m-0 font-heading leading-[0.9] font-normal tracking-normal;
+  }
+  h3 {
+    @apply leading-[1.2];
+  }
+  h4 {
+    @apply leading-[1.3];
+  }
+  h5,
+  h6 {
+    @apply leading-[1.4];
+  }
+}
+
+@utility dlig {
+  font-variant-ligatures: discretionary-ligatures;
+}

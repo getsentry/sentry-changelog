@@ -1,0 +1,70 @@
+/* Token colors for code blocks. The palette is a copy of
+   apps/blog/src/styles/code.css in getsentry/marketing-sites: one-dark-pro,
+   with the dimmer colors lightened to pass WCAG AA on the off-black box. The
+   blog tags tokens with Shiki; here rehype-prism-plus does, so the colors map
+   onto Prism's class names. */
+:root {
+  --code-text: #abb2bf;
+  --code-comment: #7f848e;
+  --code-keyword: #c678dd;
+  --code-string: #98c379;
+  --code-constant: #d19a66;
+  --code-function: #61afef;
+  --code-type: #e5c07b;
+  --code-variable: #e06c75;
+  --code-operator: #56b6c2;
+  --code-muted: #798291;
+}
+
+@layer components {
+  pre :is(.token.comment, .token.prolog, .token.doctype, .token.cdata) {
+    color: var(--code-comment);
+  }
+
+  pre :is(.token.keyword, .token.atrule, .token.important) {
+    color: var(--code-keyword);
+  }
+
+  pre
+    :is(
+      .token.string,
+      .token.char,
+      .token.attr-value,
+      .token.selector,
+      .token.inserted
+    ) {
+    color: var(--code-string);
+  }
+
+  pre :is(.token.number, .token.boolean, .token.constant, .token.attr-name) {
+    color: var(--code-constant);
+  }
+
+  pre .token.function {
+    color: var(--code-function);
+  }
+
+  pre :is(.token.class-name, .token.builtin, .token.symbol) {
+    color: var(--code-type);
+  }
+
+  pre :is(.token.property, .token.tag, .token.variable, .token.deleted) {
+    color: var(--code-variable);
+  }
+
+  pre :is(.token.operator, .token.entity, .token.url, .token.regex) {
+    color: var(--code-operator);
+  }
+
+  pre .token.punctuation {
+    color: var(--code-text);
+  }
+
+  pre .token.bold {
+    font-weight: 700;
+  }
+
+  pre .token.italic {
+    font-style: italic;
+  }
+}

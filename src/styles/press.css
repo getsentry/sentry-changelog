@@ -1,0 +1,39 @@
+/* A copy of packages/site/src/styles/press.css in getsentry/marketing-sites. */
+
+/* A shadow that stays put while the surface above it presses into it.
+
+   Put `press-shadow` on an element that doesn't move and is the same size
+   as the surface that does. It paints the shadow on ::before, behind its
+   children, and takes the element's own border-radius, so give it the
+   surface's rounded-* class. Move only the surface, with translate.
+
+   Animating box-shadow alongside a translate repaints every frame on the
+   main thread while the translate runs on the compositor, so the shadow's
+   edge drifts a subpixel out of step and wiggles mid-spring. A still
+   shadow never repaints.
+
+   Like --shadow-edge-md, the shadow drops straight down below md and goes
+   diagonal from md up. Tunables (set on the element or an ancestor):
+     --press-shadow-x  horizontal offset; set 0.5rem for always diagonal
+     --press-shadow-y  vertical offset (default 0.5rem) */
+@utility press-shadow {
+  position: relative;
+  isolation: isolate;
+
+  &::before {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    content: "";
+    background: var(--c-black);
+    border-radius: inherit;
+    translate: var(--press-shadow-x, 0) var(--press-shadow-y, 0.5rem);
+  }
+
+  @media (width >= 48rem) {
+    &::before {
+      translate: var(--press-shadow-x, 0.5rem) var(--press-shadow-y, 0.5rem);
+    }
+  }
+}

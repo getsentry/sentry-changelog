@@ -1,0 +1,96 @@
+/* A copy of packages/site/src/styles/select-picker.css in getsentry/marketing-sites. */
+
+/* Native <select> that draws its open list like Dropdown.astro's panel: bold
+   black border, hard shadow, and the selected or hovered option in blurple.
+
+   Browsers with customizable select (`appearance: base-select`) get the
+   styled picker. Others keep the OS picker, so the control still works
+   everywhere and keeps native keyboard, form, and screen reader behavior.
+
+   The control keeps drawing its own chevron, so the built-in picker icon is
+   blanked. A disabled empty option is the placeholder: it shows in the closed
+   control but not in the list. */
+@utility select-picker {
+  appearance: none;
+
+  & option:not(:disabled) {
+    color: var(--c-black);
+  }
+
+  @supports (appearance: base-select) {
+    &,
+    &::picker(select) {
+      appearance: base-select;
+    }
+
+    /* The control draws its own chevron, so the built-in icon is an empty */
+    /* strut instead. It holds one line of height when the selected option */
+    /* has no text, such as an empty placeholder, where the native control */
+    /* would keep its height but base-select collapses to its padding. */
+    &::picker-icon {
+      content: "";
+      inline-size: 0;
+      block-size: 1lh;
+    }
+
+    /* The picker opens below or, with no room, above the control. Its */
+    /* fallbacks only change position-area, so these margins apply either */
+    /* way. Each side leaves a 0.25rem gap past a shadow: the start margin */
+    /* clears the control's 0.25rem shadow, and the end margin clears the */
+    /* picker's 0.5rem shadow. */
+    &::picker(select) {
+      padding: 0.25rem;
+      margin-block: calc(0.25rem + 0.25rem) calc(0.25rem + 0.5rem);
+      background: var(--c-surface);
+      border: var(--border-w-bold) solid var(--c-black);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+    }
+
+    & option {
+      padding: 0.5rem 0.75rem;
+      font-family: var(--font-display);
+      font-size: 0.875rem;
+      font-weight: 500;
+      line-height: 1.25;
+      text-transform: none;
+      letter-spacing: normal;
+      cursor: pointer;
+      border-radius: 0.375rem;
+      transition:
+        color 0.1s ease,
+        background 0.1s ease;
+    }
+
+    & option::checkmark {
+      display: none;
+    }
+
+    & option:not(:disabled):hover,
+    & option:checked {
+      color: var(--c-white);
+      background: var(--c-blurple);
+    }
+
+    & option:disabled {
+      color: var(--c-gray-300);
+      cursor: not-allowed;
+    }
+
+    /* Black so the ring shows on both the white and the blurple option. */
+    & option:focus-visible {
+      outline: 3px solid var(--c-black);
+      outline-offset: -3px;
+    }
+
+    & option[value=""]:disabled {
+      display: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      & option {
+        transition: none;
+      }
+    }
+  }
+}

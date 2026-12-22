@@ -18,7 +18,7 @@ Follow conventional commits matching existing history:
 
 ## Stack
 - **Framework:** Next.js 16 (App Router)
-- **Styling:** Tailwind CSS + Sass + Radix UI Themes
+- **Styling:** Tailwind CSS v4 + shadcn (Base UI). Tokens and prose styles in `src/styles` are copies from getsentry/marketing-sites
 - **Linting:** Biome (not ESLint/Prettier)
 - **Testing:** Vitest
 - **Monitoring:** Sentry (`@sentry/nextjs`)
