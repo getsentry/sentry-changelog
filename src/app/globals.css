@@ -30,4 +30,25 @@
   .prose-post :where(h2, h3, h4, h5, h6) {
     scroll-margin-top: calc(var(--header-height) + 1rem);
   }
+
+  /* Entries often put a screenshot on the line after its text, so both share
+     one paragraph. When the image is alone in its block, this margin collapses
+     into the gap between blocks. */
+  .prose-post :where(img) {
+    margin-block: 1.5rem;
+  }
+
+  /* The blog's quote, from apps/blog/src/components/mdx/QuotedContent.astro in
+     getsentry/marketing-sites. */
+  .prose-post :where(blockquote) {
+    margin-block: 2rem;
+    padding: 1.25rem 1.5rem;
+    font-family: var(--font-rubik-italic), var(--font-sans);
+    font-style: italic;
+    border-left: 4px solid var(--c-blurple);
+  }
+
+  .prose-post :where(blockquote > p + p) {
+    margin-top: 1rem;
+  }
 }

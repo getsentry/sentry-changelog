@@ -64,7 +64,7 @@ export async function ChangelogArticle({
             </div>
           )}
 
-          <div className="prose prose-post min-w-0 pt-12">
+          <div className="prose prose-post mt-12 min-w-0">
             <ArticleBody content={changelog.content} slug={changelog.slug} />
           </div>
         </article>
