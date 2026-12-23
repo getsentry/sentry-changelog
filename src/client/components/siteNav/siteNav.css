@@ -53,7 +53,7 @@
 
 .site-nav,
 .site-nav-skip {
-  --nav-bg: #1f1633;
+  --nav-bg: #191919;
   --nav-ink: #fff;
   --c-pink: #ff4bc1;
   --c-blurple: #724eff;
@@ -70,7 +70,7 @@
   /* A much gentler overshoot, for sideways travel. */
   --ease-travel: cubic-bezier(0.3, 1.15, 0.5, 1);
 
-  font-family: var(--font-site-nav), "Rubik", sans-serif;
+  font-family: var(--font-rubik), "Rubik", sans-serif;
   font-size: 1rem;
   line-height: 1.5;
 }

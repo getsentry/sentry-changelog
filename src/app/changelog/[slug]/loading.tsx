@@ -1,39 +1,22 @@
 export default function Loading() {
-  const sk = "bg-gray-200 animate-pulse rounded";
+  const bar = "animate-pulse rounded-(--radius-sm) bg-(--c-gray-600)";
 
   return (
-    <div className="bg-white min-h-screen">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8">
-        {/* Back link + share row */}
-        <div className="flex items-center justify-between mb-6">
-          <div className={`h-4 ${sk} w-24`} />
-          <div className="flex sm:hidden items-center gap-2">
-            <div className={`h-4 ${sk} w-10`} />
-            <div className={`h-7 ${sk} w-7`} />
-            <div className={`h-7 ${sk} w-7`} />
-            <div className={`h-7 ${sk} w-7`} />
-            <div className={`h-7 ${sk} w-7`} />
-          </div>
+    <div className="section-container pt-14 lg:grid-12">
+      <div className="lg:col-span-10 lg:col-start-2">
+        <div className={`h-4 w-28 ${bar}`} />
+        <div className={`mt-6 h-12 w-11/12 md:h-16 ${bar}`} />
+        <div className={`mt-3 h-12 w-3/5 md:h-16 ${bar}`} />
+        <div className="flex items-center justify-between gap-6 pt-6">
+          <div className={`h-4 w-44 ${bar}`} />
+          <div className={`h-7 w-48 ${bar}`} />
         </div>
-
-        {/* Title */}
-        <div className={`h-9 ${sk} w-3/4 mb-2`} />
-        <div className={`h-9 ${sk} w-1/2 mb-4`} />
-
-        {/* Metadata strip */}
-        <div className="flex items-center gap-4 pb-6 border-b border-gray-200 mb-6">
-          <div className={`h-4 ${sk} w-24`} />
-          <div className={`h-4 ${sk} w-20`} />
-          <div className={`ml-auto h-8 ${sk} w-32`} />
-        </div>
-
-        {/* Body content */}
-        <div className="space-y-3">
-          <div className={`h-4 ${sk} w-full`} />
-          <div className={`h-4 ${sk} w-full`} />
-          <div className={`h-4 ${sk} w-5/6`} />
-          <div className={`h-4 ${sk} w-full`} />
-          <div className={`h-4 ${sk} w-4/6`} />
+        <div className="flex flex-col gap-4 pt-14">
+          <div className={`h-4 w-full ${bar}`} />
+          <div className={`h-4 w-full ${bar}`} />
+          <div className={`h-4 w-5/6 ${bar}`} />
+          <div className={`h-4 w-full ${bar}`} />
+          <div className={`h-4 w-4/6 ${bar}`} />
         </div>
       </div>
     </div>

@@ -1,33 +1,28 @@
 import Image from "next/image";
+import { cn } from "@/lib/utils";
+import { SURFACE } from "./ui/chip";
 
-export function ChangelogImage({
-  src,
-  alt,
-  hero = false,
-}: {
-  src: string;
-  alt: string;
-  hero?: boolean;
-}) {
+/** An entry's lead image, framed like the blog's post heroes. */
+export function ChangelogImage({ src, alt }: { src: string; alt: string }) {
   const optimized =
     (src.startsWith("/") && !src.startsWith("//")) || isSupportedHost(src);
-  const sizes = hero
-    ? "100vw"
-    : "(max-width: 639px) 100vw, (max-width: 1024px) 33vw, 320px";
 
   return (
     <div
-      className={`relative w-full ${hero ? "aspect-video max-h-[480px]" : "aspect-video"}`}
+      className={cn(
+        SURFACE,
+        "relative aspect-video w-full overflow-hidden bg-(--c-white)",
+      )}
     >
       <Image
-        src={src}
         alt={alt}
-        fill
-        sizes={sizes}
         className="object-cover"
+        fetchPriority="high"
+        fill
+        loading="eager"
+        sizes="(min-width: 96rem) 1024px, (min-width: 80rem) 808px, 100vw"
+        src={src}
         unoptimized={!optimized}
-        loading={hero ? "eager" : "lazy"}
-        fetchPriority={hero ? "high" : "auto"}
       />
     </div>
   );

@@ -1,257 +1,55 @@
-/** biome-ignore-all lint/suspicious/noUnknownAtRules: Tailwind config */
-/** biome-ignore-all lint/complexity/noImportantStyles: no explanation */
-@import "@radix-ui/themes/styles.css";
+@import "../styles/tokens.css";
+@import "../styles/site.css";
+@import "../styles/press.css";
+@import "../styles/fit-text.css";
+@import "../styles/select-picker.css";
+@import "../styles/prose.css";
+@import "../styles/code.css";
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@layer base {
+  /* Every page is on ink, including the overscroll area and scrollbar. */
+  html {
+    scrollbar-color: var(--c-gray-500) var(--c-text);
+    background-color: var(--c-text);
+  }
 
-/* Self-hosted Rubik fonts for optimal web vitals performance */
-
-/* Rubik Regular */
-@font-face {
-  font-family: "Rubik";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src:
-    url("https://changelog.sentry.dev/fonts/rubik-latin-regular.woff2")
-    format("woff2"),
-    url("https://changelog.sentry.dev/fonts/rubik-latin-regular.woff")
-    format("woff");
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
-    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
-    U+2212, U+2215, U+FEFF, U+FFFD;
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: var(--c-white);
+    background-color: var(--c-text);
+  }
 }
 
-/* Rubik Medium (500 weight) */
-@font-face {
-  font-family: "Rubik";
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src:
-    url("https://changelog.sentry.dev/fonts/rubik-latin-500.woff2")
-    format("woff2"),
-    url("https://changelog.sentry.dev/fonts/rubik-latin-500.woff")
-    format("woff");
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
-    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
-    U+2212, U+2215, U+FEFF, U+FFFD;
-}
+@layer components {
+  .prose :where(em, i) {
+    font-family: var(--font-rubik-italic), var(--font-sans);
+  }
 
-/* Rubik Bold */
-@font-face {
-  font-family: "Rubik";
-  font-style: normal;
-  font-weight: bold;
-  font-display: swap;
-  src:
-    url("https://changelog.sentry.dev/fonts/rubik-latin-500.woff2")
-    format("woff2"),
-    url("https://changelog.sentry.dev/fonts/rubik-latin-500.woff")
-    format("woff");
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
-    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
-    U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-/* Rubik Italic */
-@font-face {
-  font-family: "Rubik";
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src:
-    url("https://changelog.sentry.dev/fonts/rubik-latin-italic.woff2")
-    format("woff2"),
-    url("https://changelog.sentry.dev/fonts/rubik-latin-italic.woff")
-    format("woff");
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
-    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
-    U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-/* Rubik Medium Italic */
-@font-face {
-  font-family: "Rubik";
-  font-style: italic;
-  font-weight: 500;
-  font-display: swap;
-  src:
-    url("https://changelog.sentry.dev/fonts/rubik-latin-500italic.woff2")
-    format("woff2"),
-    url("https://changelog.sentry.dev/fonts/rubik-latin-500italic.woff")
-    format("woff");
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
-    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
-    U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-.fancy-border {
-  transition-property: box-shadow, border-color;
-  transition-duration: 0.25s;
-  transition-timing-function: ease-out;
-}
-
-.fancy-border:hover {
-  box-shadow:
-    0 2px 0 rgba(54, 45, 89, 0.15),
-    -0.1875rem -0.1875rem 0 0.1875rem #f2b712,
-    0 0 0 0.375rem #e1567c;
-  text-decoration: none;
-  cursor: pointer;
-}
-
-/* Slope utilities kept for backward compat but no longer used in changelog */
-.hero-top-left-down-slope {
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 40%);
-}
-
-.hero-bottom-left-down-slope {
-  clip-path: polygon(0 0, 100% 100%, 100% 100%, 0 100%);
-}
-
-.footer-top-right-down-slope {
-  clip-path: polygon(0 0, 100% 0, 100% 40%, 0 100%);
-}
-
-/* Inline code already uses monospace; omit Typography's decorative backticks. */
-.prose :not(pre) > code::before,
-.prose :not(pre) > code::after {
-  content: none;
-}
-
-/* Prose overrides for dark background (article excerpts on dark bg) */
-.blog-prose-dark {
-  --tw-prose-body: rgba(255, 255, 255, 0.7);
-  --tw-prose-headings: rgba(255, 255, 255, 0.9);
-  --tw-prose-links: #fd44b0;
-  --tw-prose-code: rgba(255, 255, 255, 0.8);
-  --tw-prose-bullets: rgba(255, 255, 255, 0.4);
-  --tw-prose-counters: rgba(255, 255, 255, 0.4);
-  color: rgba(255, 255, 255, 0.7);
-}
-
-/* Blog-style article prose overrides */
-.blog-prose {
-  --tw-prose-body: #1d1127;
-  --tw-prose-headings: #1d1127;
-  --tw-prose-links: #6a5fc1;
-  --tw-prose-code: #1d1127;
-  --tw-prose-pre-bg: #1d1127;
-  --tw-prose-counters: #6b6580;
-  --tw-prose-bullets: #6b6580;
-  --tw-prose-hr: #e8e5f0;
-  --tw-prose-quotes: #362d59;
-  --tw-prose-quote-borders: #6a5fc1;
-}
-
-.blog-prose :is(h2, h3) {
   /* Keeps headings clear of the fixed nav when jumped to. */
-  scroll-margin-top: calc(var(--header-height) + 1rem);
-}
-
-.blog-prose h2 {
-  padding-left: 0.75rem;
-  border-left: 3px solid #6a5fc1;
-  margin-top: 2rem;
-  margin-bottom: 1rem;
-}
-
-.blog-prose h3 {
-  margin-top: 1.5rem;
-  margin-bottom: 0.5rem;
-}
-
-.blog-prose pre {
-  position: relative;
-}
-
-/* Copy button for code blocks */
-.code-copy-btn {
-  position: absolute;
-  top: 0.5rem;
-  right: 0.5rem;
-  padding: 0.25rem 0.5rem;
-  font-size: 0.7rem;
-  color: #9ca3af;
-  background: transparent;
-  border: 1px solid #374151;
-  border-radius: 0.25rem;
-  cursor: pointer;
-  transition:
-    color 0.15s,
-    border-color 0.15s;
-}
-.code-copy-btn:hover {
-  color: #f3f4f6;
-  border-color: #6b7280;
-}
-
-/* TOC active heading highlight */
-.toc-link-active {
-  color: #6a5fc1;
-  font-weight: 600;
-  padding-left: 8px;
-  border-left: 2px solid #6a5fc1;
-  margin-left: -10px;
-  transition:
-    border-color 0.15s,
-    color 0.15s;
-}
-
-html {
-  font-family:
-    "Rubik", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica",
-    "Arial", sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
-    "Segoe UI Symbol";
-}
-
-body {
-  margin: 0;
-  box-sizing: border-box;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-strong,
-b {
-  font-weight: 500;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
+  .prose-post :where(h2, h3, h4, h5, h6) {
+    scroll-margin-top: calc(var(--header-height) + 1rem);
   }
 
-  to {
-    opacity: 1;
+  /* Entries often put a screenshot on the line after its text, so both share
+     one paragraph. When the image is alone in its block, this margin collapses
+     into the gap between blocks. */
+  .prose-post :where(img) {
+    margin-block: 1.5rem;
   }
-}
 
-.sr-only {
-  position: absolute;
-  display: block;
-  cursor: text;
-  margin: -1px 0 0 -1px;
-  padding: 0;
-  width: 1px;
-  height: 1px;
-  font-weight: normal;
-  font-size: 15px;
-  line-height: 1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  border: 0;
-  outline: 0;
+  /* The blog's quote, from apps/blog/src/components/mdx/QuotedContent.astro in
+     getsentry/marketing-sites. A stray `>` in an entry makes an empty quote,
+     which stays invisible. */
+  .prose-post :where(blockquote:has(> *)) {
+    margin-block: 2rem;
+    padding: 1.25rem 1.5rem;
+    font-family: var(--font-rubik-italic), var(--font-sans);
+    font-style: italic;
+    border-left: 4px solid var(--c-blurple);
+  }
+
+  .prose-post :where(blockquote > p + p) {
+    margin-top: 1rem;
+  }
 }

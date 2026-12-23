@@ -1,0 +1,298 @@
+/* Markdown body copy. A copy of the parts of packages/site/src/styles/prose.css
+   in getsentry/marketing-sites that the changelog uses.
+
+   Wrap rendered markdown in `.prose`. Add `.prose-post` for an entry's body on
+   ink, or `.prose-compact` for short copy in a box. Rules sit in the components
+   layer behind `:where()`, so a Tailwind utility on an element inside the body
+   still wins. */
+
+@layer components {
+  .prose {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--c-text);
+  }
+
+  .prose > :where(* + *) {
+    margin-top: 1.5rem;
+  }
+
+  /* Headings are Rubik Bold. The base layer sets h2 in WonkyChonk. */
+  .prose :where(h2, h3, h4, h5, h6) {
+    font-family: var(--font-display);
+    font-weight: 700;
+    color: inherit;
+    letter-spacing: normal;
+    scroll-margin-top: 6rem;
+  }
+
+  .prose :where(h2) {
+    font-size: 1.875rem;
+    line-height: 1.2;
+  }
+
+  .prose :where(h3) {
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+
+  .prose :where(h4) {
+    font-size: 1.25rem;
+    line-height: 1.3;
+  }
+
+  .prose :where(h5, h6) {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  /* Heading permalinks: the blog wraps each heading's text in a link to
+     itself (rehype-autolink-headings `anchor-link`), as the shared
+     section-title does, so the heading reads once and the link is named by
+     it. The icon shows on hover or keyboard focus. Its negative end margin
+     cancels its width, so it always fits after the last word and never
+     wraps to a line of its own; .prose-post headings keep 1em free at the
+     end for it. */
+  .prose :where(.anchor-link) {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .prose :where(.anchor-link svg) {
+    display: inline-block;
+    width: 0.6em;
+    height: 0.6em;
+    margin-inline: 0.4em -1em;
+    vertical-align: middle;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+  }
+
+  .prose
+    :where(
+      h2:hover .anchor-link svg,
+      h3:hover .anchor-link svg,
+      h4:hover .anchor-link svg,
+      h5:hover .anchor-link svg,
+      h6:hover .anchor-link svg,
+      .anchor-link:focus-visible svg
+    ) {
+    opacity: 1;
+  }
+
+  .prose :where(.anchor-link:focus-visible) {
+    border-radius: var(--radius-sm);
+    outline: var(--focus-ring);
+    outline-offset: 2px;
+  }
+
+  .prose :where(ul, ol) {
+    padding-left: 1.5em;
+  }
+
+  .prose :where(ul) {
+    list-style: disc;
+  }
+
+  .prose :where(ol) {
+    list-style: decimal;
+  }
+
+  .prose :where(li + li, li > * + *) {
+    margin-top: 0.5rem;
+  }
+
+  .prose :where(code) {
+    font-family: var(--font-mono, ui-monospace, monospace);
+    font-size: 0.9em;
+  }
+
+  .prose :where(pre) {
+    overflow-x: auto;
+  }
+
+  .prose :where(pre code) {
+    font-size: inherit;
+  }
+
+  .prose :where(img) {
+    border-radius: var(--radius-lg);
+  }
+
+  .prose :where(hr) {
+    width: 20%;
+    margin: 2rem auto;
+    border: 0;
+    border-top: var(--border-w) solid var(--c-blurple);
+  }
+
+  .prose :where(table) {
+    width: 100%;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .prose :where(th, td) {
+    padding: 0.75rem 1rem 0.75rem 0;
+    vertical-align: top;
+    text-align: left;
+    border-bottom: 1px solid var(--c-gray-300);
+  }
+
+  .prose :where(th) {
+    font-weight: 700;
+    border-bottom: var(--border-w) solid var(--c-black);
+  }
+
+  /* Inline link. One definition for `atoms/Link.astro` (`.link`) and
+     plain anchors in prose. Anchors with a class (buttons, cards) keep
+     their own look. On hover the underline becomes a blurple highlighter
+     behind white type; press deepens it to orchid. */
+  .link,
+  .prose :where(a:not([class])) {
+    color: var(--c-black);
+    text-decoration: underline;
+    text-decoration-color: var(--c-blurple);
+    text-decoration-thickness: 0.125em;
+    text-underline-offset: 0.2em;
+    transition:
+      color 0.15s ease,
+      text-decoration-color 0.15s ease,
+      background-color 0.15s ease;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  .link:hover,
+  .prose :where(a:not([class]):hover) {
+    color: var(--c-white);
+    text-decoration-color: transparent;
+    background-color: var(--c-blurple);
+  }
+
+  .link:focus-visible,
+  .prose :where(a:not([class]):focus-visible) {
+    outline: var(--focus-ring);
+    outline-offset: 2px;
+  }
+
+  .link:active,
+  .prose :where(a:not([class]):active) {
+    color: var(--c-white);
+    text-decoration-color: transparent;
+    background-color: var(--c-orchid);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .link,
+    .prose :where(a:not([class])) {
+      transition: none;
+    }
+  }
+
+  /* Short copy: a few paragraphs or a list beside a heading, so blocks sit
+     closer than in an article. Inline code is the pink chip
+     inline-markdown.astro draws for `code` in plain-text fields. */
+  .prose-compact > :where(* + *) {
+    margin-top: 0.75rem;
+  }
+
+  .prose-compact :where(code) {
+    padding: 0.1em 0.35em;
+    font-family:
+      ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+      "Courier New", monospace;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+    background-color: color-mix(in srgb, var(--c-blurple) 16%, transparent);
+    border-radius: var(--radius-sm);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  /* Blog posts on ink: a gray-100 body, white headings, and green dot
+     bullets. Links keep the blurple underline in the body color. Images
+     sit on white, so transparent diagrams read on ink. Heading permalinks
+     come from .prose. The bullet and inline-code rules skip nested
+     .prose-compact copy (PromoBanner's green box), which keeps the base
+     .prose and .prose-compact styles. */
+  .prose-post {
+    font-size: 1.125rem;
+    line-height: 1.5;
+    color: var(--c-gray-100);
+  }
+
+  .prose-post :where(h2, h3, h4, h5, h6) {
+    padding-inline-end: 1em;
+    color: var(--c-white);
+  }
+
+  .prose-post :where(h3) {
+    font-weight: 500;
+  }
+
+  .prose-post > :where(* + h2) {
+    margin-top: 3rem;
+  }
+
+  .prose-post > :where(* + h3) {
+    margin-top: 2rem;
+  }
+
+  .prose-post :where(.link, a:not([class])) {
+    color: inherit;
+  }
+
+  /* Inline code is white on .prose-compact's faint blurple chip, so it
+     stands apart from the gray body. Long paths and identifiers break
+     rather than run off a phone. */
+  .prose-post :where(:not(pre) > code:not(.prose-compact *)) {
+    padding: 0.1em 0.35em;
+    color: var(--c-white);
+    overflow-wrap: anywhere;
+    background-color: color-mix(in srgb, var(--c-blurple) 16%, transparent);
+    border-radius: var(--radius-sm);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  /* Table rules on ink: the header rule is white like the headings, and
+     cell rules are gray-600. */
+  .prose-post :where(td) {
+    border-bottom-color: var(--c-gray-600);
+  }
+
+  .prose-post :where(th) {
+    border-bottom-color: var(--c-white);
+  }
+
+  .prose-post :where(img) {
+    background-color: var(--c-white);
+  }
+
+  .prose-post :where(ul:not(.prose-compact *)) {
+    padding-left: 0;
+    list-style: none;
+  }
+
+  .prose-post :where(ul:not(.prose-compact *) > li) {
+    position: relative;
+    padding-left: 1.375rem;
+  }
+
+  .prose-post :where(li:not(.prose-compact *) + li) {
+    margin-top: 0.625rem;
+  }
+
+  .prose-post :where(ul:not(.prose-compact *) > li)::before {
+    position: absolute;
+    top: calc((1.5em - 0.5rem) / 2);
+    left: 0;
+    width: 0.5rem;
+    height: 0.5rem;
+    content: "";
+    background-color: var(--c-green);
+    border-radius: var(--radius-pill);
+  }
+}

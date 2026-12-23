@@ -5,7 +5,7 @@ import Header from "./header";
 export default function Loading() {
   return (
     <Fragment>
-      <Header loading />
+      <Header />
       <FeedSkeleton />
     </Fragment>
   );

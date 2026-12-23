@@ -1,10 +1,10 @@
-import "../prism-sentry.css";
-
 import type { Metadata } from "next";
 import NextTopLoader from "nextjs-toploader";
 import { Fragment, type ReactNode } from "react";
+import { SiteFooter } from "@/client/components/siteFooter/SiteFooter";
 import { SiteNav } from "@/client/components/siteNav/SiteNav";
 import { getHeaderMenuEntries } from "@/lib/navigation";
+import { getFooterMenu } from "@/lib/navigation/footer";
 
 export const metadata: Metadata = {
   title: { template: "%s | Sentry Changelog", default: "Changelog" },
@@ -25,17 +25,19 @@ export default async function ChangelogLayout({
 }) {
   return (
     <Fragment>
-      <NextTopLoader color="#fd44b0" showSpinner={false} />
-      <div className="font-sans bg-darkPurple min-h-screen flex flex-col pt-[var(--header-height)]">
+      <NextTopLoader color="#ff4bc1" showSpinner={false} />
+      <div className="flex min-h-screen flex-col pt-(--header-height)">
         <SiteNav entries={getHeaderMenuEntries()} />
-        <div className="flex-1 outline-none" id="main-content" tabIndex={-1}>
+        {/* A full screen tall, so entries that stream in don't push a visible
+            footer down. */}
+        <main
+          className="min-h-[calc(100svh-var(--header-height))] flex-1 outline-none"
+          id="main-content"
+          tabIndex={-1}
+        >
           {children}
-        </div>
-        <footer className="border-t border-white/10 bg-darkPurple py-6">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 text-xs text-white/40 text-center">
-            © {await getCopyrightYear()} Sentry. All rights reserved.
-          </div>
-        </footer>
+        </main>
+        <SiteFooter menu={getFooterMenu()} year={await getCopyrightYear()} />
       </div>
     </Fragment>
   );

@@ -1,0 +1,59 @@
+/* Text sized to fill its column. A copy of
+   packages/ui/src/components/FitText.astro in getsentry/marketing-sites. The
+   hidden copy measures the text's natural width, and the visible one scales by
+   the ratio between that and the space it has. */
+@property --captured-length {
+  syntax: "<length>";
+  initial-value: 0px;
+  inherits: true;
+}
+
+.text-fit {
+  --captured-length: initial;
+  --support-sentinel: var(--captured-length, 9999px);
+
+  display: flex;
+  container-type: inline-size;
+}
+
+.text-fit > [aria-hidden] {
+  visibility: hidden;
+  block-size: 0;
+  overflow: hidden;
+  line-height: 0;
+  white-space: nowrap;
+}
+
+.text-fit > :not([aria-hidden]) {
+  --captured-length: 100cqi;
+  --available-space: var(--captured-length);
+
+  flex-grow: 1;
+  container-type: inline-size;
+}
+
+.text-fit > :not([aria-hidden]) > * {
+  --support-sentinel: inherit;
+  --captured-length: 100cqi;
+  --ratio: tan(
+    atan2(
+      var(--available-space),
+      var(--available-space) -
+      var(--captured-length)
+    )
+  );
+
+  display: flex;
+  inline-size: var(--available-space);
+  font-size: clamp(
+    1em,
+    1em *
+    var(--ratio),
+    calc(infinity * 1px) -
+    var(--support-sentinel)
+  );
+
+  @container (inline-size > 0) {
+    white-space: nowrap;
+  }
+}

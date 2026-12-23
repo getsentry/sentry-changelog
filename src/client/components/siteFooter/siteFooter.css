@@ -1,0 +1,218 @@
+/* A copy of the styles in packages/site/src/components/organisms/Footer.astro in
+   getsentry/marketing-sites, on ink. The top padding is smaller, since no call
+   to action overlaps it here. */
+
+.site-footer {
+  --footer-background: var(--c-text);
+  --footer-text: var(--c-white);
+  --footer-text-muted: var(--c-gray-300);
+
+  position: relative;
+  background: var(--footer-background);
+}
+
+.site-footer__container {
+  width: 100%;
+  max-width: 80rem;
+  padding: 0 clamp(1.25rem, 4vw, 3rem);
+  margin: 0 auto;
+}
+
+.site-footer__main {
+  position: relative;
+  padding: clamp(5rem, 9vw, 8rem) 0 clamp(1.5rem, 3vw, 2.5rem);
+  color: var(--footer-text);
+  background: var(--footer-background);
+}
+
+.site-footer__cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem 1.5rem;
+}
+
+.site-footer__col-title {
+  margin: 0 0 1.25rem;
+  font-family: var(--font-chonk);
+  font-size: clamp(1.75rem, 2.2vw, 2.125rem);
+  font-weight: 400;
+  line-height: 1;
+  color: var(--footer-text);
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+
+.site-footer__col-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.site-footer__link {
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  line-height: 1.3;
+  color: var(--footer-text-muted);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.site-footer__link:hover {
+  color: var(--footer-text);
+}
+
+.site-footer__link:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ---- Bottom bar ---------------------------------------------- */
+.site-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 2rem;
+  align-items: flex-end;
+  margin-top: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.site-footer__dog {
+  flex: none;
+  width: clamp(8rem, 16vw, 12rem);
+}
+
+.site-footer__bottom-center {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 0.7rem;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 0.5rem;
+}
+
+.site-footer__center-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.site-footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem 1.75rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.site-footer__legal-link {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--footer-text);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.site-footer__legal-link:hover {
+  color: var(--footer-text-muted);
+}
+
+.site-footer__copyright {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--footer-text-muted);
+  text-align: center;
+}
+
+/* Each icon's hover area (its ::after) reaches halfway across the gap to the */
+/* next icon. The wider gaps between legal links stay unclaimed. */
+.site-footer__socials {
+  display: flex;
+  gap: 1.1rem;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.site-footer__social {
+  display: inline-flex;
+  color: var(--footer-text);
+  transition:
+    color 0.15s ease,
+    transform 0.2s var(--ease-out-back);
+}
+
+.site-footer__social svg {
+  overflow: visible;
+}
+
+.site-footer__social:hover {
+  color: var(--c-yellow);
+  transform: translateY(-2px);
+}
+
+.site-footer__social:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.site-footer__pledge {
+  display: inline-flex;
+  flex: none;
+  line-height: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-footer__pledge-logo {
+  width: auto;
+  height: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.site-footer__pledge:hover {
+  opacity: 0.82;
+}
+
+.site-footer__pledge:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* ---- Responsive --------------------------------------------- */
+@media (min-width: 64rem) {
+  .site-footer__cols {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 47.999rem) {
+  .site-footer__bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .site-footer__bottom-center {
+    order: 2;
+  }
+
+  .site-footer__pledge {
+    order: 3;
+  }
+}

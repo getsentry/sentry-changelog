@@ -1,9 +1,9 @@
 import "./globals.css";
 
-import { Theme } from "@radix-ui/themes";
 import type { Metadata } from "next";
 import PlausibleProvider from "next-plausible";
 import { NuqsAdapter } from "nuqs/adapters/next/app";
+import { fontVariables } from "@/lib/fonts";
 
 export const metadata: Metadata = {
   title: "Home",
@@ -29,14 +29,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html className={fontVariables} lang="en">
       <head>
         <PlausibleProvider domain="changelog.sentry.io" taggedEvents />
       </head>
       <body>
-        <Theme accentColor="iris" grayColor="sand" radius="large" scaling="95%">
-          <NuqsAdapter>{children}</NuqsAdapter>
-        </Theme>
+        <NuqsAdapter>{children}</NuqsAdapter>
       </body>
     </html>
   );
