@@ -39,8 +39,9 @@
   }
 
   /* The blog's quote, from apps/blog/src/components/mdx/QuotedContent.astro in
-     getsentry/marketing-sites. */
-  .prose-post :where(blockquote) {
+     getsentry/marketing-sites. A stray `>` in an entry makes an empty quote,
+     which stays invisible. */
+  .prose-post :where(blockquote:has(> *)) {
     margin-block: 2rem;
     padding: 1.25rem 1.5rem;
     font-family: var(--font-rubik-italic), var(--font-sans);
