@@ -29,7 +29,7 @@ Follow conventional commits matching existing history:
 `simple-git-hooks` runs `lint-staged` → Biome check on staged files. Do not skip with `--no-verify`.
 
 ## Key Conventions
-- An exact version in `package.json` (no `^`) is a pin — find the reason with `git log -S'"<package>"' -- package.json` before bumping
+- An exact version in `package.json` (no `^`) is a pin — find the reason with `git log -p -G'"<package>"' -- package.json` before bumping
 - Avoid `pnpm.overrides` for transitive deps — bump the parent instead
 
 ## Telemetry
