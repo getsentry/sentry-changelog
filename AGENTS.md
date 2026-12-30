@@ -22,14 +22,14 @@ Follow conventional commits matching existing history:
 - **Linting:** Biome (not ESLint/Prettier)
 - **Testing:** Vitest
 - **Monitoring:** Sentry (`@sentry/nextjs`)
-- **CMS:** Contentful
+- **Content:** Markdown files in `content/changelog/`. There is no CMS or database; a merge to `main` deploys them
 - **Hosting:** Vercel
 
 ## Pre-commit Hooks
 `simple-git-hooks` runs `lint-staged` → Biome check on staged files. Do not skip with `--no-verify`.
 
 ## Key Conventions
-- Pinned deps documented in `package.json` `"//"` field — check before bumping
+- An exact version in `package.json` (no `^`) is a pin — find the reason with `git log -S'"<package>"' -- package.json` before bumping
 - Avoid `pnpm.overrides` for transitive deps — bump the parent instead
 
 ## Telemetry

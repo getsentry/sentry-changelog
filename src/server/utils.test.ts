@@ -14,7 +14,6 @@ import {
 import { defaultFeedQuery, getFeedPage } from "@/lib/changelog-feed";
 
 vi.mock("@sentry/nextjs", () => ({ captureException: vi.fn() }));
-vi.mock("next/cache", () => ({ cacheTag: vi.fn() }));
 vi.mock("next/server", async (importOriginal) => ({
   ...(await importOriginal<typeof import("next/server")>()),
   connection: vi.fn(),
