@@ -36,7 +36,7 @@ describe("changelog.sentry.dev redirects", () => {
 
   it.each([
     "https://changelog.sentry.dev/api/changelogs/",
-    "https://changelog.sentry.dev/fonts/rubik-latin-regular.woff2",
+    "https://changelog.sentry.dev/favicon.ico",
     "https://changelog.sentry.dev/_next/static/chunks/main.js",
   ])("keeps %s on changelog.sentry.dev", async (url) => {
     expect(await redirectFor(url)).toBeNull();
