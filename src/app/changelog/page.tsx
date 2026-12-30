@@ -12,8 +12,8 @@ export default async function Page({
 }: {
   searchParams: Promise<SearchParams>;
 }) {
-  // Cached database data is available during prerendering. The list retains
-  // its own Suspense boundary for URL filters, with real articles as fallback.
+  // The entries are files, so they are available during prerendering. The list
+  // has its own Suspense boundary for URL filters, with real articles as fallback.
   return (
     <Fragment>
       <Header />
