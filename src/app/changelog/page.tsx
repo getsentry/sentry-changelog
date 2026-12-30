@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { createLoader, type SearchParams } from "nuqs/server";
 import { Fragment, Suspense } from "react";
 import { defaultFeedQuery, feedParsers } from "@/lib/changelog-feed";
-import { ChangelogFeed } from "../feed";
-import Header from "../header";
+import { ChangelogFeed } from "./feed";
+import Header from "./header";
 
 const loadFeedQuery = createLoader(feedParsers);
 

@@ -68,19 +68,3 @@ export function EntryRow({
     </article>
   );
 }
-
-export function EntryRowSkeleton() {
-  const bar = "animate-pulse rounded-(--radius-sm) bg-(--c-gray-600)";
-  return (
-    <div className={ROW}>
-      <div className="w-26 shrink-0 py-1.5">
-        <div className={`h-2.5 w-20 ${bar}`} />
-      </div>
-      <div className="flex flex-1 flex-col gap-3 py-1">
-        <div className={`h-4 w-3/5 ${bar}`} />
-        <div className={`h-3 w-full ${bar}`} />
-        <div className={`h-3 w-4/5 ${bar}`} />
-      </div>
-    </div>
-  );
-}
