@@ -40,4 +40,4 @@ If you have any thoughts or suggestions, please join the conversation in our [Gi
 
 ---
 
-**Follow-up** — [Uptime Monitoring became generally available](https://blog.sentry.io/uptime-monitoring-now-ga/) in February 2025.
+**Follow-up** — [Uptime Monitoring became generally available](https://blog.sentry.io/uptime-monitoring-now-ga/) in February 2025. At launch, each plan included one free monitor. See [pricing for additional monitors](https://docs.sentry.io/pricing/#monitors-pricing).
