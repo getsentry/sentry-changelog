@@ -32,7 +32,7 @@
     "@sentry/nextjs": "^11.30.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "js-yaml": "^4.3.2",
+    "js-yaml": "^4.3.3",
     "next": "^16.4.5",
     "next-mdx-remote": "^6.0.0",
     "next-plausible": "^3.12.5",
