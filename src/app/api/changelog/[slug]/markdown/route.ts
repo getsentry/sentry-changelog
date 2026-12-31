@@ -20,7 +20,7 @@ export async function GET(
     "",
     `Published: ${date}`,
     "",
-    `Source: https://sentry.io/changelog/${slug}`,
+    `Source: https://sentry.io/changelog/${slug}/`,
     "",
     "---",
     "",
@@ -32,7 +32,7 @@ export async function GET(
       "Content-Type": "text/markdown; charset=utf-8",
       "Cache-Control": "public, max-age=3600, stale-while-revalidate=86400",
       // Same canonical URL as the HTML page's metadata.
-      Link: `<https://sentry.io/changelog/${slug}>; rel="canonical"`,
+      Link: `<https://sentry.io/changelog/${slug}/>; rel="canonical"`,
     },
   });
 }
