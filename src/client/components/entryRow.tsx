@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { DateComponent } from "./date";
 import { ChevronDownIcon } from "./ui/icons";
 
-/** A list section's heading: a month in the feed, or "Recent entries". */
+/** A list section's heading: a month in the feed, or "Related entries". */
 export const LIST_LABEL =
   "pb-4 font-sans text-sm leading-[1.2] font-bold tracking-wider text-(--c-white) uppercase";
 
