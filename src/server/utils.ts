@@ -5,6 +5,7 @@ import {
   entryId,
   loadChangelogFiles,
   loadLegacyIds,
+  parseDate,
   resolveDate,
   validateEntries,
 } from "../../scripts/changelog/lib.mjs";
@@ -19,6 +20,7 @@ export type Changelog = {
   image: string | null;
   content: string;
   publishedAt: Date;
+  updatedAt: Date | null;
   platform: string[];
   broadcastCategory: string | null;
   inProductWhatsNew: boolean;
@@ -31,6 +33,7 @@ type ChangelogFile = {
     title: string;
     summary?: string;
     image?: string;
+    updated?: string | Date;
     categories?: string[];
     platform?: string[];
     broadcastCategory?: string;
@@ -60,6 +63,7 @@ export async function getChangelogs(): Promise<Changelog[]> {
       image: frontmatter.image ?? null,
       content,
       publishedAt: resolveDate(frontmatter) as Date,
+      updatedAt: parseDate(frontmatter.updated),
       platform: frontmatter.platform ?? [],
       broadcastCategory: frontmatter.broadcastCategory ?? null,
       inProductWhatsNew: frontmatter.inProductWhatsNew ?? true,

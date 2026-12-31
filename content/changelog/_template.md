@@ -39,6 +39,10 @@ platform:
 # when its pull request merges.
 date: 2026-06-03
 
+# Optional. The date (YYYY-MM-DD) you last changed what a live entry says.
+# Search engines use it to visit the page again. Not shown on the site.
+# updated: 2026-06-10
+
 # Optional. Email of the author. Not shown on the site.
 author: you@sentry.io
 ---
