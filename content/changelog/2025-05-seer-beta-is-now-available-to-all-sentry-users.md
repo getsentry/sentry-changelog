@@ -10,7 +10,12 @@ categories:
   - Seer
   - TEAM
 date: '2025-05-20T17:34:34.148Z'
+updated: 2026-12-31
 author: alessandro.segala@sentry.io
+---
+
+**Update (December 31, 2026):** The free offer below applied to the beta. [Seer became generally available on paid plans](https://sentry.io/changelog/seer-sentrys-ai-debugger-is-generally-available/) in June 2025.
+
 ---
 
 Seer is Sentry's AI debugger that helps you find the root cause of an issue (errors and performance problems) with over 94% accuracy, and suggests code fixes.

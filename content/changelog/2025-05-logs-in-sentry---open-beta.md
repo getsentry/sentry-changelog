@@ -4,7 +4,12 @@ slug: logs-in-sentry---open-beta
 summary: You can now send logs directly to Sentry and view them alongside your traces, errors, and issues. This unlocks a unified workflow for debugging across all your telemetry — without leaving Sentry.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/1szt8OI-0525-blog-new-logs.webp
 date: '2025-05-20T17:13:13.782Z'
+updated: 2026-12-31
 author: dhrumil.parekh@sentry.io
+---
+
+**Update (December 31, 2026):** [Logs became generally available](https://sentry.io/changelog/logs-are-generally-available/) in September 2025.
+
 ---
 
 Use the new Logs tab in the Explore view to:
