@@ -7,7 +7,7 @@ export async function GET() {
     description:
       "Stay up to date on everything big and small, from product updates to SDK changes with the Sentry Changelog.",
     feed_url: "https://sentry.io/changelog/feed.xml",
-    site_url: "https://sentry.io/changelog",
+    site_url: "https://sentry.io/changelog/",
     copyright: `Copyright ${new Date().getFullYear().toString()}, Sentry`,
     language: "en-US",
     pubDate: new Date().toUTCString(),
@@ -24,7 +24,10 @@ export async function GET() {
           changelog.summary ??
           (changelog.content && `${changelog.content?.slice(0, 100)}...`) ??
           "",
-        url: `https://sentry.io/changelog/${changelog.slug}`,
+        url: `https://sentry.io/changelog/${changelog.slug}/`,
+        // Feed readers show an entry again when its guid changes, so this
+        // keeps the URL without the slash that it had from the start.
+        guid: `https://sentry.io/changelog/${changelog.slug}`,
         categories:
           changelog.categories.map((category) => {
             return category.name;

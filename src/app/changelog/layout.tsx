@@ -9,6 +9,7 @@ import { getFooterMenu } from "@/lib/navigation/footer";
 export const metadata: Metadata = {
   title: { template: "%s | Sentry Changelog", default: "Changelog" },
   openGraph: {
+    siteName: "Sentry",
     images: "/img/hero.png",
   },
 };
@@ -25,6 +26,12 @@ export default async function ChangelogLayout({
 }) {
   return (
     <Fragment>
+      <link
+        href="https://sentry.io/changelog/feed.xml"
+        rel="alternate"
+        title="Sentry Changelog"
+        type="application/rss+xml"
+      />
       <NextTopLoader color="#ff4bc1" showSpinner={false} />
       <div className="flex min-h-screen flex-col pt-(--header-height)">
         <SiteNav entries={getHeaderMenuEntries()} />

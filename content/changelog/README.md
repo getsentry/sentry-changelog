@@ -43,6 +43,7 @@ Body content here…
 | `image`      | no       | Hero image URL or path.                                              |
 | `categories` | no       | List of strings. New names need no setup.                            |
 | `date`       | yes      | `YYYY-MM-DD`. Controls ordering.                                      |
+| `updated`    | no       | `YYYY-MM-DD`. Set it when you change what a live entry says, not for a typo. Search engines use it to visit the page again. Not shown on the site. |
 | `author`     | no       | Email of the author. Not shown on the site.                           |
 | `platform`   | no       | List of Sentry platform slugs (e.g. `javascript-react`, `python-django`). Scopes getsentry broadcast targeting to matching orgs. Empty = all platforms. Valid slugs are getsentry's platform list (`GETTING_STARTED_DOCS_PLATFORMS`). |
 | `broadcastCategory` | no | Controls the label pill in Sentry's "What's New" panel. One of: `announcement`, `feature`, `sdk_update`. Defaults to `feature` when omitted. |

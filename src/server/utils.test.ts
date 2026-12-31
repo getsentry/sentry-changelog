@@ -144,7 +144,11 @@ describe("changelog files", () => {
     expect(response.headers.get("Content-Type")).toContain("application/xml");
     expect(xml).toContain("<title><![CDATA[New MCP tools]]></title>");
     expect(xml).toContain(
-      "<link>https://sentry.io/changelog/new-mcp-tools</link>",
+      "<link>https://sentry.io/changelog/new-mcp-tools/</link>",
+    );
+    // Feed readers would show every entry as new if the guid changed.
+    expect(xml).toMatch(
+      /<guid[^>]*>https:\/\/sentry\.io\/changelog\/new-mcp-tools<\/guid>/,
     );
     expect(xml).toContain("New tools from this branch.");
     expect(xml).not.toContain("draft-filename");

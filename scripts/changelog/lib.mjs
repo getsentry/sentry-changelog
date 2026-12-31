@@ -206,6 +206,18 @@ export function validateEntries(entries, legacyIds) {
       errors.push(`${prefix} "date" is required`);
     }
 
+    if (frontmatter.updated !== undefined) {
+      const updated = parseDate(frontmatter.updated);
+      const published = resolveDate(frontmatter);
+      if (!updated) {
+        errors.push(
+          `${prefix} "updated" (${frontmatter.updated}) is not a valid date (use YYYY-MM-DD)`,
+        );
+      } else if (published && updated < published) {
+        errors.push(`${prefix} "updated" must not be before "date"`);
+      }
+    }
+
     if (
       frontmatter.author !== undefined &&
       typeof frontmatter.author !== "string"
@@ -259,9 +271,13 @@ export function validateEntries(entries, legacyIds) {
   return errors;
 }
 
-/** Normalize a parsed entry's frontmatter date to a Date or null. */
+/** Normalize a parsed entry's publish date to a Date or null. */
 export function resolveDate(frontmatter) {
-  const value = frontmatter.date ?? frontmatter.publishedAt;
+  return parseDate(frontmatter.date ?? frontmatter.publishedAt);
+}
+
+/** Normalize a frontmatter date value to a Date or null. */
+export function parseDate(value) {
   if (value === undefined || value === null) return null;
   const parsed = new Date(String(value));
   return Number.isNaN(parsed.getTime()) ? null : parsed;

@@ -8,6 +8,7 @@ import {
   getRecentChangelogs,
 } from "@/server/utils";
 import { ChangelogArticle } from "./changelogArticle";
+import { EntryStructuredData } from "./structuredData";
 
 export async function generateStaticParams() {
   return (await getChangelogs()).map(({ slug }) => ({ slug }));
@@ -32,6 +33,11 @@ export async function generateMetadata(
       canonical: `https://sentry.io/changelog/${params.slug}`,
     },
     openGraph: {
+      type: "article",
+      siteName: "Sentry",
+      url: `https://sentry.io/changelog/${params.slug}`,
+      publishedTime: changelog?.publishedAt.toISOString(),
+      modifiedTime: changelog?.updatedAt?.toISOString(),
       images: changelog?.image || (await parent).openGraph?.images,
     },
   };
@@ -49,6 +55,7 @@ export default async function ChangelogEntry(props: {
 
   return (
     <ChangelogArticle changelog={changelog}>
+      <EntryStructuredData changelog={changelog} />
       <RecentEntries slug={params.slug} />
     </ChangelogArticle>
   );
