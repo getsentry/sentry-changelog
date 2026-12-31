@@ -8,8 +8,6 @@ updated: 2026-12-30
 author: dhrumil.parekh@sentry.io
 ---
 
-**Update** — [Logs became generally available](https://sentry.io/changelog/logs-are-generally-available/) in September 2025.
-
 Use the new Logs tab in the Explore view to:
 
 - Browse structured logs with attributes automatically extracted
@@ -20,3 +18,7 @@ Use the new Logs tab in the Explore view to:
 ![image.png](https://cslswue7zohm4cat.public.blob.vercel-storage.com/Vj3Khak-image.png)
 
 Read our [docs](https://docs.sentry.io/platforms/python/logs/)  to learn how to start sending your Logs
+
+---
+
+**Follow-up** — [Logs became generally available](https://sentry.io/changelog/logs-are-generally-available/) in September 2025.

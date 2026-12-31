@@ -11,8 +11,6 @@ updated: 2026-12-30
 author: sasha.blumenfeld@sentry.io
 ---
 
-**Update** — AI Agent Monitoring is now called [Agent Tracing](https://sentry.io/changelog/agent-tracing-is-now-ga/). It became generally available in September 2026.
-
 We've just given a major update to AI agent monitoring — bringing tracing, tool visibility, model performance, and deep context into one place so you can quickly see what broke, where, and why.
 ![Screenshot 2025-06-25 at 9.59.02 PM.png](https://cslswue7zohm4cat.public.blob.vercel-storage.com/nCgBSts-Screenshot%202025-06-25%20at%209.59.02%E2%80%AFPM.png)
 
@@ -41,3 +39,7 @@ And use one of the supported integrations:
 Read more in our [post](https://blog.sentry.io/sentrys-updated-agent-monitoring/) or head to [docs ](https://docs.sentry.io/product/insights/agents/).
 
 Questions? Feedback? Join the conversation in [Discord](https://discord.com/channels/621778831602221064/1349050507926175805)  or the discussion in [GitHub](https://github.com/getsentry/sentry/discussions) .
+
+---
+
+**Follow-up** — Sentry renamed AI Agent Monitoring to Agent Tracing. [Agent Tracing became generally available](https://sentry.io/changelog/agent-tracing-is-now-ga/) in September 2026.
