@@ -8,8 +8,11 @@ categories:
   - BETA
   - ISSUES
 date: '2024-11-19T19:11:05.390Z'
+updated: 2026-12-30
 author: rohan.agarwal@sentry.io
 ---
+
+**Update** — Autofix is now part of [Seer](https://sentry.io/changelog/seer-sentrys-ai-debugger-is-generally-available/), which became generally available on paid plans in June 2025.
 
 When you see an error in Sentry, our new AI tools can now help you understand what's going on, why, and how to fix it.
 

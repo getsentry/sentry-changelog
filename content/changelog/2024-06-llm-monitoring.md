@@ -8,8 +8,11 @@ categories:
   - BETA
   - INTEGRATIONS
 date: '2024-06-11T18:32:18.498Z'
+updated: 2026-12-30
 author: colin.chartier@sentry.io
 ---
+
+**Update** — You can now track model calls, token usage, and costs with [Agent Tracing](https://sentry.io/changelog/agent-tracing-is-now-ga/), which became generally available in September 2026.
 
 Sentry LLM Monitoring offers organizations rich debugging context, and visibility into the cost and performance of applications calling LLMs. Developers get better visibility into their LLM-powered applications with automatic token cost and usage calculations for their LLMs. Developers can identify the root cause of an issue fast with detailed debugging context, like the model version, user prompts, and the sequence of calls to the LLM. With real-time visibility into errors, performance bottlenecks and cost, organizations can make their LLM-powered applications more effective and efficient.
 

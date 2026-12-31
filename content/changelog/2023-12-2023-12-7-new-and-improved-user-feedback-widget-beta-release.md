@@ -1,9 +1,12 @@
 ---
 title: New and Improved User Feedback Widget - Beta Release
 slug: 2023-12-7-new-and-improved-user-feedback-widget-beta-release
-summary: Our new and improved User Feedback product is now available to all organizations in open beta. The latest addition to User Feedback allows you to install a...
+summary: The User Feedback Widget is generally available. It lets users report bugs directly from your app.
 date: '2023-12-07T00:50:59.000Z'
+updated: 2026-12-30
 ---
+
+**Update** — The [User Feedback Widget became generally available](https://sentry.io/changelog/user-feedback-widget-is-now-ga/) in May 2024.
 
 Our new and improved [User Feedback](https://docs.sentry.io/product/user-feedback/) product is now available to all organizations in open beta. The latest addition to User Feedback allows you to install a web widget on your application so you can collect feedback from your end-users *at any time. *For example, when they run into a bug or are simply confused by what they are seeing (e.g., broken links, misleading UX, typos, etc.).
 
