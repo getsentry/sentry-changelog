@@ -17,7 +17,7 @@ export async function GET() {
 
   for (const entry of changelogs) {
     const date = entry.publishedAt.toISOString().split("T")[0];
-    const url = `https://sentry.io/changelog/${entry.slug}`;
+    const url = `https://sentry.io/changelog/${entry.slug}/`;
     lines.push(`## [${entry.title}](${url})`);
     lines.push(`Published: ${date}`);
     lines.push("");

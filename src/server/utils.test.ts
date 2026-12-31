@@ -291,10 +291,17 @@ describe("changelog files", () => {
 
     expect(index.status).toBe(200);
     expect(await index.text()).toContain(
-      "[New MCP tools](https://sentry.io/changelog/new-mcp-tools)",
+      "[New MCP tools](https://sentry.io/changelog/new-mcp-tools/)",
     );
     expect(detail.status).toBe(200);
-    expect(await detail.text()).toContain("Branch **MCP** body.");
+    expect(detail.headers.get("Link")).toBe(
+      '<https://sentry.io/changelog/new-mcp-tools/>; rel="canonical"',
+    );
+    const markdown = await detail.text();
+    expect(markdown).toContain(
+      "Source: https://sentry.io/changelog/new-mcp-tools/\n",
+    );
+    expect(markdown).toContain("Branch **MCP** body.");
   });
 });
 
