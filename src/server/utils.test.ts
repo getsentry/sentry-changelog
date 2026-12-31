@@ -177,23 +177,33 @@ describe("changelog files", () => {
     );
   });
 
-  it("returns four recent entries sorted by publication date", async () => {
-    await writeEntry("old", { date: "2026-09-01" });
-    await writeEntry("recent", { date: "2026-10-04" });
+  it("links an entry to its neighbors, then to entries that share its category", async () => {
     await writeEntry("newest", { date: "2026-10-06" });
-    await writeEntry("current", { date: "2026-10-05" });
-    await writeEntry("third", { date: "2026-10-03" });
+    await writeEntry("newer", { date: "2026-10-05" });
+    await writeEntry("current", { date: "2026-10-04", categories: ["Replay"] });
+    await writeEntry("older", { date: "2026-10-03", categories: ["REPLAY"] });
+    await writeEntry("related", { date: "2026-09-01", categories: ["REPLAY"] });
 
-    expect((await utils.getChangelogs()).map((entry) => entry.slug)).toEqual([
-      "newest",
-      "current",
-      "recent",
-      "third",
-      "old",
-    ]);
-    expect(
-      (await utils.getRecentChangelogs()).map((entry) => entry.slug),
-    ).toEqual(["newest", "current", "recent", "third"]);
+    const slugs = async (slug: string) => {
+      const links = await utils.getEntryLinks(slug);
+      return {
+        newer: links?.newer?.slug,
+        older: links?.older?.slug,
+        list: links?.list.map((entry) => entry.slug),
+      };
+    };
+
+    expect(await slugs("current")).toEqual({
+      newer: "newer",
+      older: "older",
+      list: ["related"],
+    });
+    // Without a shared category, the newest entries fill the list.
+    expect(await slugs("newest")).toEqual({
+      newer: undefined,
+      older: "newer",
+      list: ["current", "older", "related"],
+    });
   });
 
   it("keeps database ids, which getsentry uses to match broadcasts", async () => {
@@ -246,7 +256,6 @@ describe("changelog files", () => {
 
     await expect(utils.getChangelogs()).rejects.toThrow(/title/);
     await expect(utils.getChangelog("invalid")).rejects.toThrow(/title/);
-    await expect(utils.getRecentChangelogs()).rejects.toThrow(/title/);
   });
 
   it("ignores README and template files with no frontmatter", async () => {

@@ -1,4 +1,5 @@
 import { withSentryConfig } from "@sentry/nextjs/config";
+import { HTML_LIMITED_BOT_UA_RE_STRING } from "next/dist/shared/lib/router/utils/is-bot.js";
 import { MARKDOWN_REWRITES } from "./src/lib/markdown-rewrites.mjs";
 
 /** @type {import('next').NextConfig} */
@@ -8,6 +9,10 @@ const nextConfig = {
   // sentry.io proxies /changelog/ to this app, so load the JS and CSS chunks
   // from /changelog/_next/. Next.js adds the rewrite to /_next/ itself.
   assetPrefix: "/changelog",
+  // The index's title and canonical depend on ?page=, so Next.js streams them
+  // after the page. These bots get them in <head> instead. Next.js leaves out
+  // Googlebot because it runs JavaScript, but it shouldn't have to here.
+  htmlLimitedBots: new RegExp(`Googlebot|${HTML_LIMITED_BOT_UA_RE_STRING}`),
   transpilePackages: ["next-mdx-remote"],
   outputFileTracingIncludes: {
     "/changelog": ["./content/changelog/**/*"],

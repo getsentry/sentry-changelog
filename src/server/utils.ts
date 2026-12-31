@@ -112,13 +112,50 @@ export async function getChangelog(slug: string): Promise<Changelog | null> {
   return (await getChangelogs()).find((entry) => entry.slug === slug) ?? null;
 }
 
-export async function getRecentChangelogs() {
-  return (await getChangelogs())
-    .slice(0, 4)
-    .map(({ slug, title, image, publishedAt }) => ({
-      slug,
-      title,
-      image,
-      publishedAt,
-    }));
+/**
+ * The entries an entry's page links to: its neighbors by date, so every entry
+ * is linked from somewhere, and up to three more that share a category, or the
+ * newest ones if none do.
+ */
+export async function getEntryLinks(slug: string) {
+  const entries = await getChangelogs();
+  const index = entries.findIndex((entry) => entry.slug === slug);
+  const current = entries[index];
+  if (!current) return null;
+  const newer = entries[index - 1];
+  const older = entries[index + 1];
+  const others = entries.filter(
+    (entry) => entry !== current && entry !== newer && entry !== older,
+  );
+
+  // Categories differ in case between entries, e.g. "Performance".
+  const names = new Set(
+    current.categories.map(({ name }) => name.toLowerCase()),
+  );
+  const timeApart = (entry: Changelog) =>
+    Math.abs(entry.publishedAt.getTime() - current.publishedAt.getTime());
+  const related = others
+    .map((entry) => ({
+      entry,
+      shared: entry.categories.filter(({ name }) =>
+        names.has(name.toLowerCase()),
+      ).length,
+    }))
+    .filter(({ shared }) => shared > 0)
+    .sort(
+      (a, b) => b.shared - a.shared || timeApart(a.entry) - timeApart(b.entry),
+    )
+    .map(({ entry }) => entry);
+
+  const toLink = ({ slug, title, publishedAt }: Changelog) => ({
+    slug,
+    title,
+    publishedAt,
+  });
+  return {
+    newer: newer ? toLink(newer) : null,
+    older: older ? toLink(older) : null,
+    hasRelated: related.length > 0,
+    list: (related.length > 0 ? related : others).slice(0, 3).map(toLink),
+  };
 }
