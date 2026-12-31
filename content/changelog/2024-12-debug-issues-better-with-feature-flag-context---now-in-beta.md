@@ -7,8 +7,6 @@ updated: 2026-12-30
 author: jasmin.kassas@sentry.io
 ---
 
-**Update** — Feature flag tracking is still in open beta. You can now track evaluations in more SDKs, including Android and Apple. See the [supported SDKs and setup instructions](https://docs.sentry.io/product/issues/issue-details/feature-flags/#set-up-evaluation-tracking).
-
 Feature flag context provides deeper insight into the state of your application prior to an error. It can help you understand if a feature flag change is correlated with a new issue, as well as help you reproduce your users' application state at the time of an error. 
 
 Sentry now supports reflecting feature flag details on our [Issue Details](https://docs.sentry.io/product/issues/issue-details/)  page:
@@ -25,3 +23,7 @@ Sentry now supports reflecting feature flag details on our [Issue Details](https
 **Prerequisites**
 
 Feature flag context is powered by integrations with LaunchDarkly and OpenFeature today, and requires either a Python or JavaScript project. More information can be found in our [documentation.](https://docs.sentry.io/product/explore/feature-flags/)
+
+---
+
+**Follow-up** — In August 2026, Sentry announced [feature flag tracking for iOS and macOS](https://sentry.io/changelog/feature-flags-ios/). See the [full list of supported SDKs](https://docs.sentry.io/product/issues/issue-details/feature-flags/#set-up-evaluation-tracking).

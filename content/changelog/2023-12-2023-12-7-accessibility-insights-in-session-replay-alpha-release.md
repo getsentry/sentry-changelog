@@ -1,12 +1,10 @@
 ---
 title: Accessibility Insights in Session Replay - Alpha Release
 slug: 2023-12-7-accessibility-insights-in-session-replay-alpha-release
-summary: Sentry removed the Accessibility tab from Session Replay in October 2024. This post describes the original alpha release.
+summary: Uncover accessibility issues in your application with Session Replay . Accessibility is the practice of making your websites usable by as many people as...
 date: '2023-12-07T00:42:47.000Z'
 updated: 2026-12-30
 ---
-
-**Update** — Sentry removed the Accessibility tab from Session Replay in October 2024. You can no longer run the checks described below in a replay.
 
 Uncover [accessibility](https://developer.mozilla.org/en-US/docs/Learn/Accessibility/What_is_accessibility) issues in your application with [**Session Replay**](https://docs.sentry.io/product/session-replay/)**.** Accessibility is the practice of making your websites usable by as many people as possible—tremendously improving the user experience for individuals with disabilities, on mobile devices, or even on slow network connections.\
 \
@@ -25,3 +23,7 @@ Here’s how it works:
 A prerequisite to using this feature is you need [**Session Replay**](https://docs.sentry.io/product/session-replay/getting-started/) installed on your application.\
 \
 Please share any feedback you have in our [GitHub discussion](https://github.com/getsentry/sentry/discussions/58423). 🎉
+
+---
+
+**Follow-up** — Sentry removed the Accessibility tab from Session Replay in October 2024. The checks described above are no longer available in Replay.
