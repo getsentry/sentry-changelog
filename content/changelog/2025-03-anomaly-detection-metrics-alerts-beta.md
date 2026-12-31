@@ -1,12 +1,15 @@
 ---
 title: Anomaly detection simplifies alert configuration–now in beta
 slug: anomaly-detection-metrics-alerts-beta
-summary: Anomaly alerts make metrics-based alerts easier to create and more flexible, by automatically detecting thresholds and adjusting them based on seasonality. They are now available in open beta.
+summary: Anomaly detection is generally available for metric monitors. It adjusts thresholds as traffic patterns change.
 categories:
   - Alerts
 date: '2025-03-25T19:31:16.876Z'
+updated: 2026-12-30
 author: alessandro.segala@sentry.io
 ---
+
+**Update** — Anomaly detection is generally available for [metric monitors](https://docs.sentry.io/product/monitors-and-alerts/monitors/#metric-monitor-settings). Access depends on your [Sentry plan](https://sentry.io/pricing/).
 
 Anomaly detection removes the complexity and guesswork of creating metric-based alerts, by automatically recognizing patterns in your data and identifying when something deviates from the norm. It dynamically adjusts thresholds based on seasonality and long-term trends—all out of the box, with zero required configuration. This means fewer false positives and ensures you catch critical issues without the guesswork.
 

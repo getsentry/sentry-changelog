@@ -1,13 +1,16 @@
 ---
 title: "Uptime Monitoring Now in Open Beta\t"
 slug: uptime-monitoring-now-in-open-beta
-summary: Uptime Monitoring is officially in open beta. Now you can stay ahead of the game and keep tabs on your site’s performance 24/7 with ability to customize your alerts. Get real-time updates when your site’s down or acting up, so you’re always in the know.
+summary: Uptime Monitoring is generally available. Set up a monitor to check a URL and get notified when your service goes down.
 categories:
   - BETA
   - UPTIME
 date: '2024-09-25T00:55:25.818Z'
+updated: 2026-12-30
 author: gabriel.lopes@sentry.io
 ---
+
+**Update** — [Uptime Monitoring became generally available](https://blog.sentry.io/uptime-monitoring-now-ga/) in February 2025. You can [set up a monitor](https://docs.sentry.io/product/monitors-and-alerts/monitors/uptime-monitoring/) without joining the Early Adopter program.
 
 We’re excited to introduce Sentry's Uptime Monitoring, a powerful tool to help you effortlessly track the availability and reliability of your web services. Once configured, it continuously monitors your configured URLs, providing instant alerts and detailed insights to help you identify and resolve downtime promptly.
 

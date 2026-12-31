@@ -1,14 +1,17 @@
 ---
 title: Snapshots is now available in Early Access
 slug: snapshots-is-now-available-in-early-access
-summary: Snapshots, now in Early Access, handles image storage, diffing, and CI checks to help you catch unintended visual regressions in CI.
+summary: Snapshots is in open beta. It compares screenshots in CI so you can catch visual regressions before merging.
 image: https://cslswue7zohm4cat.public.blob.vercel-storage.com/IPa499k-CleanShot%202026-05-04%20at%2011.11.59%402x.png
 categories:
   - FRONTEND
   - MOBILE
 date: '2026-05-05T22:57:41.571Z'
+updated: 2026-12-30
 author: max.topolsky@sentry.io
 ---
+
+**Update** — [Snapshots entered open beta](https://sentry.io/changelog/snapshots-is-now-in-open-beta/) in June 2026. You no longer need to enable Early Adopter access.
 
 Snapshots, now in Early Access, handles image storage, diffing, and CI checks to help you catch unintended visual regressions in CI.  Snapshots will post on your PR if there are any visual changes and lets you examine any differences. 
 

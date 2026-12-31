@@ -1,13 +1,16 @@
 ---
 title: Simplified alert configuration with anomaly detection (Early Adopter)
 slug: anomaly-alerts-early-adopter
-summary: Anomaly alerts, available for Early Adopters, automatically sets thresholds for metric alerts based on historical data, simplifying the configuration of new alerts
+summary: Anomaly detection has moved beyond early access. Metric monitors can flag unusual changes without a fixed threshold.
 categories:
   - Alerts
   - ISSUES
 date: '2025-01-30T07:16:51.336Z'
+updated: 2026-12-30
 author: alessandro.segala@sentry.io
 ---
+
+**Update** — Anomaly detection is generally available for [metric monitors](https://docs.sentry.io/product/monitors-and-alerts/monitors/#metric-monitor-settings). Access depends on your [Sentry plan](https://sentry.io/pricing/).
 
 Anomaly alerts automatically detect trends outside expected values, taking the guesswork out of setting up metric alerts. 
 
