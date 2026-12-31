@@ -6,8 +6,12 @@ categories:
   - BETA
   - UPTIME
 date: '2024-09-25T00:55:25.818Z'
-updated: 2026-12-30
+updated: 2026-12-31
 author: gabriel.lopes@sentry.io
+---
+
+**Update (December 31, 2026):** [Uptime Monitoring became generally available](https://blog.sentry.io/uptime-monitoring-now-ga/) in February 2025. At launch, each plan included one free monitor. See [pricing for additional monitors](https://docs.sentry.io/pricing/#monitors-pricing).
+
 ---
 
 We’re excited to introduce Sentry's Uptime Monitoring, a powerful tool to help you effortlessly track the availability and reliability of your web services. Once configured, it continuously monitors your configured URLs, providing instant alerts and detailed insights to help you identify and resolve downtime promptly.
@@ -37,7 +41,3 @@ You can also create custom uptime monitoring alerts for specific URLs, with full
 💬 **We’d love your feedback**
 
 If you have any thoughts or suggestions, please join the conversation in our [GitHub Discussions](https://github.com/getsentry/sentry/discussions/78100) thread.
-
----
-
-**Follow-up** — [Uptime Monitoring became generally available](https://blog.sentry.io/uptime-monitoring-now-ga/) in February 2025. At launch, each plan included one free monitor. See [pricing for additional monitors](https://docs.sentry.io/pricing/#monitors-pricing).
