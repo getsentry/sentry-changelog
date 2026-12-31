@@ -8,8 +8,12 @@ categories:
   - BETA
   - INTEGRATIONS
 date: '2024-06-11T18:32:18.498Z'
-updated: 2026-12-30
+updated: 2026-12-31
 author: colin.chartier@sentry.io
+---
+
+**Update (December 31, 2026):** In September 2026, [Agent Tracing became generally available](https://sentry.io/changelog/agent-tracing-is-now-ga/) with support for tracking model calls, token usage, and costs.
+
 ---
 
 Sentry LLM Monitoring offers organizations rich debugging context, and visibility into the cost and performance of applications calling LLMs. Developers get better visibility into their LLM-powered applications with automatic token cost and usage calculations for their LLMs. Developers can identify the root cause of an issue fast with detailed debugging context, like the model version, user prompts, and the sequence of calls to the LLM. With real-time visibility into errors, performance bottlenecks and cost, organizations can make their LLM-powered applications more effective and efficient.
@@ -37,7 +41,3 @@ Sentry LLM Monitoring is automatically enabled for users of the Sentry Python SD
 **You'll need:**
 - LangChain, or a Python function instrumented with `@ai_track` that calls one or more LLMs.
 - One of the official Python packages for OpenAI, Anthropic, Huggingface Hub, or Cohere, or explicit token usage measurements with the record_token_usage function.
-
----
-
-**Follow-up** — In September 2026, [Agent Tracing became generally available](https://sentry.io/changelog/agent-tracing-is-now-ga/) with support for tracking model calls, token usage, and costs.

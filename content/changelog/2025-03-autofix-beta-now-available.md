@@ -7,8 +7,12 @@ categories:
   - AUTOFIX
   - ISSUES
 date: '2025-03-03T18:04:11.531Z'
-updated: 2026-12-30
+updated: 2026-12-31
 author: alessandro.segala@sentry.io
+---
+
+**Update (December 31, 2026):** Autofix became part of Seer. [Seer became generally available on paid plans](https://sentry.io/changelog/seer-sentrys-ai-debugger-is-generally-available/) in June 2025.
+
 ---
 
 [Autofix](https://docs.sentry.io/product/issues/issue-details/sentry-ai/#autofix) helps developers troubleshoot and resolve issues faster with AI-powered suggestions.
@@ -26,7 +30,3 @@ Autofix is currently available for all Sentry users on a paid plan, as well as t
 We want to hear how you’re using Autofix and any feedback you may have. Follow our team to get updates and connect with us to share your experience on the [Sentry Discord server](https://discord.com/invite/sk5J7mCf), in the [Autofix feature-feedback channel](https://discord.com/channels/621778831602221064/1342572288410652694/1342572288410652694).
 
 *Note: Sentry AI features are currently not available for Sentry users in the European Union.*
-
----
-
-**Follow-up** — Autofix became part of Seer. [Seer became generally available on paid plans](https://sentry.io/changelog/seer-sentrys-ai-debugger-is-generally-available/) in June 2025.

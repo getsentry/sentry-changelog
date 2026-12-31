@@ -8,8 +8,12 @@ categories:
   - BETA
   - ISSUES
 date: '2024-11-19T19:11:05.390Z'
-updated: 2026-12-30
+updated: 2026-12-31
 author: rohan.agarwal@sentry.io
+---
+
+**Update (December 31, 2026):** Autofix became part of Seer. [Seer became generally available on paid plans](https://sentry.io/changelog/seer-sentrys-ai-debugger-is-generally-available/) in June 2025.
+
 ---
 
 When you see an error in Sentry, our new AI tools can now help you understand what's going on, why, and how to fix it.
@@ -23,7 +27,3 @@ With **Autofix**, you can then dive deeper into finding a root cause behind the 
 ![Screenshot 2024-11-14 at 10.19.01 AM.png](https://cslswue7zohm4cat.public.blob.vercel-storage.com/6_ePFRY-Screenshot%202024-11-14%20at%2010.19.01%E2%80%AFAM.png)
 
 To use Sentry AI, toggle "Early Adopter" in your organization settings. Then you can find Sentry AI in the new Solutions Hub in the Issue Details page. We hope it helps you fix your code faster.
-
----
-
-**Follow-up** — Autofix became part of Seer. [Seer became generally available on paid plans](https://sentry.io/changelog/seer-sentrys-ai-debugger-is-generally-available/) in June 2025.

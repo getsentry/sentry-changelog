@@ -7,8 +7,12 @@ categories:
   - INSIGHTS
   - Tracing
 date: '2025-06-26T13:32:59.956Z'
-updated: 2026-12-30
+updated: 2026-12-31
 author: sasha.blumenfeld@sentry.io
+---
+
+**Update (December 31, 2026):** Sentry renamed AI Agent Monitoring to Agent Tracing. [Agent Tracing became generally available](https://sentry.io/changelog/agent-tracing-is-now-ga/) in September 2026.
+
 ---
 
 We've just given a major update to AI agent monitoring — bringing tracing, tool visibility, model performance, and deep context into one place so you can quickly see what broke, where, and why.
@@ -39,7 +43,3 @@ And use one of the supported integrations:
 Read more in our [post](https://blog.sentry.io/sentrys-updated-agent-monitoring/) or head to [docs ](https://docs.sentry.io/product/insights/agents/).
 
 Questions? Feedback? Join the conversation in [Discord](https://discord.com/channels/621778831602221064/1349050507926175805)  or the discussion in [GitHub](https://github.com/getsentry/sentry/discussions) .
-
----
-
-**Follow-up** — Sentry renamed AI Agent Monitoring to Agent Tracing. [Agent Tracing became generally available](https://sentry.io/changelog/agent-tracing-is-now-ga/) in September 2026.
