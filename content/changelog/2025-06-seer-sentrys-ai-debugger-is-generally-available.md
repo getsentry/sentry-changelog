@@ -7,7 +7,12 @@ categories:
   - AUTOFIX
   - Seer
 date: '2025-06-17T15:57:33.082Z'
+updated: 2027-01-01
 author: alessandro.segala@sentry.io
+---
+
+**Update (January 1, 2027):** Seer moved to usage-based credit on December 8, 2026. The $20 per month price and 14-day trial below no longer apply. See [Seer pricing](https://docs.sentry.io/pricing/#seer-pricing).
+
 ---
 
 Seer, Sentry’s AI Debugger, [is now generally available](https://blog.sentry.io/seer-sentrys-ai-debugger-is-generally-available/) to all Sentry users on a paid plan.

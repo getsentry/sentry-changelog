@@ -5,7 +5,12 @@ summary: Seer AI debugger now catches issues in PRs, explains what broke in prod
 categories:
   - Seer
 date: '2026-01-27T20:27:52.188Z'
+updated: 2027-01-01
 author: lindsay.piper@sentry.io
+---
+
+**Update (January 1, 2027):** Seer moved to usage-based credit and AI Code Review ended on December 8, 2026. The $40 price and 14-day trial below no longer apply. See [Seer pricing](https://docs.sentry.io/pricing/#seer-pricing).
+
 ---
 
 Today, we're expanding Seer's capabilities to help you debug during local development and code review, alongside a new flat price for unlimited use.
