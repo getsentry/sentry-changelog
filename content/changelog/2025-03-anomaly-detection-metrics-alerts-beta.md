@@ -5,7 +5,12 @@ summary: Anomaly alerts make metrics-based alerts easier to create and more flex
 categories:
   - Alerts
 date: '2025-03-25T19:31:16.876Z'
+updated: 2026-12-31
 author: alessandro.segala@sentry.io
+---
+
+**Update (December 31, 2026):** By June 2025, anomaly detection was generally available for metric alerts. See [metric monitor settings](https://docs.sentry.io/product/monitors-and-alerts/monitors/#metric-monitor-settings) and [plan availability](https://sentry.io/pricing/).
+
 ---
 
 Anomaly detection removes the complexity and guesswork of creating metric-based alerts, by automatically recognizing patterns in your data and identifying when something deviates from the norm. It dynamically adjusts thresholds based on seasonality and long-term trends—all out of the box, with zero required configuration. This means fewer false positives and ensures you catch critical issues without the guesswork.

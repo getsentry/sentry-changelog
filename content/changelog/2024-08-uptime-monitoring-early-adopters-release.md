@@ -6,7 +6,12 @@ categories:
   - EARLY ACCESS
   - UPTIME
 date: '2024-08-15T18:46:39.962Z'
+updated: 2026-12-31
 author: gabriel.lopes@sentry.io
+---
+
+**Update (December 31, 2026):** [Uptime Monitoring became generally available](https://blog.sentry.io/uptime-monitoring-now-ga/) in February 2025. [Setting up a monitor](https://docs.sentry.io/product/monitors-and-alerts/monitors/uptime-monitoring/) no longer requires Early Adopter access.
+
 ---
 
 Sentry's Uptime Monitoring lets you monitor the availability and reliability of your web services effortlessly. In this release, uptime is automatically configured as a new alert for only the most relevant URL detected in your organization.

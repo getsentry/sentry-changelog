@@ -6,7 +6,12 @@ categories:
   - Alerts
   - ISSUES
 date: '2025-01-30T07:16:51.336Z'
+updated: 2026-12-31
 author: alessandro.segala@sentry.io
+---
+
+**Update (December 31, 2026):** By June 2025, anomaly detection was generally available for metric alerts. See [metric monitor settings](https://docs.sentry.io/product/monitors-and-alerts/monitors/#metric-monitor-settings) and [plan availability](https://sentry.io/pricing/).
+
 ---
 
 Anomaly alerts automatically detect trends outside expected values, taking the guesswork out of setting up metric alerts. 

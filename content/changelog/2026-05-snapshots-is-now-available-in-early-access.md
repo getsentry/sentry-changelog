@@ -7,7 +7,12 @@ categories:
   - FRONTEND
   - MOBILE
 date: '2026-05-05T22:57:41.571Z'
+updated: 2026-12-31
 author: max.topolsky@sentry.io
+---
+
+**Update (December 31, 2026):** [Snapshots entered open beta](https://sentry.io/changelog/snapshots-is-now-in-open-beta/) in June 2026. Early Adopter access was no longer required.
+
 ---
 
 Snapshots, now in Early Access, handles image storage, diffing, and CI checks to help you catch unintended visual regressions in CI.  Snapshots will post on your PR if there are any visual changes and lets you examine any differences. 
