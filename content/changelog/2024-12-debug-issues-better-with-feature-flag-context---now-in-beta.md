@@ -3,12 +3,7 @@ title: Debug Issues Better with Feature Flag Context - Now in Beta
 slug: debug-issues-better-with-feature-flag-context---now-in-beta
 summary: "We've added feature flag context to issue details, providing deeper insight into the state of your application prior to an error. It can help you understand if a feature flag change is correlated with a new issue, as well as help you reproduce your users' application state at the time of an error. \r\n\r\n\r\nFeature flag insights on your error events can help you understand if a feature flag change is correlated with a new issue as well as help you reproduce your users' application state at the time of an error. \r\n\r\n"
 date: '2024-12-12T21:42:56.348Z'
-updated: 2026-12-31
 author: jasmin.kassas@sentry.io
----
-
-**Update (December 31, 2026):** In August 2026, Sentry announced [feature flag tracking for iOS and macOS](https://sentry.io/changelog/feature-flags-ios/). See the [full list of supported SDKs](https://docs.sentry.io/product/issues/issue-details/feature-flags/#set-up-evaluation-tracking).
-
 ---
 
 Feature flag context provides deeper insight into the state of your application prior to an error. It can help you understand if a feature flag change is correlated with a new issue, as well as help you reproduce your users' application state at the time of an error. 
